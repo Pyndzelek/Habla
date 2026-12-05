@@ -1,0 +1,33 @@
+{
+  "slug": "estado-civil-mascotas",
+  "title": "Estado civil y mascotas",
+  "description": "Married, single, divorced, engaged, widowed, retired — and pets from perro to tarántula.",
+  "emoji": "🐶",
+  "accent": "blue",
+  "unit": "A1 · Unidad 5 · Tus amigos son mis amigos",
+  "cards": [
+    { "id": "casado", "es": "estar casado/a con…", "pl": "być żonatym / zamężną z…", "alt": { "es": ["estar casado/a"], "pl": ["być po ślubie", "być żonatym", "być zamężną"] }, "note": "Marital status uses estar: Estoy casado con Ana." },
+    { "id": "soltero", "es": "estar soltero/a", "pl": "być singlem / być wolnym", "alt": { "pl": ["być singlem", "być wolnym", "być kawalerem", "być panną"] } },
+    { "id": "separado", "es": "estar separado/a de…", "pl": "być w separacji z…", "alt": { "es": ["estar separado/a"], "pl": ["być w separacji"] } },
+    { "id": "divorciado", "es": "estar divorciado/a de…", "pl": "być rozwiedzionym z…", "alt": { "es": ["estar divorciado/a"], "pl": ["być rozwiedzionym", "być po rozwodzie"] } },
+    { "id": "prometido", "es": "estar prometido/a con…", "pl": "być zaręczonym z…", "alt": { "es": ["estar prometido/a"], "pl": ["być zaręczonym"] } },
+    { "id": "viudo", "es": "estar viudo/a", "pl": "być wdowcem / wdową", "alt": { "pl": ["być wdowcem", "być wdową"] } },
+    { "id": "jubilado", "es": "estar jubilado/a", "pl": "być na emeryturze", "alt": { "es": ["estar retirado/a"] }, "note": "estar retirado/a = estar jubilado/a." },
+    { "id": "vivo", "es": "estar vivo/a", "pl": "żyć / być żywym", "alt": { "pl": ["żyć", "być żywym"] } },
+    { "id": "muerto", "es": "estar muerto/a", "pl": "nie żyć / być martwym", "alt": { "pl": ["nie żyć", "być martwym"] } },
+    { "id": "estas-soltero", "es": "¿Estás soltero o casado?", "pl": "Jesteś wolny czy żonaty?", "alt": { "es": ["¿Estás soltera o casada?"], "pl": ["Jesteś wolna czy zamężna?"] } },
+    { "id": "tienes-novio", "es": "¿Tienes novio?", "pl": "Masz chłopaka?", "alt": { "es": ["¿Tienes novia?"], "pl": ["Masz dziewczynę?"] } },
+    { "id": "mascotas", "es": "las mascotas", "pl": "zwierzęta domowe / pupile", "alt": { "pl": ["zwierzęta domowe", "pupile"] } },
+    { "id": "perro", "es": "el perro", "pl": "pies" },
+    { "id": "gato", "es": "el gato", "pl": "kot" },
+    { "id": "pulpo", "es": "el pulpo", "pl": "ośmiornica" },
+    { "id": "hamster", "es": "el hámster", "pl": "chomik" },
+    { "id": "periquito", "es": "el periquito", "pl": "papużka falista / papuga", "alt": { "pl": ["papużka falista", "papuga", "papużka"] } },
+    { "id": "tortuga", "es": "la tortuga", "pl": "żółw" },
+    { "id": "cocodrilo", "es": "el cocodrilo", "pl": "krokodyl" },
+    { "id": "canario", "es": "el canario", "pl": "kanarek" },
+    { "id": "tarantula", "es": "la tarántula", "pl": "tarantula" },
+    { "id": "serpiente", "es": "la serpiente", "pl": "wąż" },
+    { "id": "tienes-mascotas", "es": "¿Tienes mascotas? ¿Tienes otros animales en casa?", "pl": "Masz zwierzęta? Masz inne zwierzęta w domu?" }
+  ]
+}

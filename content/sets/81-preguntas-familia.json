@@ -1,0 +1,27 @@
+{
+  "slug": "preguntas-familia",
+  "title": "Preguntas sobre tu familia",
+  "description": "Nine questions about your family to understand and answer.",
+  "emoji": "❓",
+  "accent": "purple",
+  "unit": "A1 · Unidad 5 · Las relaciones familiares",
+  "cards": [
+    { "id": "cuantos-hermanos", "es": "¿Cuántos hermanos o hermanas tienes?", "pl": "Ile masz braci albo sióstr?", "alt": { "pl": ["Ile masz rodzeństwa?"] } },
+    { "id": "cuantos-anos-tienen", "es": "¿Cuántos años tienen?", "pl": "Ile mają lat?" },
+    { "id": "como-se-llaman-padres", "es": "¿Cómo se llaman tus padres?", "pl": "Jak mają na imię twoi rodzice?", "alt": { "pl": ["Jak się nazywają twoi rodzice?"] } },
+    { "id": "que-hacen", "es": "¿Qué hacen?", "pl": "Czym się zajmują?", "alt": { "pl": ["Co robią?"] } },
+    { "id": "vives-con-padres", "es": "¿Vives con tus padres?", "pl": "Mieszkasz z rodzicami?" },
+    { "id": "con-quien-vives", "es": "¿Con quién vives?", "pl": "Z kim mieszkasz?" },
+    { "id": "donde-viven-padres", "es": "¿Dónde viven tus padres?", "pl": "Gdzie mieszkają twoi rodzice?" },
+    { "id": "tienes-abuelos", "es": "¿Tienes abuelos? ¿Cómo se llaman?", "pl": "Masz dziadków? Jak mają na imię?" },
+    { "id": "tienes-mascotas", "es": "¿Tienes mascotas?", "pl": "Masz zwierzęta domowe?", "alt": { "pl": ["Masz zwierzęta?"] } },
+    { "id": "otros-animales", "es": "¿Tienes otros animales en casa?", "pl": "Masz inne zwierzęta w domu?" },
+    { "id": "estas-soltero", "es": "¿Estás soltero? ¿Estás casado?", "pl": "Jesteś wolny? Jesteś żonaty?", "alt": { "es": ["¿Estás soltera? ¿Estás casada?"], "pl": ["Jesteś wolna? Jesteś zamężna?"] } },
+    { "id": "tienes-novio", "es": "¿Tienes novio?", "pl": "Masz chłopaka?", "alt": { "es": ["¿Tienes novia?"], "pl": ["Masz dziewczynę?"] } },
+    { "id": "muchos-primos", "es": "¿Tienes muchos primos?", "pl": "Masz dużo kuzynów?", "alt": { "es": ["¿Tienes muchas primas?"], "pl": ["Masz dużo kuzynek?"] } },
+    { "id": "cuantos-tios", "es": "¿Cuántos tíos tienes?", "pl": "Ilu masz wujków?", "alt": { "es": ["¿Cuántas tías tienes?"], "pl": ["Ile masz cioć?", "Ilu masz wujków i cioć?"] } },
+    { "id": "hermanos-solteros", "es": "¿Tus hermanos están solteros o casados?", "pl": "Twoje rodzeństwo jest wolne czy w związku małżeńskim?", "alt": { "pl": ["Twoi bracia są kawalerami czy żonaci?"] } },
+    { "id": "tienes-sobrinos", "es": "¿Tienes sobrinos? ¿Cuántos?", "pl": "Masz siostrzeńców albo bratanków? Ilu?", "alt": { "pl": ["Masz siostrzeńców? Ilu?", "Masz bratanków? Ilu?"] } },
+    { "id": "responde", "es": "Responde ahora a las siguientes preguntas sobre tu familia.", "pl": "Odpowiedz teraz na następujące pytania o twoją rodzinę." }
+  ]
+}
