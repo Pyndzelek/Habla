@@ -1,0 +1,26 @@
+{
+  "slug": "cuanto-cuesta",
+  "title": "¿Cuánto cuesta?",
+  "description": "Asking prices and saying if something is cheap, expensive or a bargain.",
+  "emoji": "💶",
+  "accent": "blue",
+  "unit": "A1 · Unidad 4 · Precios",
+  "cards": [
+    { "id": "cuanto-cuesta", "es": "¿Cuánto cuesta la camiseta marrón?", "pl": "Ile kosztuje brązowa koszulka?" },
+    { "id": "cuesta-dos", "es": "La camiseta cuesta dos euros.", "pl": "Koszulka kosztuje dwa euro." },
+    { "id": "cuatro-cincuenta", "es": "Cuesta cuatro euros cincuenta.", "pl": "Kosztuje cztery euro pięćdziesiąt.", "alt": { "es": ["Cuesta cuatro euros con cincuenta céntimos.", "Cuesta cuatro cincuenta."] }, "note": "4,50 € = cuatro (euros) (con) cincuenta (céntimos)." },
+    { "id": "cuanto-cuestan", "es": "¿Cuánto cuestan los pantalones?", "pl": "Ile kosztują spodnie?" },
+    { "id": "cuanto-vale", "es": "¿Cuánto vale?", "pl": "Ile to kosztuje?", "alt": { "es": ["¿Cuánto cuesta?"] } },
+    { "id": "euro", "es": "el euro", "pl": "euro" },
+    { "id": "centimo", "es": "el céntimo", "pl": "cent / eurocent", "alt": { "pl": ["cent"] } },
+    { "id": "dolar", "es": "el dólar", "pl": "dolar" },
+    { "id": "libra", "es": "la libra", "pl": "funt" },
+    { "id": "caro", "es": "caro/a", "pl": "drogi" },
+    { "id": "supercaro", "es": "supercaro/a", "pl": "bardzo drogi / strasznie drogi", "alt": { "pl": ["bardzo drogi"] } },
+    { "id": "barato", "es": "barato/a", "pl": "tani" },
+    { "id": "superbarato", "es": "superbarato/a", "pl": "bardzo tani / strasznie tani", "alt": { "pl": ["bardzo tani"] } },
+    { "id": "gratis", "es": "gratis", "pl": "za darmo / darmowy", "alt": { "pl": ["za darmo", "darmowy"] } },
+    { "id": "ganga", "es": "una ganga", "pl": "okazja (cenowa)", "alt": { "pl": ["okazja"] }, "example": { "es": "¡Es una ganga!", "pl": "To okazja!" } },
+    { "id": "precio", "es": "el precio", "pl": "cena" }
+  ]
+}

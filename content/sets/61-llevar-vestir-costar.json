@@ -1,0 +1,32 @@
+{
+  "slug": "llevar-vestir-costar",
+  "title": "Llevar, vestir, costar y valer",
+  "description": "Four verbs for clothes and prices, in every form.",
+  "emoji": "🏷️",
+  "accent": "blue",
+  "unit": "A1 · Unidad 4 · Verbos",
+  "cards": [
+    { "id": "llevo", "es": "(yo) llevo", "pl": "(ja) noszę / mam na sobie", "alt": { "pl": ["(ja) noszę"] }, "note": "llevar is regular: llevo, llevas, lleva, llevamos, lleváis, llevan." },
+    { "id": "llevas", "es": "(tú) llevas", "pl": "(ty) nosisz", "alt": { "pl": ["(ty) masz na sobie"] } },
+    { "id": "lleva", "es": "(él) lleva", "pl": "(on/ona) nosi", "alt": { "pl": ["(on/ona) ma na sobie"] } },
+    { "id": "llevamos", "es": "(nosotros) llevamos", "pl": "(my) nosimy" },
+    { "id": "llevais", "es": "(vosotros) lleváis", "pl": "(wy) nosicie" },
+    { "id": "llevan", "es": "(ellos) llevan", "pl": "(oni) noszą" },
+    { "id": "vestir", "es": "vestir", "pl": "ubierać (kogoś) / ubierać się (w jakiś sposób)", "alt": { "pl": ["ubierać"] }, "note": "e → i: visto, vistes, viste, vestimos, vestís, visten." },
+    { "id": "visto", "es": "(yo) visto", "pl": "(ja) ubieram (się)", "alt": { "pl": ["(ja) ubieram"] } },
+    { "id": "vistes", "es": "(tú) vistes", "pl": "(ty) ubierasz (się)", "alt": { "pl": ["(ty) ubierasz"] } },
+    { "id": "viste", "es": "(él) viste", "pl": "(on/ona) ubiera (się)", "alt": { "pl": ["(on/ona) ubiera"] } },
+    { "id": "vestimos", "es": "(nosotros) vestimos", "pl": "(my) ubieramy (się)", "alt": { "pl": ["(my) ubieramy"] }, "note": "No i for nosotros / vosotros: vestimos, vestís." },
+    { "id": "vestis", "es": "(vosotros) vestís", "pl": "(wy) ubieracie (się)", "alt": { "pl": ["(wy) ubieracie"] } },
+    { "id": "visten", "es": "(ellos) visten", "pl": "(oni) ubierają (się)", "alt": { "pl": ["(oni) ubierają"] } },
+    { "id": "costar", "es": "costar", "pl": "kosztować", "hint": { "pl": "nie valer" }, "note": "o → ue: cuesta (one thing), cuestan (several)." },
+    { "id": "cuesta", "es": "cuesta", "pl": "kosztuje", "hint": { "pl": "costar" }, "example": { "es": "¿Cuánto cuesta la camiseta?", "pl": "Ile kosztuje koszulka?" } },
+    { "id": "cuestan", "es": "cuestan", "pl": "kosztują", "hint": { "pl": "costar" }, "example": { "es": "¿Cuánto cuestan los zapatos?", "pl": "Ile kosztują buty?" } },
+    { "id": "cuesto", "es": "(yo) cuesto", "pl": "(ja) kosztuję" },
+    { "id": "costamos", "es": "(nosotros) costamos", "pl": "(my) kosztujemy", "note": "No ue for nosotros / vosotros: costamos, costáis." },
+    { "id": "valer", "es": "valer", "pl": "kosztować / być wartym", "alt": { "pl": ["być wartym"] }, "note": "Irregular yo: valgo, vales, vale, valemos, valéis, valen. ¿Cuánto vale? = ¿Cuánto cuesta?" },
+    { "id": "valgo", "es": "(yo) valgo", "pl": "(ja) jestem wart", "alt": { "pl": ["(ja) jestem warta"] } },
+    { "id": "vale", "es": "vale", "pl": "kosztuje / jest wart", "alt": { "pl": ["jest wart"] }, "hint": { "pl": "valer" }, "note": "Also «OK» in Spain: ¡Vale!" },
+    { "id": "valen", "es": "valen", "pl": "kosztują / są warte", "alt": { "pl": ["są warte"] }, "hint": { "pl": "valer" } }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "zapatos-accesorios",
+  "title": "Zapatos, ropa interior y accesorios",
+  "description": "Shoes, underwear and jewellery: botas, calcetines, pendientes, reloj…",
+  "emoji": "👟",
+  "accent": "green",
+  "unit": "A1 · Unidad 4 · La ropa",
+  "cards": [
+    { "id": "zapatos", "es": "los zapatos", "pl": "buty" },
+    { "id": "zapatillas", "es": "las zapatillas", "pl": "buty sportowe / sneakersy / kapcie", "alt": { "pl": ["sneakersy", "buty sportowe", "kapcie"] } },
+    { "id": "zapatos-tacon", "es": "los zapatos de tacón", "pl": "buty na obcasie / szpilki", "alt": { "pl": ["buty na obcasie", "szpilki"] } },
+    { "id": "botas", "es": "las botas", "pl": "kozaki / buty za kostkę", "alt": { "pl": ["kozaki"] } },
+    { "id": "sandalias", "es": "las sandalias", "pl": "sandały" },
+    { "id": "chanclas", "es": "las chanclas", "pl": "klapki / japonki", "alt": { "pl": ["klapki", "japonki"] } },
+    { "id": "ropa-interior", "es": "la ropa interior", "pl": "bielizna" },
+    { "id": "calzoncillos", "es": "los calzoncillos", "pl": "bokserki / slipy (męskie)", "alt": { "pl": ["bokserki", "slipy"] } },
+    { "id": "bragas", "es": "las bragas", "pl": "majtki (damskie)", "alt": { "pl": ["majtki"] } },
+    { "id": "sujetador", "es": "el sujetador", "pl": "biustonosz / stanik", "alt": { "pl": ["stanik", "biustonosz"] } },
+    { "id": "calcetines", "es": "los calcetines", "pl": "skarpetki" },
+    { "id": "medias", "es": "las medias", "pl": "rajstopy" },
+    { "id": "accesorios", "es": "los accesorios", "pl": "dodatki / akcesoria", "alt": { "pl": ["dodatki", "akcesoria"] } },
+    { "id": "reloj", "es": "el reloj", "pl": "zegarek" },
+    { "id": "anillo", "es": "el anillo", "pl": "pierścionek" },
+    { "id": "pulsera", "es": "la pulsera", "pl": "bransoletka" },
+    { "id": "pendientes", "es": "los pendientes", "pl": "kolczyki", "note": "One: un pendiente." },
+    { "id": "collar", "es": "el collar", "pl": "naszyjnik", "hint": { "pl": "nie cadena" } },
+    { "id": "cadena", "es": "la cadena", "pl": "łańcuszek", "alt": { "pl": ["naszyjnik"] } },
+    { "id": "gafas-de-sol", "es": "las gafas de sol", "pl": "okulary przeciwsłoneczne" },
+    { "id": "hoy-llevo", "es": "Hoy llevo una camiseta negra, unos pantalones cortos y una gorra marrón.", "pl": "Dziś mam na sobie czarną koszulkę, krótkie spodenki i brązową czapkę." },
+    { "id": "llevo-pulsera", "es": "Llevo una pulsera, una cadena, unos calcetines y unas zapatillas.", "pl": "Mam na sobie bransoletkę, łańcuszek, skarpetki i sneakersy.", "note": "unos calcetines (masculine plural) — not «una»." }
+  ]
+}

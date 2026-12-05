@@ -1,0 +1,31 @@
+{
+  "slug": "describete",
+  "title": "Descríbete a ti mismo",
+  "description": "Model sentences for describing yourself and your ideal partner.",
+  "emoji": "🪪",
+  "accent": "green",
+  "unit": "A1 · Unidad 5 · Descripción de personas",
+  "cards": [
+    { "id": "medir", "es": "medir", "pl": "mierzyć (mieć wzrost)", "alt": { "pl": ["mierzyć"] }, "note": "e → i: mido, mides, mide… Mido 1,72 = Mam 1,72 m wzrostu." },
+    { "id": "pesar", "es": "pesar", "pl": "ważyć" },
+    { "id": "soy-bajito", "es": "Yo soy bajito, mido 1,72.", "pl": "Jestem niski, mam 1,72 m wzrostu.", "note": "1,72 = uno setenta y dos." },
+    { "id": "peso-68", "es": "Peso 68 kilos.", "pl": "Ważę 68 kilogramów.", "alt": { "pl": ["Ważę 68 kilo."] } },
+    { "id": "pelo-rubio", "es": "Tengo el pelo rubio.", "pl": "Mam blond włosy.", "alt": { "pl": ["Mam jasne włosy."] } },
+    { "id": "soy-joven", "es": "Soy joven, tengo 30 años.", "pl": "Jestem młody, mam 30 lat." },
+    { "id": "soy-grande", "es": "Soy grande, mido ciento ochenta y ocho centímetros y peso noventa y cinco kilos.", "pl": "Jestem duży, mam 188 cm wzrostu i ważę 95 kg." },
+    { "id": "ni-gordo", "es": "No soy ni gordo ni delgado.", "pl": "Nie jestem ani gruby, ani szczupły.", "note": "no… ni… ni… = ani… ani…" },
+    { "id": "fuerte-musculoso", "es": "Soy fuerte y musculoso.", "pl": "Jestem silny i umięśniony." },
+    { "id": "ni-pecas", "es": "No tengo ni pecas, ni lunares, ni arrugas.", "pl": "Nie mam ani piegów, ani pieprzyków, ani zmarszczek." },
+    { "id": "nariz-ojos-boca", "es": "Tengo la nariz pequeña, los ojos marrones y la boca grande.", "pl": "Mam mały nos, brązowe oczy i duże usta." },
+    { "id": "soy-calvo", "es": "Soy calvo.", "pl": "Jestem łysy." },
+    { "id": "ni-bigote", "es": "No llevo ni bigote ni gafas.", "pl": "Nie noszę ani wąsów, ani okularów." },
+    { "id": "llevo-pendiente", "es": "Llevo un pendiente.", "pl": "Noszę kolczyk." },
+    { "id": "no-tatuajes", "es": "No tengo tatuajes porque no me gustan.", "pl": "Nie mam tatuaży, bo mi się nie podobają.", "note": "no me gustan (plural: los tatuajes) — not «no mi gusto»." },
+    { "id": "sincero-idealista", "es": "Soy sincero e idealista.", "pl": "Jestem szczery i idealistyczny.", "note": "y → e before a word starting with i-: sincero e idealista." },
+    { "id": "principe-azul", "es": "¿Cómo es tu príncipe azul?", "pl": "Jaki jest twój książę z bajki?" },
+    { "id": "chica-suenos", "es": "¿Cómo es la chica de tus sueños?", "pl": "Jaka jest dziewczyna twoich marzeń?" },
+    { "id": "describete", "es": "Descríbete a ti mismo.", "pl": "Opisz samego siebie.", "alt": { "es": ["Descríbete a ti misma."], "pl": ["Opisz siebie."] } },
+    { "id": "presentate", "es": "Preséntate al resto de la clase.", "pl": "Przedstaw się reszcie klasy." },
+    { "id": "como-es", "es": "¿Cómo es?", "pl": "Jaki / Jaka jest?", "alt": { "pl": ["Jaki jest?", "Jaka jest?"] }, "note": "¿Cómo es? = appearance or character (ser). ¿Cómo está? = how is he/she today (estar)." }
+  ]
+}

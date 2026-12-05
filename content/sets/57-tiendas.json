@@ -1,0 +1,32 @@
+{
+  "slug": "tiendas",
+  "title": "Las tiendas",
+  "description": "Where do you buy it? From the carnicería to the estanco.",
+  "emoji": "🏪",
+  "accent": "green",
+  "unit": "A1 · Unidad 4 · ¿Dónde compras?",
+  "cards": [
+    { "id": "donde-compras-ropa", "es": "¿Dónde compras tú ropa?", "pl": "Gdzie kupujesz ubrania?" },
+    { "id": "tiendas-pequenas", "es": "Yo compro ropa en tiendas pequeñas.", "pl": "Kupuję ubrania w małych sklepach." },
+    { "id": "por-internet", "es": "Yo compro ropa por internet.", "pl": "Kupuję ubrania przez internet." },
+    { "id": "segunda-mano", "es": "de segunda mano", "pl": "z drugiej ręki / używany", "alt": { "pl": ["z drugiej ręki", "używany"] }, "example": { "es": "Siempre compro ropa de segunda mano.", "pl": "Zawsze kupuję używane ubrania." } },
+    { "id": "carniceria", "es": "la carnicería", "pl": "sklep mięsny / rzeźnik", "alt": { "pl": ["sklep mięsny", "mięsny"] }, "note": "-ería = shop: carne → carnicería, fruta → frutería, zapato → zapatería…" },
+    { "id": "fruteria", "es": "la frutería", "pl": "sklep owocowy / warzywniak", "alt": { "pl": ["warzywniak", "sklep z owocami"] } },
+    { "id": "zapateria", "es": "la zapatería", "pl": "sklep obuwniczy", "alt": { "pl": ["obuwniczy"] } },
+    { "id": "joyeria", "es": "la joyería", "pl": "jubiler / sklep jubilerski", "alt": { "pl": ["jubiler"] } },
+    { "id": "pescaderia", "es": "la pescadería", "pl": "sklep rybny", "alt": { "pl": ["rybny"] } },
+    { "id": "libreria", "es": "la librería", "pl": "księgarnia", "note": "False friend: librería = księgarnia; biblioteka = la biblioteca." },
+    { "id": "farmacia", "es": "la farmacia", "pl": "apteka" },
+    { "id": "estanco", "es": "el estanco", "pl": "kiosk z tytoniem / trafika", "alt": { "pl": ["trafika", "sklep tytoniowy"] }, "note": "Spanish shop selling tobacco and stamps." },
+    { "id": "pasteleria", "es": "la pastelería", "pl": "cukiernia" },
+    { "id": "panaderia", "es": "la panadería", "pl": "piekarnia" },
+    { "id": "gasolinera", "es": "la gasolinera", "pl": "stacja benzynowa" },
+    { "id": "perfumeria", "es": "la perfumería", "pl": "perfumeria" },
+    { "id": "drogueria", "es": "la droguería", "pl": "drogeria" },
+    { "id": "papeleria", "es": "la papelería", "pl": "sklep papierniczy", "alt": { "pl": ["papierniczy"] } },
+    { "id": "optica", "es": "la óptica", "pl": "optyk / zakład optyczny", "alt": { "pl": ["optyk"] } },
+    { "id": "tienda-deportes", "es": "la tienda de deportes", "pl": "sklep sportowy" },
+    { "id": "tienda", "es": "la tienda", "pl": "sklep" },
+    { "id": "comprar", "es": "comprar", "pl": "kupować" }
+  ]
+}
