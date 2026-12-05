@@ -1,0 +1,33 @@
+{
+  "slug": "verbos-como-gustar",
+  "title": "Verbos como gustar",
+  "description": "interesar, preocupar, molestar, aburrir, apetecer, dar miedo, caer bien… and how to use them.",
+  "emoji": "🎢",
+  "accent": "green",
+  "unit": "A1 · Unidad 5 · Verbos como gustar",
+  "cards": [
+    { "id": "encantar", "es": "me encanta/n", "pl": "uwielbiam / bardzo lubię", "alt": { "es": ["me encanta", "me encantan"], "pl": ["uwielbiam", "bardzo lubię"] } },
+    { "id": "interesar", "es": "me interesa/n", "pl": "interesuje mnie / interesuję się", "alt": { "es": ["me interesa", "me interesan"], "pl": ["interesuje mnie", "interesuję się", "interesują mnie"] } },
+    { "id": "preocupar", "es": "me preocupa/n", "pl": "martwi mnie / martwię się", "alt": { "es": ["me preocupa", "me preocupan"], "pl": ["martwi mnie", "martwię się"] } },
+    { "id": "importar", "es": "me importa/n", "pl": "obchodzi mnie / jest dla mnie ważne", "alt": { "es": ["me importa", "me importan"], "pl": ["obchodzi mnie", "jest dla mnie ważne"] } },
+    { "id": "molestar", "es": "me molesta/n", "pl": "przeszkadza mi", "alt": { "es": ["me molesta", "me molestan"], "pl": ["przeszkadzają mi"] } },
+    { "id": "aburrir", "es": "me aburre/n", "pl": "nudzi mnie", "alt": { "es": ["me aburre", "me aburren"] }, "note": "Spelling: aburrir — one b, double r." },
+    { "id": "divertir", "es": "me divierte/n", "pl": "bawi mnie", "alt": { "es": ["me divierte", "me divierten"] }, "note": "e → ie: divierte." },
+    { "id": "apetecer", "es": "me apetece/n", "pl": "mam ochotę (na coś)", "alt": { "es": ["me apetece", "me apetecen"], "pl": ["mam ochotę", "mam na coś ochotę"] } },
+    { "id": "volver-loco", "es": "me vuelve/n loco/a", "pl": "szaleję za (czymś)", "alt": { "es": ["me vuelve loco", "me vuelven loco", "me vuelve loca", "me vuelven loca"], "pl": ["szaleję za", "szaleję za czymś"] }, "note": "loco/a agrees with the person: A Julia le vuelve loca el helado." },
+    { "id": "poner-nervioso", "es": "me pone/n nervioso/a", "pl": "denerwuje mnie / stresuje mnie", "alt": { "es": ["me pone nervioso", "me ponen nervioso", "me pone nerviosa", "me ponen nerviosa"], "pl": ["stresuje mnie", "denerwuje mnie"] } },
+    { "id": "dar-pena", "es": "me da/n pena", "pl": "szkoda mi / jest mi przykro", "alt": { "es": ["me da pena", "me dan pena"], "pl": ["szkoda mi", "jest mi przykro"] }, "hint": { "pl": "nie lástima" } },
+    { "id": "dar-lastima", "es": "me da/n lástima", "pl": "szkoda mi / żal mi", "alt": { "es": ["me da lástima", "me dan lástima"], "pl": ["żal mi"] }, "hint": { "pl": "nie pena" } },
+    { "id": "dar-miedo", "es": "me da/n miedo", "pl": "boję się (czegoś) / przeraża mnie", "alt": { "es": ["me da miedo", "me dan miedo"], "pl": ["boję się", "przeraża mnie"] } },
+    { "id": "dar-asco", "es": "me da/n asco", "pl": "brzydzę się / obrzydza mnie", "alt": { "es": ["me da asco", "me dan asco"], "pl": ["brzydzę się", "obrzydza mnie"] } },
+    { "id": "caer-bien", "es": "me cae/n bien", "pl": "lubię (kogoś)", "alt": { "es": ["me cae bien", "me caen bien"], "pl": ["lubię"] }, "note": "For people: Me caen bien los polacos." },
+    { "id": "caer-mal", "es": "me cae/n mal", "pl": "nie lubię (kogoś)", "alt": { "es": ["me cae mal", "me caen mal"], "pl": ["nie lubię"] } },
+    { "id": "quedar-bien", "es": "me queda/n bien", "pl": "pasuje mi / dobrze mi w tym", "alt": { "es": ["me queda bien", "me quedan bien"], "pl": ["pasuje mi", "dobrze mi w tym"] }, "note": "Clothes and accessories: Me quedan bien las gafas." },
+    { "id": "quedar-mal", "es": "me queda/n mal", "pl": "nie pasuje mi / źle mi w tym", "alt": { "es": ["me queda mal", "me quedan mal"], "pl": ["nie pasuje mi", "źle mi w tym"] } },
+    { "id": "parecer", "es": "me parece/n", "pl": "wydaje mi się / uważam, że jest", "alt": { "es": ["me parece", "me parecen"], "pl": ["wydaje mi się"] }, "example": { "es": "A los estudiantes les parece muy interesante la clase de Historia.", "pl": "Studentom lekcja historii wydaje się bardzo ciekawa." } },
+    { "id": "doler", "es": "me duele/n", "pl": "boli mnie / bolą mnie", "alt": { "es": ["me duele", "me duelen"], "pl": ["boli mnie", "bolą mnie"] } },
+    { "id": "pronombres", "es": "me, te, le, nos, os, les", "pl": "mi/mnie, ci/cię, mu/jej, nam/nas, wam/was, im/ich", "note": "The same pronouns for every verb like gustar." },
+    { "id": "ruido", "es": "el ruido", "pl": "hałas" },
+    { "id": "humo", "es": "el humo del tabaco", "pl": "dym tytoniowy", "alt": { "pl": ["dym papierosowy"] } }
+  ]
+}
