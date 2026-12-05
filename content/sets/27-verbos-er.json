@@ -1,0 +1,29 @@
+{
+  "slug": "verbos-er",
+  "title": "Verbos en -er",
+  "description": "Regular -er verbs: comer, beber, aprender, leer, correr, creer…",
+  "emoji": "📖",
+  "accent": "green",
+  "unit": "A1 · Unidad 2 · Verbos regulares",
+  "cards": [
+    { "id": "comer", "es": "comer", "pl": "jeść", "example": { "es": "Pedro y yo no comemos carne.", "pl": "Pedro i ja nie jemy mięsa." } },
+    { "id": "beber", "es": "beber", "pl": "pić" },
+    { "id": "aprender", "es": "aprender", "pl": "uczyć się (czegoś)", "alt": { "pl": ["uczyć się"] }, "note": "aprender = learn; enseñar = teach." },
+    { "id": "vender", "es": "vender", "pl": "sprzedawać" },
+    { "id": "correr", "es": "correr", "pl": "biegać / biec", "example": { "es": "Julia y Lola corren todas las tardes por el parque.", "pl": "Julia i Lola biegają każdego popołudnia po parku." } },
+    { "id": "leer", "es": "leer", "pl": "czytać", "example": { "es": "Ella lee el periódico todos los días.", "pl": "Ona codziennie czyta gazetę." } },
+    { "id": "ver", "es": "ver", "pl": "widzieć / oglądać", "note": "Yo veo (with an extra e). Ver la tele — oglądać telewizję." },
+    { "id": "romper", "es": "romper", "pl": "łamać / psuć / tłuc", "alt": { "pl": ["łamać", "psuć", "tłuc"] } },
+    { "id": "comprender", "es": "comprender", "pl": "rozumieć","note": "Synonym: entender (e → ie: entiendo)." },
+    { "id": "responder", "es": "responder", "pl": "odpowiadać" },
+    { "id": "prometer", "es": "prometer", "pl": "obiecywać" },
+    { "id": "creer", "es": "creer", "pl": "wierzyć / sądzić", "example": { "es": "Yo creo que…", "pl": "Sądzę, że…" } },
+    { "id": "deber", "es": "deber", "pl": "musieć / być winnym", "alt": { "pl": ["musieć", "powinien"] }, "note": "Debo estudiar — muszę / powinienem się uczyć." },
+    { "id": "poseer", "es": "poseer", "pl": "posiadać" },
+    { "id": "meter", "es": "meter", "pl": "wkładać" },
+    { "id": "esconder", "es": "esconder", "pl": "chować / ukrywać" },
+    { "id": "temer", "es": "temer", "pl": "bać się / obawiać się", "alt": { "pl": ["bać się"] } },
+    { "id": "toser", "es": "toser", "pl": "kaszleć" },
+    { "id": "depender", "es": "depender (de)", "pl": "zależeć (od)", "example": { "es": "Depende de ti.", "pl": "To zależy od ciebie." } }
+  ]
+}

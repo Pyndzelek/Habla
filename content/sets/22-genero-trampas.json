@@ -1,0 +1,30 @@
+{
+  "slug": "genero-trampas",
+  "title": "¿El o la? Las trampas",
+  "description": "Nouns whose gender doesn't follow the -o / -a rule, and nouns for both.",
+  "emoji": "⚖️",
+  "accent": "purple",
+  "unit": "A1 · Unidad 1 · El género",
+  "cards": [
+    { "id": "dia", "es": "el día", "pl": "dzień", "note": "Ends in -a but masculine: el día, buenos días." },
+    { "id": "problema", "es": "el problema", "pl": "problem", "note": "Most nouns in -ma (from Greek) are masculine: el problema, el tema, el programa, el sistema, el clima, el idioma." },
+    { "id": "tema", "es": "el tema", "pl": "temat", "note": "-ma → masculine." },
+    { "id": "programa", "es": "el programa", "pl": "program", "note": "-ma → masculine." },
+    { "id": "sistema", "es": "el sistema", "pl": "system", "note": "-ma → masculine." },
+    { "id": "clima", "es": "el clima", "pl": "klimat", "note": "-ma → masculine." },
+    { "id": "idioma", "es": "el idioma", "pl": "język (mowa)", "alt": { "pl": ["język"] }, "note": "-ma → masculine. Synonym: la lengua." },
+    { "id": "mapa", "es": "el mapa", "pl": "mapa", "note": "Ends in -a but masculine." },
+    { "id": "planeta", "es": "el planeta", "pl": "planeta", "note": "Ends in -a but masculine." },
+    { "id": "sofa", "es": "el sofá", "pl": "sofa / kanapa", "note": "Ends in -á but masculine." },
+    { "id": "mano", "es": "la mano", "pl": "ręka / dłoń", "note": "Ends in -o but feminine: la mano." },
+    { "id": "foto", "es": "la foto", "pl": "zdjęcie", "note": "Feminine — short for la fotografía." },
+    { "id": "moto", "es": "la moto", "pl": "motor / motocykl", "note": "Feminine — short for la motocicleta." },
+    { "id": "radio", "es": "la radio", "pl": "radio", "note": "Feminine in Spain: escucho la radio." },
+    { "id": "gente", "es": "la gente", "pl": "ludzie", "note": "Feminine and singular: la gente es simpática." },
+    { "id": "dinero", "es": "el dinero", "pl": "pieniądze", "note": "Singular in Spanish: el dinero es importante." },
+    { "id": "estudiante", "es": "el/la estudiante", "pl": "student / studentka", "note": "Same form for both — only the article changes." },
+    { "id": "periodista", "es": "el/la periodista", "pl": "dziennikarz / dziennikarka", "note": "-ista: same form for both — el periodista, la periodista." },
+    { "id": "artista", "es": "el/la artista", "pl": "artysta / artystka", "note": "-ista: same form for both." },
+    { "id": "cantante", "es": "el/la cantante", "pl": "piosenkarz / piosenkarka", "note": "-ante: same form for both." }
+  ]
+}

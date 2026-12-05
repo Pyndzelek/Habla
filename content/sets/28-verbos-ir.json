@@ -1,0 +1,30 @@
+{
+  "slug": "verbos-ir",
+  "title": "Verbos en -ir",
+  "description": "Regular -ir verbs: escribir, vivir, abrir, recibir, compartir, decidir…",
+  "emoji": "✍️",
+  "accent": "purple",
+  "unit": "A1 · Unidad 2 · Verbos regulares",
+  "cards": [
+    { "id": "escribir", "es": "escribir", "pl": "pisać", "example": { "es": "José Luis escribe una postal a su novia.", "pl": "José Luis pisze pocztówkę do swojej dziewczyny." } },
+    { "id": "vivir", "es": "vivir", "pl": "mieszkać / żyć", "example": { "es": "Nosotros vivimos muy cerca de la playa.", "pl": "Mieszkamy bardzo blisko plaży." } },
+    { "id": "abrir", "es": "abrir", "pl": "otwierać", "example": { "es": "Los bancos en España abren a las nueve de la mañana.", "pl": "Banki w Hiszpanii otwierają się o dziewiątej rano." } },
+    { "id": "partir", "es": "partir", "pl": "kroić / łamać / wyruszać", "alt": { "pl": ["kroić", "wyruszać", "wyjeżdżać"] }, "hint": { "pl": "na kawałki; też: wyruszać" } },
+    { "id": "subir", "es": "subir", "pl": "wchodzić (na górę) / podnosić", "alt": { "pl": ["wchodzić", "podnosić"] }, "hint": { "pl": "w górę" }, "note": "Opposite: bajar.", "example": { "es": "La profesora sube por las escaleras.", "pl": "Nauczycielka wchodzi po schodach." } },
+    { "id": "asistir", "es": "asistir (a)", "pl": "uczęszczać (na) / brać udział (w)", "alt": { "pl": ["uczęszczać", "brać udział"] }, "note": "False friend: asistir a clase = chodzić na zajęcia, not «assist»." },
+    { "id": "insistir", "es": "insistir", "pl": "nalegać" },
+    { "id": "recibir", "es": "recibir", "pl": "otrzymywać / dostawać" },
+    { "id": "compartir", "es": "compartir", "pl": "dzielić się", "hint": { "pl": "z kimś" } },
+    { "id": "dividir", "es": "dividir", "pl": "dzielić", "hint": { "pl": "na części" } },
+    { "id": "repartir", "es": "repartir", "pl": "rozdzielać / rozdawać / roznosić", "alt": { "pl": ["rozdawać", "rozdzielać"] } },
+    { "id": "cubrir", "es": "cubrir", "pl": "przykrywać / pokrywać", "alt": { "pl": ["przykrywać"] } },
+    { "id": "cumplir", "es": "cumplir", "pl": "spełniać / dotrzymywać", "alt": { "pl": ["spełniać"] }, "note": "Cumplir años — mieć urodziny: hoy cumplo 20 años." },
+    { "id": "permitir", "es": "permitir", "pl": "pozwalać" },
+    { "id": "decidir", "es": "decidir", "pl": "decydować" },
+    { "id": "admitir", "es": "admitir", "pl": "przyznawać / przyjmować", "alt": { "pl": ["przyznawać"] } },
+    { "id": "existir", "es": "existir", "pl": "istnieć" },
+    { "id": "prohibir", "es": "prohibir", "pl": "zabraniać", "note": "Prohibido fumar — palenie wzbronione." },
+    { "id": "describir", "es": "describir", "pl": "opisywać" },
+    { "id": "sufrir", "es": "sufrir", "pl": "cierpieć" }
+  ]
+}

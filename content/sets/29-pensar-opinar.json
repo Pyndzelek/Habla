@@ -1,0 +1,29 @@
+{
+  "slug": "pensar-opinar",
+  "title": "Pensar, empezar y opinar",
+  "description": "e → ie verbs like querer, and five ways to say «I think».",
+  "emoji": "💭",
+  "accent": "blue",
+  "unit": "A1 · Unidad 2 · e → ie",
+  "cards": [
+    { "id": "entender", "es": "entender", "pl": "rozumieć", "note": "e → ie: entiendo, entiendes, entiende, entendemos, entendéis, entienden." },
+    { "id": "entiendo", "es": "(yo) entiendo", "pl": "(ja) rozumiem", "example": { "es": "No entiendo.", "pl": "Nie rozumiem." } },
+    { "id": "pensar", "es": "pensar", "pl": "myśleć", "note": "e → ie: pienso, piensas, piensa, pensamos, pensáis, piensan." },
+    { "id": "pienso", "es": "(yo) pienso", "pl": "(ja) myślę" },
+    { "id": "cerrar", "es": "cerrar", "pl": "zamykać", "note": "e → ie: cierro, cierras, cierra, cerramos, cerráis, cierran. Opposite: abrir." },
+    { "id": "cierro", "es": "(yo) cierro", "pl": "(ja) zamykam" },
+    { "id": "empezar", "es": "empezar", "pl": "zaczynać", "hint": { "pl": "nie comenzar" }, "note": "e → ie: empiezo, empiezas, empieza, empezamos, empezáis, empiezan." },
+    { "id": "empiezo", "es": "(yo) empiezo", "pl": "(ja) zaczynam", "hint": { "pl": "nie comienzo" } },
+    { "id": "comenzar", "es": "comenzar", "pl": "zaczynać", "hint": { "pl": "nie empezar" }, "note": "Same meaning as empezar, same change: comienzo, comienzas…" },
+    { "id": "comienzo", "es": "(yo) comienzo", "pl": "(ja) zaczynam", "hint": { "pl": "nie empiezo" } },
+    { "id": "queremos", "es": "(nosotros) queremos", "pl": "(my) chcemy", "note": "Nosotros and vosotros keep the e: queremos, queréis — like pensamos, cerráis." },
+    { "id": "quiero-deseo", "es": "Quiero ser abogado.", "pl": "Chcę być prawnikiem.", "note": "Querer + infinitive expresses a wish or a plan (expresa un deseo, un plan)." },
+    { "id": "para-mi", "es": "Para mí…", "pl": "Dla mnie… / Moim zdaniem…", "alt": { "pl": ["Dla mnie", "Moim zdaniem"] }, "hint": { "pl": "dla mnie" } },
+    { "id": "en-mi-opinion", "es": "En mi opinión…", "pl": "Moim zdaniem… / W mojej opinii…", "hint": { "pl": "opinia" } },
+    { "id": "creo-que", "es": "Yo creo que…", "pl": "Sądzę, że… / Wydaje mi się, że…", "alt": { "es": ["Creo que"] } },
+    { "id": "pienso-que", "es": "Yo pienso que…", "pl": "Myślę, że…", "alt": { "es": ["Pienso que"] } },
+    { "id": "opino-que", "es": "Yo opino que…", "pl": "Uważam, że…", "alt": { "es": ["Opino que"] } },
+    { "id": "opinar", "es": "opinar", "pl": "uważać / mieć zdanie", "alt": { "pl": ["uważać"] } },
+    { "id": "le-gustaria", "es": "A él le gustaría ser actor.", "pl": "On chciałby być aktorem.", "note": "a él / a ella + le + gustaría + ser + profesión." }
+  ]
+}

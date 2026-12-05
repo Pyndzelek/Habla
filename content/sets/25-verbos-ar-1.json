@@ -1,0 +1,30 @@
+{
+  "slug": "verbos-ar-1",
+  "title": "Verbos en -ar I",
+  "description": "Regular -ar verbs: hablar, trabajar, estudiar, bailar, viajar…",
+  "emoji": "🗣️",
+  "accent": "blue",
+  "unit": "A1 · Unidad 2 · Verbos regulares",
+  "cards": [
+    { "id": "cantar", "es": "cantar", "pl": "śpiewać" },
+    { "id": "hablar", "es": "hablar", "pl": "mówić / rozmawiać", "example": { "es": "Hablo un poco de francés.", "pl": "Mówię trochę po francusku." } },
+    { "id": "trabajar", "es": "trabajar", "pl": "pracować", "example": { "es": "Mi hermano trabaja en una tienda de ropa.", "pl": "Mój brat pracuje w sklepie odzieżowym." } },
+    { "id": "estudiar", "es": "estudiar", "pl": "uczyć się / studiować","example": { "es": "¿Dónde estudiáis vosotros?", "pl": "Gdzie studiujecie?" } },
+    { "id": "amar", "es": "amar", "pl": "kochać", "note": "Stronger and more literary than querer." },
+    { "id": "mirar", "es": "mirar", "pl": "patrzeć / oglądać", "hint": { "pl": "patrzeć" } },
+    { "id": "bailar", "es": "bailar", "pl": "tańczyć", "example": { "es": "Julia baila muy bien flamenco.", "pl": "Julia bardzo dobrze tańczy flamenco." } },
+    { "id": "necesitar", "es": "necesitar", "pl": "potrzebować" },
+    { "id": "caminar", "es": "caminar", "pl": "chodzić (pieszo) / iść", "alt": { "pl": ["chodzić", "iść"] }, "hint": { "pl": "pieszo" } },
+    { "id": "andar", "es": "andar", "pl": "chodzić", "hint": { "pl": "nie caminar" }, "note": "Also used for how things go: ¿Cómo andas? — Jak leci?" },
+    { "id": "cambiar", "es": "cambiar", "pl": "zmieniać / wymieniać" },
+    { "id": "nadar", "es": "nadar", "pl": "pływać", "example": { "es": "Carlos nada en el mar.", "pl": "Carlos pływa w morzu." } },
+    { "id": "viajar", "es": "viajar", "pl": "podróżować" },
+    { "id": "llorar", "es": "llorar", "pl": "płakać" },
+    { "id": "besar", "es": "besar", "pl": "całować" },
+    { "id": "completar", "es": "completar", "pl": "uzupełniać / wypełniać" },
+    { "id": "buscar", "es": "buscar", "pl": "szukać" },
+    { "id": "saludar", "es": "saludar", "pl": "witać / pozdrawiać", "alt": { "pl": ["witać się"] } },
+    { "id": "esperar", "es": "esperar", "pl": "czekać / mieć nadzieję" },
+    { "id": "desayunar", "es": "desayunar", "pl": "jeść śniadanie", "example": { "es": "¿Qué desayunas normalmente?", "pl": "Co zwykle jesz na śniadanie?" } }
+  ]
+}

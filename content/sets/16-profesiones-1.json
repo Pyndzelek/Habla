@@ -6,7 +6,7 @@
   "accent": "blue",
   "unit": "A1 · Unidad 1 · Profesiones",
   "cards": [
-    { "id": "medico", "es": "médico/a", "pl": "lekarz / lekarka", "note": "No article after ser: soy médico.", "example": { "es": "Un médico trabaja en un hospital.", "pl": "Lekarz pracuje w szpitalu." } },
+    { "id": "medico", "es": "médico/a", "pl": "lekarz / lekarka", "note": "Feminine: -o → -a (médica), -or → -ora, -ista / -ante stay the same (only el → la). No article after ser: soy médico.", "example": { "es": "Un médico trabaja en un hospital.", "pl": "Lekarz pracuje w szpitalu." } },
     { "id": "enfermero", "es": "enfermero/a", "pl": "pielęgniarz / pielęgniarka", "example": { "es": "Una enfermera trabaja en un hospital.", "pl": "Pielęgniarka pracuje w szpitalu." } },
     { "id": "profesor", "es": "profesor/a", "pl": "nauczyciel / nauczycielka", "hint": { "pl": "szkoła średnia, uczelnia" }, "note": "-or → -ora for her.", "example": { "es": "Un profesor trabaja en una universidad.", "pl": "Wykładowca pracuje na uniwersytecie." } },
     { "id": "maestro", "es": "maestro/a", "pl": "nauczyciel / nauczycielka", "hint": { "pl": "szkoła podstawowa" }, "example": { "es": "Un maestro trabaja en una escuela.", "pl": "Nauczyciel pracuje w szkole." } },
@@ -15,7 +15,7 @@
     { "id": "conductor", "es": "conductor/a", "pl": "kierowca", "example": { "es": "Un conductor trabaja en un autobús.", "pl": "Kierowca pracuje w autobusie." } },
     { "id": "taxista", "es": "taxista", "pl": "taksówkarz / taksówkarka", "note": "-ista is the same for him and her.", "example": { "es": "Un taxista trabaja en un taxi.", "pl": "Taksówkarz pracuje w taksówce." } },
     { "id": "policia", "es": "policía", "pl": "policjant / policjantka", "note": "Same form for him and her: el policía, la policía.", "example": { "es": "Un policía trabaja en una comisaría.", "pl": "Policjant pracuje na komisariacie." } },
-    { "id": "azafata", "es": "azafata / azafato", "pl": "stewardesa / steward", "example": { "es": "Una azafata trabaja en un avión.", "pl": "Stewardesa pracuje w samolocie." } },
+    { "id": "azafata", "es": "azafata / azafato", "pl": "stewardesa / steward", "hint": { "pl": "nie auxiliar de vuelo" }, "example": { "es": "Una azafata trabaja en un avión.", "pl": "Stewardesa pracuje w samolocie." } },
     { "id": "periodista", "es": "periodista", "pl": "dziennikarz / dziennikarka", "example": { "es": "Un periodista trabaja en un periódico.", "pl": "Dziennikarz pracuje w gazecie." } },
     { "id": "dependiente", "es": "dependiente/a", "pl": "sprzedawca / sprzedawczyni", "example": { "es": "Una dependienta trabaja en una tienda.", "pl": "Sprzedawczyni pracuje w sklepie." } },
     { "id": "cajero", "es": "cajero/a", "pl": "kasjer / kasjerka", "example": { "es": "Una cajera trabaja en un supermercado.", "pl": "Kasjerka pracuje w supermarkecie." } },
@@ -29,6 +29,9 @@
     { "id": "albanil", "es": "albañil", "pl": "murarz / robotnik budowlany", "example": { "es": "Un albañil trabaja en una obra.", "pl": "Murarz pracuje na budowie." } },
     { "id": "bombero", "es": "bombero/a", "pl": "strażak", "example": { "es": "Un bombero trabaja en una estación de bomberos.", "pl": "Strażak pracuje w remizie." } },
     { "id": "payaso", "es": "payaso/a", "pl": "klaun", "example": { "es": "Un payaso trabaja en un circo.", "pl": "Klaun pracuje w cyrku." } },
-    { "id": "actor", "es": "actor / actriz", "pl": "aktor / aktorka", "note": "Irregular feminine: actriz.", "example": { "es": "Un actor trabaja en el teatro.", "pl": "Aktor pracuje w teatrze." } }
+    { "id": "actor", "es": "actor / actriz", "pl": "aktor / aktorka", "note": "Irregular feminine: actriz.", "example": { "es": "Un actor trabaja en el teatro.", "pl": "Aktor pracuje w teatrze." } },
+    { "id": "peluquero", "es": "peluquero/a", "pl": "fryzjer / fryzjerka", "example": { "es": "Soy peluquera.", "pl": "Jestem fryzjerką." } },
+    { "id": "auxiliar-de-vuelo", "es": "auxiliar de vuelo", "pl": "steward / stewardesa", "hint": { "pl": "nie azafata" }, "note": "Neutral, official term — same form for him and her." },
+    { "id": "por-cuenta-propia", "es": "trabajador/a por cuenta propia", "pl": "osoba samozatrudniona", "alt": { "pl": ["samozatrudniony", "samozatrudniona"] } }
   ]
 }

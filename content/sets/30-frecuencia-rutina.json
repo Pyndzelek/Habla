@@ -1,0 +1,31 @@
+{
+  "slug": "frecuencia-rutina",
+  "title": "Todos los días: frecuencia y rutina",
+  "description": "How often and at what time — siempre, nunca, todos los días, a las siete…",
+  "emoji": "⏰",
+  "accent": "green",
+  "unit": "A1 · Unidad 2 · Presente",
+  "cards": [
+    { "id": "todos-los-dias", "es": "todos los días", "pl": "codziennie / każdego dnia" },
+    { "id": "todas-las-semanas", "es": "todas las semanas", "pl": "co tydzień / każdego tygodnia" },
+    { "id": "todas-las-tardes", "es": "todas las tardes", "pl": "każdego popołudnia" },
+    { "id": "todas-las-noches", "es": "todas las noches", "pl": "każdej nocy / co wieczór" },
+    { "id": "todos-los-domingos", "es": "todos los domingos", "pl": "w każdą niedzielę" },
+    { "id": "los-sabados", "es": "los sábados", "pl": "w soboty", "note": "el sábado = w (tę) sobotę; los sábados = w każdą sobotę." },
+    { "id": "normalmente", "es": "normalmente", "pl": "zwykle / normalnie" },
+    { "id": "siempre", "es": "siempre", "pl": "zawsze" },
+    { "id": "nunca", "es": "nunca", "pl": "nigdy", "note": "After the verb you need no: Ana no se maquilla nunca. Before it, no «no»: Ana nunca se maquilla." },
+    { "id": "dos-veces", "es": "dos veces", "pl": "dwa razy", "note": "una vez, dos veces (z → c in the plural)." },
+    { "id": "al-dia", "es": "al día", "pl": "dziennie / na dzień", "example": { "es": "Fuma diez cigarros al día.", "pl": "Pali dziesięć papierosów dziennie." } },
+    { "id": "a-las-siete", "es": "a las siete de la mañana", "pl": "o siódmej rano" },
+    { "id": "a-las-tres", "es": "a las tres de la tarde", "pl": "o trzeciej po południu" },
+    { "id": "a-la-una", "es": "a la una", "pl": "o pierwszej", "note": "Singular for one o'clock: a la una — but a las dos, a las tres…" },
+    { "id": "a-eso-de", "es": "a eso de las nueve de la noche", "pl": "około dziewiątej wieczorem", "note": "a eso de = około (o godzinie)." },
+    { "id": "puntual", "es": "puntual", "pl": "punktualny", "example": { "es": "Los estudiantes llegan puntuales a clase.", "pl": "Studenci przychodzą punktualnie na zajęcia." } },
+    { "id": "levantarse", "es": "levantarse", "pl": "wstawać", "example": { "es": "Todos los días me levanto a las siete.", "pl": "Codziennie wstaję o siódmej." } },
+    { "id": "ducharse", "es": "ducharse", "pl": "brać prysznic", "example": { "es": "Me ducho dos veces al día.", "pl": "Biorę prysznic dwa razy dziennie." } },
+    { "id": "banarse", "es": "bañarse", "pl": "kąpać się", "example": { "es": "Vicente se baña en el mar todos los días.", "pl": "Vicente codziennie kąpie się w morzu." } },
+    { "id": "maquillarse", "es": "maquillarse", "pl": "malować się (robić makijaż)", "alt": { "pl": ["malować się"] }, "note": "Reflexive verbs: me levanto, te levantas, se levanta, nos levantamos, os levantáis, se levantan." },
+    { "id": "salir", "es": "salir", "pl": "wychodzić", "note": "Irregular yo: salgo. Los estudiantes salen a las tres." }
+  ]
+}

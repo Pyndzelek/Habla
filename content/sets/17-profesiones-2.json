@@ -25,10 +25,11 @@
     { "id": "economista", "es": "economista", "pl": "ekonomista / ekonomistka" },
     { "id": "deportista", "es": "deportista", "pl": "sportowiec" },
     { "id": "recepcionista", "es": "recepcionista", "pl": "recepcjonista / recepcjonistka" },
-    { "id": "cura", "es": "cura", "pl": "ksiądz", "note": "Only masculine (el cura)." },
+    { "id": "cura", "es": "cura", "pl": "ksiądz", "note": "Only masculine (el cura). The counterpart in the notes is la monja." },
     { "id": "comercial", "es": "comercial", "pl": "przedstawiciel handlowy", "note": "Same form for him and her." },
     { "id": "chofer", "es": "chófer", "pl": "szofer / kierowca", "hint": { "pl": "nie conductor" }, "note": "Same form for him and her." },
     { "id": "agente", "es": "agente", "pl": "agent / agentka", "note": "Same form for him and her." },
-    { "id": "modelo", "es": "modelo", "pl": "model / modelka", "note": "Same form for him and her: el modelo, la modelo." }
+    { "id": "modelo", "es": "modelo", "pl": "model / modelka", "note": "Same form for him and her: el modelo, la modelo." },
+    { "id": "monja", "es": "la monja", "pl": "zakonnica" }
   ]
 }

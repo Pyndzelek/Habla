@@ -1,0 +1,33 @@
+{
+  "slug": "verbos-ar-2",
+  "title": "Verbos en -ar II",
+  "description": "More regular -ar verbs: cenar, comprar, cocinar, llegar, tocar…",
+  "emoji": "🛒",
+  "accent": "purple",
+  "unit": "A1 · Unidad 2 · Verbos regulares",
+  "cards": [
+    { "id": "cenar", "es": "cenar", "pl": "jeść kolację", "example": { "es": "Los españoles cenan a eso de las nueve de la noche.", "pl": "Hiszpanie jedzą kolację około dziewiątej wieczorem." } },
+    { "id": "escuchar", "es": "escuchar", "pl": "słuchać", "example": { "es": "Nosotros escuchamos la radio en el coche.", "pl": "Słuchamy radia w samochodzie." } },
+    { "id": "preguntar", "es": "preguntar", "pl": "pytać" },
+    { "id": "apagar", "es": "apagar", "pl": "wyłączać / gasić" },
+    { "id": "limpiar", "es": "limpiar", "pl": "sprzątać / czyścić", "example": { "es": "Nosotras limpiamos la casa todas las semanas.", "pl": "Sprzątamy dom co tydzień." } },
+    { "id": "comprar", "es": "comprar", "pl": "kupować" },
+    { "id": "ensenar", "es": "enseñar", "pl": "uczyć (kogoś) / pokazywać", "alt": { "pl": ["uczyć", "pokazywać"] }, "hint": { "pl": "kogoś" }, "note": "enseñar = teach; aprender = learn." },
+    { "id": "pintar", "es": "pintar", "pl": "malować" },
+    { "id": "ayudar", "es": "ayudar", "pl": "pomagać" },
+    { "id": "dibujar", "es": "dibujar", "pl": "rysować" },
+    { "id": "cocinar", "es": "cocinar", "pl": "gotować", "example": { "es": "Mi madre cocina muy bien.", "pl": "Moja mama bardzo dobrze gotuje." } },
+    { "id": "odiar", "es": "odiar", "pl": "nienawidzić" },
+    { "id": "fumar", "es": "fumar", "pl": "palić (papierosy)", "alt": { "pl": ["palić"] }, "example": { "es": "¿Fumas? — No, no fumo.", "pl": "Palisz? — Nie, nie palę." } },
+    { "id": "llegar", "es": "llegar", "pl": "przychodzić / przyjeżdżać / docierać", "alt": { "pl": ["przybywać"] }, "example": { "es": "Los estudiantes llegan puntuales a clase.", "pl": "Studenci przychodzą punktualnie na zajęcia." } },
+    { "id": "tocar", "es": "tocar", "pl": "dotykać / grać (na instrumencie)", "alt": { "pl": ["grać", "dotykać"] }, "example": { "es": "Diego toca muy bien el piano.", "pl": "Diego bardzo dobrze gra na pianinie." } },
+    { "id": "confiar", "es": "confiar", "pl": "ufać" },
+    { "id": "gritar", "es": "gritar", "pl": "krzyczeć" },
+    { "id": "bajar", "es": "bajar", "pl": "schodzić / zjeżdżać / obniżać", "alt": { "pl": ["schodzić"] }, "note": "Opposite: subir." },
+    { "id": "olvidar", "es": "olvidar", "pl": "zapominać" },
+    { "id": "tomar", "es": "tomar", "pl": "brać / pić / jeść", "alt": { "pl": ["brać"] }, "example": { "es": "Yo siempre tomo un té en la pausa.", "pl": "Zawsze piję herbatę na przerwie." }, "note": "Also: tomar el autobús — jechać autobusem." },
+    { "id": "terminar", "es": "terminar", "pl": "kończyć (się)", "alt": { "pl": ["kończyć"] }, "example": { "es": "La clase de español termina a las tres de la tarde.", "pl": "Lekcja hiszpańskiego kończy się o trzeciej po południu." } },
+    { "id": "pasear", "es": "pasear", "pl": "spacerować", "example": { "es": "Lucas y su familia pasean por la playa.", "pl": "Lucas i jego rodzina spacerują po plaży." } },
+    { "id": "entrar", "es": "entrar", "pl": "wchodzić (do środka)", "alt": { "pl": ["wchodzić"] }, "hint": { "pl": "do środka" } }
+  ]
+}
