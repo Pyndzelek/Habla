@@ -1,0 +1,29 @@
+{
+  "slug": "sabes-nadar",
+  "title": "¿Sabes nadar? Habilidades y peticiones",
+  "description": "Saying what you can do with saber, asking with poder, ordering with quería.",
+  "emoji": "🏄",
+  "accent": "blue",
+  "unit": "A1 · Unidad 2",
+  "cards": [
+    { "id": "sabes-nadar", "es": "¿Sabes nadar?", "pl": "Umiesz pływać?", "note": "saber + infinitive = know how to (a skill). Poder = be able / be allowed." },
+    { "id": "se-nadar", "es": "Sí, sé nadar.", "pl": "Tak, umiem pływać.", "alt": { "es": ["Sí, yo sé nadar."] } },
+    { "id": "sabes-conducir", "es": "¿Sabes conducir?", "pl": "Umiesz prowadzić (samochód)?", "alt": { "pl": ["Umiesz prowadzić?"] } },
+    { "id": "se-conducir", "es": "Sí, sé conducir.", "pl": "Tak, umiem prowadzić." },
+    { "id": "sabes-tenis", "es": "¿Sabes jugar al tenis?", "pl": "Umiesz grać w tenisa?" },
+    { "id": "se-tenis", "es": "Sí, sé jugar al tenis.", "pl": "Tak, umiem grać w tenisa.", "alt": { "es": ["Sí, yo sé jugar al tenis."] } },
+    { "id": "montar-bici", "es": "montar en bicicleta", "pl": "jeździć na rowerze", "alt": { "es": ["montar en bici"] } },
+    { "id": "conducir-moto", "es": "conducir una moto", "pl": "jeździć motocyklem / prowadzić motor", "alt": { "pl": ["jeździć motocyklem", "prowadzić motor"] } },
+    { "id": "hacer-surf", "es": "hacer surf", "pl": "surfować" },
+    { "id": "navegar", "es": "navegar", "pl": "żeglować / pływać łodzią / surfować w sieci", "alt": { "pl": ["żeglować"] }, "note": "navegar por internet — przeglądać internet." },
+    { "id": "cantar", "es": "cantar", "pl": "śpiewać" },
+    { "id": "bailar-tango", "es": "bailar tango", "pl": "tańczyć tango" },
+    { "id": "pintar", "es": "pintar", "pl": "malować" },
+    { "id": "esquiar", "es": "esquiar", "pl": "jeździć na nartach" },
+    { "id": "puedes-hablar-despacio", "es": "¿Puedes hablar despacio?", "pl": "Możesz mówić powoli?" },
+    { "id": "queria-cafe", "es": "Quería un café.", "pl": "Poproszę kawę. / Chciałbym kawę.", "alt": { "pl": ["Poproszę kawę.", "Chciałbym kawę.", "Chciałabym kawę."] }, "note": "Quería (imperfect of querer) is the polite way to order or ask for something." },
+    { "id": "queria-cerveza", "es": "Quería una cerveza.", "pl": "Poproszę piwo.", "alt": { "pl": ["Chciałbym piwo.", "Chciałabym piwo."] } },
+    { "id": "queria-hablar", "es": "Quería hablar con el director.", "pl": "Chciałbym porozmawiać z dyrektorem.", "alt": { "pl": ["Chciałabym porozmawiać z dyrektorem."] } },
+    { "id": "hay", "es": "hay", "pl": "jest / są (istnieje)", "alt": { "pl": ["jest", "są"] }, "note": "hay = there is / there are, one form for both: hay un bar, hay dos bares." }
+  ]
+}
