@@ -1,0 +1,31 @@
+{
+  "slug": "doler-bueno",
+  "title": "Me duele la cabeza · bueno o buen",
+  "description": "doler like gustar, tener dolor de, and bueno / buen, grande / gran.",
+  "emoji": "🤕",
+  "accent": "blue",
+  "unit": "A1 · Unidad 3",
+  "cards": [
+    { "id": "doler", "es": "doler", "pl": "boleć", "note": "o → ue, and it works like gustar: me / te / le / nos / os / les + duele (one thing) / duelen (several)." },
+    { "id": "me-duele-cabeza", "es": "Me duele la cabeza.", "pl": "Boli mnie głowa." },
+    { "id": "me-duele-espalda", "es": "Me duele la espalda.", "pl": "Bolą mnie plecy.", "note": "la espalda is singular in Spanish → duele." },
+    { "id": "me-duele-estomago", "es": "Me duele el estómago.", "pl": "Boli mnie brzuch / żołądek.", "alt": { "pl": ["Boli mnie brzuch.", "Boli mnie żołądek."] } },
+    { "id": "me-duelen-pies", "es": "Me duelen los pies.", "pl": "Bolą mnie stopy.", "note": "Plural → duelen." },
+    { "id": "me-duelen-encias", "es": "Me duelen las encías.", "pl": "Bolą mnie dziąsła." },
+    { "id": "te-duele", "es": "¿Te duele?", "pl": "Boli cię?" },
+    { "id": "le-duele", "es": "A ella le duele la cabeza.", "pl": "Ją boli głowa." },
+    { "id": "tengo-dolor-de", "es": "Tengo dolor de cabeza.", "pl": "Mam ból głowy.", "note": "Me duele… = Tengo dolor de… (cabeza, estómago, pies)." },
+    { "id": "cabeza", "es": "la cabeza", "pl": "głowa" },
+    { "id": "espalda", "es": "la espalda", "pl": "plecy" },
+    { "id": "estomago", "es": "el estómago", "pl": "brzuch / żołądek", "alt": { "pl": ["brzuch", "żołądek"] } },
+    { "id": "pie", "es": "el pie / los pies", "pl": "stopa / stopy", "alt": { "es": ["el pie", "los pies"] } },
+    { "id": "encias", "es": "las encías", "pl": "dziąsła" },
+    { "id": "dolor", "es": "el dolor", "pl": "ból" },
+    { "id": "fiebre", "es": "la fiebre", "pl": "gorączka" },
+    { "id": "sopa-buena", "es": "La sopa está muy buena.", "pl": "Zupa jest bardzo dobra.", "note": "buena = adjective (agrees with la sopa)." },
+    { "id": "ejercicios-bien", "es": "Los ejercicios están muy bien.", "pl": "Ćwiczenia są (zrobione) bardzo dobrze.", "alt": { "pl": ["Ćwiczenia są bardzo dobrze zrobione."] }, "note": "bien = adverb (never changes)." },
+    { "id": "hombre-bueno", "es": "Juan es un hombre bueno.", "pl": "Juan jest dobrym człowiekiem.", "alt": { "es": ["Juan es un buen hombre."] }, "note": "bueno → buen before a masculine singular noun: un buen hombre." },
+    { "id": "casa-grande", "es": "María tiene una casa grande.", "pl": "María ma duży dom.", "note": "grande after the noun = size." },
+    { "id": "gran-casa", "es": "María tiene una gran casa.", "pl": "María ma wspaniały dom.", "note": "gran before the noun = great / impressive (for both genders)." }
+  ]
+}

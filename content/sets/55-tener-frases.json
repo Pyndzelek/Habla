@@ -1,0 +1,30 @@
+{
+  "slug": "tener-frases",
+  "title": "Tener en frases",
+  "description": "The completed tener exercise: tienes, tiene, tenemos, tenéis…",
+  "emoji": "🗝️",
+  "accent": "purple",
+  "unit": "A1 · Unidad 1–3 · Tener",
+  "cards": [
+    { "id": "coche-caro", "es": "María tiene un coche muy caro.", "pl": "María ma bardzo drogi samochód.", "note": "María = ella → tiene (not tienes)." },
+    { "id": "apartamento", "es": "Ellos tienen un apartamento en la playa.", "pl": "Oni mają mieszkanie na plaży.", "alt": { "pl": ["Oni mają apartament przy plaży."] } },
+    { "id": "necesito-comer", "es": "Necesito comer porque tengo mucha hambre.", "pl": "Muszę coś zjeść, bo jestem bardzo głodny." },
+    { "id": "muy-jovenes", "es": "Lucas y Marta son muy jóvenes. Tienen 19 años.", "pl": "Lucas i Marta są bardzo młodzi. Mają 19 lat." },
+    { "id": "mucha-sed", "es": "Hace calor y nosotros tenemos mucha sed.", "pl": "Jest gorąco i bardzo chce nam się pić." },
+    { "id": "enfermo-fiebre", "es": "Hoy estoy enfermo. Tengo fiebre.", "pl": "Dziś jestem chory. Mam gorączkę." },
+    { "id": "casa-grande", "es": "Vosotros tenéis una casa muy grande y muy bonita.", "pl": "Macie bardzo duży i bardzo ładny dom." },
+    { "id": "ninos-sueno", "es": "Los niños tienen mucho sueño.", "pl": "Dzieci są bardzo śpiące." },
+    { "id": "me-voy-prisa", "es": "Me voy. Tengo mucha prisa.", "pl": "Idę już. Bardzo się spieszę." },
+    { "id": "buenos-amigos", "es": "Yo tengo muchos y muy buenos amigos. Tengo mucha suerte.", "pl": "Mam wielu bardzo dobrych przyjaciół. Mam dużo szczęścia." },
+    { "id": "necesito-salir", "es": "Necesito salir. Tengo mucha prisa.", "pl": "Muszę wyjść. Bardzo się spieszę." },
+    { "id": "miedo-insectos", "es": "Marta tiene mucho miedo a los insectos.", "pl": "Marta bardzo boi się owadów." },
+    { "id": "dolor-resaca", "es": "Hoy tengo mucho dolor de cabeza. Tengo resaca.", "pl": "Dziś bardzo boli mnie głowa. Mam kaca." },
+    { "id": "tarea-estres", "es": "Los estudiantes tienen mucha tarea y tienen estrés.", "pl": "Studenci mają dużo zadań i są zestresowani.", "note": "la tarea = zadanie (domowe); = los deberes." },
+    { "id": "hijo-fiebre", "es": "Mi hijo está enfermo. Tiene mucha fiebre.", "pl": "Mój syn jest chory. Ma wysoką gorączkę." },
+    { "id": "ganas-verte", "es": "(Yo) tengo muchas ganas de verte.", "pl": "Bardzo chcę cię zobaczyć." },
+    { "id": "no-tienes-razon", "es": "Tú no tienes razón.", "pl": "Nie masz racji." },
+    { "id": "impaciente", "es": "María es muy impaciente. No tiene paciencia.", "pl": "María jest bardzo niecierpliwa. Nie ma cierpliwości." },
+    { "id": "espalda-dolor", "es": "Me duele la espalda. Tengo mucho dolor.", "pl": "Bolą mnie plecy. Bardzo mnie boli." },
+    { "id": "afortunado", "es": "Tú tienes mucha suerte. Eres muy afortunado.", "pl": "Masz dużo szczęścia. Jesteś wielkim szczęściarzem.", "note": "afortunado/a = szczęściarz / mający szczęście." }
+  ]
+}
