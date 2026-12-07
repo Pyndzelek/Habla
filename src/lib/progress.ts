@@ -36,7 +36,17 @@ export interface ProgressState {
   /** Conjugation mode, keyed by verb id. */
   verbs: Record<string, VerbStat>;
   verbRecords: { marathon: number; sprint: number };
+  exam: ExamProgress;
   settings: Settings;
+}
+
+export interface ExamProgress {
+  /** Per section: best practice round (0–1), rounds played. */
+  sections: Record<string, { best: number; plays: number; last: string }>;
+  /** `section:item` keys answered wrong last time. */
+  missed: Record<string, true>;
+  mockBest: number;
+  mocks: { date: string; score: number }[];
 }
 
 export interface VerbStat {
@@ -75,6 +85,7 @@ function empty(): ProgressState {
     matchBest: {},
     verbs: {},
     verbRecords: { marathon: 0, sprint: 0 },
+    exam: { sections: {}, missed: {}, mockBest: 0, mocks: [] },
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -231,6 +242,56 @@ export function recordVerbRecord(kind: "marathon" | "sprint", score: number): bo
   if (score <= records[kind]) return false;
   commit({ ...s, verbRecords: { ...records, [kind]: score } });
   return true;
+}
+
+// --- exam practice ---------------------------------------------------------------
+
+export const examKey = (section: string, item: string) => `${section}:${item}`;
+
+function applyMissed(missed: Record<string, true>, results: { key: string; ok: boolean }[]) {
+  const next = { ...missed };
+  for (const r of results) {
+    if (r.ok) delete next[r.key];
+    else next[r.key] = true;
+  }
+  return next;
+}
+
+/** A practice round of one section finished. `score` is 0–1. Returns true for a new best. */
+export function recordExamRound(section: string, score: number, results: { key: string; ok: boolean }[]): boolean {
+  const s = load();
+  const exam = s.exam ?? empty().exam;
+  const prev = exam.sections[section];
+  const isBest = !prev || score > prev.best;
+  const t = todayKey();
+  commit({
+    ...s,
+    daily: { ...s.daily, [t]: (s.daily[t] ?? 0) + results.length },
+    exam: {
+      ...exam,
+      sections: { ...exam.sections, [section]: { best: Math.max(prev?.best ?? 0, score), plays: (prev?.plays ?? 0) + 1, last: t } },
+      missed: applyMissed(exam.missed, results),
+    },
+  });
+  return isBest && score > 0;
+}
+
+/** A full mock exam finished, `score` out of 80. Returns true for a new best. */
+export function recordMock(score: number, results: { key: string; ok: boolean }[]): boolean {
+  const s = load();
+  const exam = s.exam ?? empty().exam;
+  const t = todayKey();
+  commit({
+    ...s,
+    daily: { ...s.daily, [t]: (s.daily[t] ?? 0) + results.length },
+    exam: {
+      ...exam,
+      mockBest: Math.max(exam.mockBest, score),
+      mocks: [...exam.mocks, { date: t, score }].slice(-20),
+      missed: applyMissed(exam.missed, results),
+    },
+  });
+  return score > exam.mockBest;
 }
 
 export function exportProgress(): string {

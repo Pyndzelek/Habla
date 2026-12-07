@@ -24,7 +24,7 @@ function useHour() {
   return useSyncExternalStore(subscribeNoop, () => new Date().getHours(), () => 9);
 }
 
-export function Dashboard({ sets, verbIds }: { sets: SetSummary[]; verbIds: string[] }) {
+export function Dashboard({ sets, verbIds, examTasks }: { sets: SetSummary[]; verbIds: string[]; examTasks: number }) {
   const p = useProgress();
   const hydrated = useHydrated();
   const hour = useHour();
@@ -85,6 +85,9 @@ export function Dashboard({ sets, verbIds }: { sets: SetSummary[]; verbIds: stri
       {/* Verb conjugation */}
       <motion.div variants={fadeUp} className="mt-3">
         <VerbsTile verbIds={verbIds} verbs={hydrated ? (p.verbs ?? {}) : {}} />
+      </motion.div>
+      <motion.div variants={fadeUp} className="mt-3">
+        <ExamTile tasks={examTasks} best={hydrated ? (p.exam?.mockBest ?? 0) : 0} />
       </motion.div>
 
       {/* Sets */}
@@ -182,6 +185,36 @@ function VerbsTile({ verbIds, verbs }: { verbIds: string[]; verbs: ProgressState
           <div className="font-display text-xl font-bold tabular-nums">
             <span className="text-amber">★</span> {stars}
             <span className="text-ink-3">/{max}</span>
+          </div>
+        </div>
+        <IconChevronRight size={20} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5" />
+      </motion.div>
+    </Link>
+  );
+}
+
+function ExamTile({ tasks, best }: { tasks: number; best: number }) {
+  return (
+    <Link href="/exam" className="block">
+      <motion.div
+        whileHover={{ y: -3, scale: 1.005 }}
+        whileTap={{ scale: 0.98 }}
+        transition={spring.snappy}
+        className="group flex items-center gap-4 rounded-card border border-line bg-surface p-5 shadow-card transition-shadow hover:shadow-lift"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-purple/25 to-purple/5 text-2xl">
+          📝
+        </span>
+        <div className="min-w-0 flex-1">
+          <div className="font-display text-lg font-bold tracking-tight">Examen A1 · exam practice</div>
+          <p className="truncate text-sm text-ink-3">{tasks} exam tasks · Unidad 5 gustar · full mock exam out of 80</p>
+          <ProgressBar value={best / 80} className="mt-2.5 max-w-xs" color="bg-purple" />
+        </div>
+        <div className="hidden text-right sm:block">
+          <div className="text-xs font-semibold uppercase tracking-wider text-ink-3">Mock best</div>
+          <div className="font-display text-xl font-bold tabular-nums">
+            {best > 0 ? best : "—"}
+            <span className="text-ink-3">/80</span>
           </div>
         </div>
         <IconChevronRight size={20} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5" />

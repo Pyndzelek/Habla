@@ -1,0 +1,3281 @@
+{
+  "title": "Examen de Español — Nivel A1",
+  "sections": [
+    {
+      "id": "t1",
+      "number": "1",
+      "part": "uso",
+      "points": 10,
+      "title": "Contesta a las siguientes preguntas.",
+      "en": "Answer each question about yourself in a full sentence.",
+      "tip": "Answer with the yo form of the verb in the question: ¿desayunas? → desayuno, ¿tocas? → toco, ¿llevas? → llevo. ¿Cómo es…? describes (ser), ¿Dónde está…? asks for a place (estar).",
+      "items": [
+        {
+          "id": "desayunas",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué desayunas normalmente?",
+          "models": [
+            "Normalmente desayuno un café con leche y una tostada.",
+            "Desayuno cereales con leche y un zumo de naranja."
+          ],
+          "checks": [
+            {
+              "label": "Uses desayuno (yo form)",
+              "any": [
+                "desayuno"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cenas",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿A qué hora cenas normalmente?",
+          "models": [
+            "Normalmente ceno a las nueve de la noche.",
+            "Ceno a las ocho y media."
+          ],
+          "checks": [
+            {
+              "label": "Uses ceno (yo form)",
+              "any": [
+                "ceno"
+              ]
+            },
+            {
+              "label": "Gives a time: a las… / a la una",
+              "any": [
+                "a las",
+                "a la una"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "dia",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué día es hoy?",
+          "models": [
+            "Hoy es lunes.",
+            "Hoy es miércoles, siete de abril."
+          ],
+          "checks": [
+            {
+              "label": "Hoy es + day of the week",
+              "any": [
+                "lunes",
+                "martes",
+                "miercoles",
+                "jueves",
+                "viernes",
+                "sabado",
+                "domingo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hora",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué hora es?",
+          "models": [
+            "Son las diez y cuarto.",
+            "Es la una y media."
+          ],
+          "checks": [
+            {
+              "label": "Es la una… / Son las…",
+              "any": [
+                "son las",
+                "es la una"
+              ]
+            }
+          ],
+          "note": "Es la una (y…) — for every other hour: son las dos, son las tres…"
+        },
+        {
+          "id": "amigo",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Cómo es tu mejor amigo?",
+          "models": [
+            "Mi mejor amigo es alto, moreno y muy simpático.",
+            "Es bajo, tiene el pelo rubio y es muy divertido."
+          ],
+          "checks": [
+            {
+              "label": "Describes with es (ser)",
+              "any": [
+                "es"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "instrumento",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Tocas algún instrumento musical?",
+          "models": [
+            "Sí, toco la guitarra.",
+            "No, no toco ningún instrumento."
+          ],
+          "checks": [
+            {
+              "label": "Uses toco (yo form)",
+              "any": [
+                "toco"
+              ]
+            }
+          ],
+          "note": "tocar un instrumento: toco el piano, toco la guitarra."
+        },
+        {
+          "id": "ropa",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué ropa llevas hoy?",
+          "models": [
+            "Hoy llevo unos vaqueros, una camiseta blanca y unas zapatillas.",
+            "Llevo una falda negra y un jersey azul."
+          ],
+          "checks": [
+            {
+              "label": "Uses llevo (yo form)",
+              "any": [
+                "llevo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "idiomas",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Cuántos idiomas hablas?",
+          "models": [
+            "Hablo tres idiomas: polaco, inglés y un poco de español.",
+            "Hablo dos idiomas, polaco e inglés."
+          ],
+          "checks": [
+            {
+              "label": "Uses hablo (yo form)",
+              "any": [
+                "hablo"
+              ]
+            }
+          ],
+          "note": "Before a word starting with i-/hi-, y becomes e: polaco e inglés."
+        },
+        {
+          "id": "profesor",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Cómo se llama tu profesor?",
+          "models": [
+            "Mi profesor se llama Juan.",
+            "Mi profesora se llama Ana."
+          ],
+          "checks": [
+            {
+              "label": "Uses se llama",
+              "any": [
+                "se llama"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ordenador",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Dónde está el ordenador del profesor?",
+          "models": [
+            "El ordenador del profesor está encima de la mesa.",
+            "Está al lado de la pizarra."
+          ],
+          "checks": [
+            {
+              "label": "Uses está (estar = location)",
+              "any": [
+                "esta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "llamas",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Cómo te llamas?",
+          "models": [
+            "Me llamo Marek.",
+            "Me llamo Ana García."
+          ],
+          "checks": [
+            {
+              "label": "Uses me llamo",
+              "any": [
+                "me llamo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "eres",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿De dónde eres?",
+          "models": [
+            "Soy de Polonia, de Cracovia.",
+            "Soy polaco, de Varsovia."
+          ],
+          "checks": [
+            {
+              "label": "Uses soy",
+              "any": [
+                "soy"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "anos",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Cuántos años tienes?",
+          "models": [
+            "Tengo veintidós años.",
+            "Tengo diecinueve años."
+          ],
+          "checks": [
+            {
+              "label": "Tengo … años",
+              "any": [
+                "tengo"
+              ]
+            }
+          ],
+          "note": "Age uses tener: tengo 20 años (not soy)."
+        },
+        {
+          "id": "vives",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Dónde vives?",
+          "models": [
+            "Vivo en Alicante, en un piso cerca de la playa.",
+            "Vivo en el centro con dos amigos."
+          ],
+          "checks": [
+            {
+              "label": "Uses vivo (yo form)",
+              "any": [
+                "vivo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "estudias",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Qué estudias?",
+          "models": [
+            "Estudio Derecho y español.",
+            "Estudio Económicas en la universidad."
+          ],
+          "checks": [
+            {
+              "label": "Uses estudio (yo form)",
+              "any": [
+                "estudio"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "levantas",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿A qué hora te levantas?",
+          "models": [
+            "Me levanto a las siete y media.",
+            "Normalmente me levanto a las ocho."
+          ],
+          "checks": [
+            {
+              "label": "Uses me levanto",
+              "any": [
+                "me levanto"
+              ]
+            }
+          ],
+          "note": "Reflexive: (yo) me levanto, (tú) te levantas."
+        },
+        {
+          "id": "finde",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Qué haces los fines de semana?",
+          "models": [
+            "Los fines de semana juego al fútbol y salgo con mis amigos.",
+            "Normalmente voy a la playa y leo."
+          ]
+        },
+        {
+          "id": "hermanos",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Tienes hermanos?",
+          "models": [
+            "Sí, tengo un hermano y una hermana.",
+            "No, no tengo hermanos. Soy hijo único."
+          ],
+          "checks": [
+            {
+              "label": "Uses tengo",
+              "any": [
+                "tengo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "comida",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Cuál es tu comida favorita?",
+          "models": [
+            "Mi comida favorita es la paella.",
+            "Me encanta la pizza."
+          ]
+        },
+        {
+          "id": "tiempolibre",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Qué te gusta hacer en tu tiempo libre?",
+          "models": [
+            "Me gusta leer y escuchar música.",
+            "Me gusta mucho jugar al tenis."
+          ],
+          "checks": [
+            {
+              "label": "Uses me gusta",
+              "any": [
+                "me gusta"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "cumple",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Cuándo es tu cumpleaños?",
+          "models": [
+            "Mi cumpleaños es el quince de mayo.",
+            "Es el 3 de octubre."
+          ],
+          "checks": [
+            {
+              "label": "es el … de …",
+              "any": [
+                "es el"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "casa",
+          "source": "extra",
+          "kind": "open",
+          "prompt": "¿Cómo es tu casa?",
+          "models": [
+            "Mi casa es pequeña pero muy bonita. Tiene dos dormitorios y un balcón.",
+            "Es un piso grande con tres habitaciones."
+          ],
+          "checks": [
+            {
+              "label": "Describes with es / tiene",
+              "any": [
+                "es",
+                "tiene"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "number": "2",
+      "part": "uso",
+      "points": 10,
+      "title": "Escribe la pregunta para estas respuestas.",
+      "en": "Write the question that this sentence answers (use tú).",
+      "tip": "Question words: ¿Cómo? ¿Dónde? ¿De dónde? ¿Cuándo? ¿A qué hora? ¿Cuántos/as? ¿Qué? ¿Cuál? Turn the yo form back into tú: soy → eres, tengo → tienes, estudio → estudias. Yes/no questions are just the verb with ¿…?",
+      "items": [
+        {
+          "id": "amigo",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Mi mejor amigo se llama Roberto.",
+          "accepted": [
+            "¿Cómo se llama tu mejor amigo?"
+          ]
+        },
+        {
+          "id": "pais",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Soy de Australia.",
+          "accepted": [
+            "¿De dónde eres?",
+            "¿De dónde es usted?",
+            "¿De qué país eres?",
+            "¿De dónde eres tú?"
+          ]
+        },
+        {
+          "id": "nacionalidad",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Soy australiano.",
+          "accepted": [
+            "¿Cuál es tu nacionalidad?",
+            "¿De qué nacionalidad eres?",
+            "¿Qué nacionalidad tienes?",
+            "¿Cuál es su nacionalidad?",
+            "¿Qué nacionalidad tiene usted?"
+          ],
+          "note": "Soy australiano answers the nationality, Soy de Australia the origin (¿De dónde eres?)."
+        },
+        {
+          "id": "edad",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Tengo 19 años.",
+          "accepted": [
+            "¿Cuántos años tienes?",
+            "¿Cuántos años tiene usted?",
+            "¿Qué edad tienes?"
+          ]
+        },
+        {
+          "id": "clase",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "La clase de español empieza a la una en punto de la tarde.",
+          "accepted": [
+            "¿A qué hora empieza la clase de español?",
+            "¿A qué hora empieza la clase?",
+            "¿Cuándo empieza la clase de español?",
+            "¿A qué hora es la clase de español?"
+          ],
+          "note": "empezar is e → ie: empieza."
+        },
+        {
+          "id": "mascotas",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Sí, tengo dos gatos y un perro.",
+          "accepted": [
+            "¿Tienes mascotas?",
+            "¿Tienes animales?",
+            "¿Tienes animales en casa?",
+            "¿Tienes alguna mascota?",
+            "¿Tienes animales de compañía?",
+            "¿Tienes mascota?"
+          ]
+        },
+        {
+          "id": "cumple",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Mi cumpleaños es el 7 de abril.",
+          "accepted": [
+            "¿Cuándo es tu cumpleaños?",
+            "¿Qué día es tu cumpleaños?"
+          ]
+        },
+        {
+          "id": "camisa",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "¿Mi camisa? Mi camisa es gris.",
+          "accepted": [
+            "¿De qué color es tu camisa?",
+            "¿Cómo es tu camisa?"
+          ],
+          "note": "Colour: ¿De qué color es…?"
+        },
+        {
+          "id": "trabajas",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "No, no trabajo.",
+          "accepted": [
+            "¿Trabajas?",
+            "¿Tú trabajas?",
+            "¿Trabajas o estudias?",
+            "¿Usted trabaja?",
+            "¿Trabaja usted?"
+          ],
+          "note": "A yes/no question is just the verb in the tú form: ¿Trabajas?"
+        },
+        {
+          "id": "estudias",
+          "source": "exam",
+          "kind": "ask",
+          "answer": "Estudio derecho y español.",
+          "accepted": [
+            "¿Qué estudias?",
+            "¿Qué estudia usted?",
+            "¿Qué estudias tú?"
+          ]
+        },
+        {
+          "id": "vives",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Vivo en Alicante.",
+          "accepted": [
+            "¿Dónde vives?",
+            "¿Dónde vive usted?",
+            "¿Dónde vives tú?"
+          ]
+        },
+        {
+          "id": "llamas",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Me llamo Ana.",
+          "accepted": [
+            "¿Cómo te llamas?",
+            "¿Cómo se llama usted?",
+            "¿Cómo te llamas tú?"
+          ]
+        },
+        {
+          "id": "idiomas",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Hablo polaco, inglés y español.",
+          "accepted": [
+            "¿Qué idiomas hablas?",
+            "¿Cuántos idiomas hablas?",
+            "¿Qué lenguas hablas?"
+          ]
+        },
+        {
+          "id": "levantas",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Me levanto a las siete.",
+          "accepted": [
+            "¿A qué hora te levantas?",
+            "¿Cuándo te levantas?"
+          ]
+        },
+        {
+          "id": "hora",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Son las tres y media.",
+          "accepted": [
+            "¿Qué hora es?",
+            "¿Tienes hora?"
+          ]
+        },
+        {
+          "id": "dia",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Hoy es viernes.",
+          "accepted": [
+            "¿Qué día es hoy?"
+          ]
+        },
+        {
+          "id": "hermanos",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Tengo dos hermanos.",
+          "accepted": [
+            "¿Cuántos hermanos tienes?",
+            "¿Tienes hermanos?"
+          ]
+        },
+        {
+          "id": "cuesta",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Este bolso cuesta 30 euros.",
+          "accepted": [
+            "¿Cuánto cuesta este bolso?",
+            "¿Cuánto cuesta el bolso?",
+            "¿Cuánto cuesta?",
+            "¿Cuánto es?"
+          ]
+        },
+        {
+          "id": "padre",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Mi padre es profesor.",
+          "accepted": [
+            "¿Qué hace tu padre?",
+            "¿En qué trabaja tu padre?",
+            "¿A qué se dedica tu padre?",
+            "¿Cuál es la profesión de tu padre?",
+            "¿Qué es tu padre?"
+          ]
+        },
+        {
+          "id": "bano",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "El baño está al final del pasillo.",
+          "accepted": [
+            "¿Dónde está el baño?",
+            "¿Dónde está el servicio?",
+            "¿Dónde están los servicios?"
+          ]
+        },
+        {
+          "id": "estas",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Estoy bien, gracias.",
+          "accepted": [
+            "¿Cómo estás?",
+            "¿Qué tal?",
+            "¿Qué tal estás?",
+            "¿Cómo está usted?"
+          ]
+        },
+        {
+          "id": "tiempo",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Hace calor y sol.",
+          "accepted": [
+            "¿Qué tiempo hace?",
+            "¿Qué tiempo hace hoy?"
+          ]
+        },
+        {
+          "id": "gusta",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Me gusta mucho el cine.",
+          "accepted": [
+            "¿Qué te gusta?",
+            "¿Te gusta el cine?",
+            "¿Qué te gusta hacer?",
+            "¿Qué te gusta hacer en tu tiempo libre?"
+          ]
+        },
+        {
+          "id": "telefono",
+          "source": "extra",
+          "kind": "ask",
+          "answer": "Mi número de teléfono es el 654 321 987.",
+          "accepted": [
+            "¿Cuál es tu número de teléfono?",
+            "¿Cuál es tu teléfono?",
+            "¿Qué número de teléfono tienes?"
+          ],
+          "note": "¿Cuál es…? (not ¿Qué es…?) when asking for a piece of information."
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "number": "3",
+      "part": "uso",
+      "points": 5,
+      "round": 1,
+      "title": "Completa con el verbo en la forma correcta. Hay dos verbos que no tienes que usar.",
+      "en": "Fill each gap with one of the verbs, conjugated. Two verbs are left over.",
+      "tip": "Find the subject first (ellos → -an/-en). Reflexive verbs keep their pronoun: levantarse → se levantan. Watch the stem changes: jugar → juegan, acostarse → se acuestan.",
+      "items": [
+        {
+          "id": "adrian-marta",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Adrián y Marta ___ profesores, ___ en una escuela en Valencia. Ellos ___ en una casa muy grande. ___ dos niños: María y Manuel. María y Manuel ___ al fútbol en el equipo de su escuela.\n\nTodas las mañanas ellos ___ a las siete de la mañana, luego ___ un café con leche y una tostada con tomate.\n\nPor las noches, ___ a las 9 de la noche, ___ un poco de música y ___ a las 12 de la noche.",
+          "answers": [
+            "son",
+            "trabajan",
+            "viven",
+            "tienen",
+            "juegan",
+            "se levantan",
+            "desayunan",
+            "cenan",
+            "escuchan",
+            "se acuestan"
+          ],
+          "bank": [
+            "dormir",
+            "vivir",
+            "tener",
+            "jugar",
+            "desayunar",
+            "levantarse",
+            "cenar",
+            "escuchar",
+            "trabajar",
+            "acostarse",
+            "beber",
+            "ser"
+          ],
+          "note": "Left over: dormir and beber (you can't 'drink' a tostada — desayunan covers both). jugar u → ue: juegan; acostarse o → ue: se acuestan."
+        },
+        {
+          "id": "lucia",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Mi hermana Lucía ___ veinte años y ___ Medicina en Madrid. ___ en un piso con dos amigas. Todos los días ___ a las ocho, ___ y ___ a la universidad en metro.\n\nA las dos ___ en la cafetería con sus compañeros. Por la tarde ___ a casa y ___ la televisión. Los sábados ___ con sus amigas.",
+          "answers": [
+            "tiene",
+            "estudia",
+            "vive",
+            "se levanta",
+            "se ducha",
+            "va",
+            "come",
+            "vuelve",
+            "ve",
+            "sale"
+          ],
+          "bank": [
+            "tener",
+            "estudiar",
+            "vivir",
+            "levantarse",
+            "ducharse",
+            "ir",
+            "comer",
+            "volver",
+            "ver",
+            "salir",
+            "hablar",
+            "leer"
+          ],
+          "note": "Left over: hablar and leer. Irregular: ir → va, volver → vuelve, salir → sale."
+        },
+        {
+          "id": "tomas",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Me llamo Tomás y ___ polaco. ___ en Alicante con mi novia, Ana, en un piso cerca de la playa. Yo ___ en un hotel y Ana ___ español en la universidad.\n\nPor las mañanas nosotros ___ juntos en casa y por las tardes ___ por la playa. Los domingos yo ___ hasta las once y Ana ___ a su familia por teléfono.",
+          "answers": [
+            "soy",
+            "vivo",
+            "trabajo",
+            "estudia",
+            "desayunamos",
+            "paseamos",
+            "duermo",
+            "llama"
+          ],
+          "bank": [
+            "ser",
+            "vivir",
+            "trabajar",
+            "estudiar",
+            "desayunar",
+            "pasear",
+            "dormir",
+            "llamar",
+            "beber",
+            "cocinar"
+          ],
+          "note": "Left over: beber and cocinar. dormir o → ue: duermo."
+        },
+        {
+          "id": "familia-garcia",
+          "source": "extra",
+          "kind": "gap",
+          "text": "La familia García ___ en un pueblo cerca del mar. El padre, Luis, ___ médico y ___ en el hospital. La madre, Carmen, ___ una tienda de ropa.\n\nSus hijos ___ al colegio en bicicleta. Por la tarde los niños ___ los deberes y luego ___ con sus amigos en la playa. La familia ___ a las nueve y ___ a las once.",
+          "answers": [
+            "vive",
+            "es",
+            "trabaja",
+            "tiene",
+            "van",
+            "hacen",
+            "juegan",
+            "cena",
+            "se acuesta"
+          ],
+          "bank": [
+            "vivir",
+            "ser",
+            "trabajar",
+            "tener",
+            "ir",
+            "hacer",
+            "jugar",
+            "cenar",
+            "acostarse",
+            "beber",
+            "escribir"
+          ],
+          "note": "Left over: beber and escribir. La familia is singular: vive, cena, se acuesta."
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "number": "4",
+      "part": "uso",
+      "points": 5,
+      "title": "¿Qué hora es? Escribe la hora.",
+      "en": "Task 4 isn't on the photos of the exam — this is our guess at a 5-point A1 task: write the time shown on the clock.",
+      "tip": "Es la una (y…) / Son las dos, las tres… Past the hour: y cinco, y diez, y cuarto, y veinte, y veinticinco, y media. After half past, go to the next hour with menos: 3:45 → son las cuatro menos cuarto.",
+      "items": [
+        {
+          "id": "t-1-00",
+          "source": "fill",
+          "kind": "clock",
+          "time": "1:00",
+          "note": "Only la una is singular: es la una."
+        },
+        {
+          "id": "t-9-15",
+          "source": "fill",
+          "kind": "clock",
+          "time": "9:15"
+        },
+        {
+          "id": "t-10-30",
+          "source": "fill",
+          "kind": "clock",
+          "time": "10:30"
+        },
+        {
+          "id": "t-7-45",
+          "source": "fill",
+          "kind": "clock",
+          "time": "7:45",
+          "note": "After half past, count down to the next hour: las ocho menos cuarto."
+        },
+        {
+          "id": "t-4-20",
+          "source": "fill",
+          "kind": "clock",
+          "time": "4:20"
+        },
+        {
+          "id": "t-8-00",
+          "source": "extra",
+          "kind": "clock",
+          "time": "8:00"
+        },
+        {
+          "id": "t-12-30",
+          "source": "extra",
+          "kind": "clock",
+          "time": "12:30"
+        },
+        {
+          "id": "t-2-50",
+          "source": "extra",
+          "kind": "clock",
+          "time": "2:50"
+        },
+        {
+          "id": "t-11-05",
+          "source": "extra",
+          "kind": "clock",
+          "time": "11:05"
+        },
+        {
+          "id": "t-6-35",
+          "source": "extra",
+          "kind": "clock",
+          "time": "6:35"
+        },
+        {
+          "id": "t-1-40",
+          "source": "extra",
+          "kind": "clock",
+          "time": "1:40",
+          "note": "1:40 → las dos menos veinte."
+        },
+        {
+          "id": "t-3-25",
+          "source": "extra",
+          "kind": "clock",
+          "time": "3:25"
+        },
+        {
+          "id": "t-5-55",
+          "source": "extra",
+          "kind": "clock",
+          "time": "5:55"
+        },
+        {
+          "id": "t-1-15",
+          "source": "extra",
+          "kind": "clock",
+          "time": "1:15",
+          "note": "es la una y cuarto — still singular."
+        },
+        {
+          "id": "t-12-45",
+          "source": "extra",
+          "kind": "clock",
+          "time": "12:45",
+          "note": "12:45 → la una menos cuarto."
+        },
+        {
+          "id": "t-6-10",
+          "source": "extra",
+          "kind": "clock",
+          "time": "6:10"
+        }
+      ]
+    },
+    {
+      "id": "t5",
+      "number": "5",
+      "part": "uso",
+      "points": 5,
+      "title": "Selecciona la opción correcta.",
+      "en": "Choose the right option.",
+      "tip": "Adjectives agree with the noun (la leche blanca). tener hambre / sed / frío. estar + gerund (-ando / -iendo) for what is happening now.",
+      "items": [
+        {
+          "id": "leche",
+          "source": "exam",
+          "kind": "choice",
+          "text": "La leche es ___.",
+          "options": [
+            "blanca",
+            "blanco"
+          ],
+          "answer": 0,
+          "note": "leche is feminine (la leche) → blanca."
+        },
+        {
+          "id": "camarero",
+          "source": "exam",
+          "kind": "choice",
+          "text": "Un ___ trabaja en un restaurante.",
+          "options": [
+            "camarero",
+            "dependiente"
+          ],
+          "answer": 0,
+          "note": "A dependiente works in a shop."
+        },
+        {
+          "id": "hambre",
+          "source": "exam",
+          "kind": "choice",
+          "text": "Voy a comer un plátano, tengo mucha ___.",
+          "options": [
+            "sed",
+            "hambre"
+          ],
+          "answer": 1,
+          "note": "tener hambre = be hungry, tener sed = be thirsty. Hambre is feminine: mucha hambre."
+        },
+        {
+          "id": "pizarra",
+          "source": "exam",
+          "kind": "choice",
+          "text": "La pizarra está ___ los estudiantes.",
+          "options": [
+            "enfrente de",
+            "entre"
+          ],
+          "answer": 0,
+          "note": "enfrente de = opposite / facing; entre = between."
+        },
+        {
+          "id": "durmiendo",
+          "source": "exam",
+          "kind": "choice",
+          "text": "Los niños están ___.",
+          "options": [
+            "duermen",
+            "durmiendo"
+          ],
+          "answer": 1,
+          "note": "estar + gerund: dormir → durmiendo (o → u)."
+        },
+        {
+          "id": "alta",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Mi hermana es muy ___.",
+          "options": [
+            "alta",
+            "alto"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "blancas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Las camisas de Pedro son ___.",
+          "options": [
+            "blancas",
+            "blancos"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "medico",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Un ___ trabaja en un hospital.",
+          "options": [
+            "médico",
+            "cocinero"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "dependiente",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Un ___ trabaja en una tienda.",
+          "options": [
+            "dependiente",
+            "camarero"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "sed",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Tengo mucha ___, quiero un vaso de agua.",
+          "options": [
+            "sed",
+            "hambre"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "hace",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Hoy ___ mucho calor.",
+          "options": [
+            "hace",
+            "hay"
+          ],
+          "answer": 0,
+          "note": "Weather: hace calor / frío / sol."
+        },
+        {
+          "id": "madrid",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Madrid ___ en el centro de España.",
+          "options": [
+            "está",
+            "es"
+          ],
+          "answer": 0,
+          "note": "Location → estar."
+        },
+        {
+          "id": "entre",
+          "source": "extra",
+          "kind": "choice",
+          "text": "La lámpara está ___ la mesa y el sofá.",
+          "options": [
+            "entre",
+            "enfrente de"
+          ],
+          "answer": 0,
+          "note": "entre … y … = between."
+        },
+        {
+          "id": "leyendo",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Ahora estoy ___ un libro muy interesante.",
+          "options": [
+            "leyendo",
+            "leo"
+          ],
+          "answer": 0,
+          "note": "leer → leyendo."
+        },
+        {
+          "id": "jugando",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Los niños están ___ en el parque.",
+          "options": [
+            "jugando",
+            "juegan"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "gustan",
+          "source": "extra",
+          "kind": "choice",
+          "text": "A mí me ___ los perros.",
+          "options": [
+            "gustan",
+            "gusta"
+          ],
+          "answer": 0,
+          "note": "Plural thing (los perros) → gustan."
+        },
+        {
+          "id": "cuanto",
+          "source": "extra",
+          "kind": "choice",
+          "text": "¿___ cuesta esta camiseta?",
+          "options": [
+            "Cuánto",
+            "Cuántos"
+          ],
+          "answer": 0
+        },
+        {
+          "id": "es",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Mi padre ___ médico.",
+          "options": [
+            "es",
+            "está"
+          ],
+          "answer": 0,
+          "note": "Profession → ser."
+        },
+        {
+          "id": "cansada",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Marta ___ cansada hoy.",
+          "options": [
+            "está",
+            "es"
+          ],
+          "answer": 0,
+          "note": "Temporary state → estar."
+        },
+        {
+          "id": "frio",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En enero tengo mucho ___.",
+          "options": [
+            "frío",
+            "fría"
+          ],
+          "answer": 0,
+          "note": "el frío is masculine: mucho frío."
+        }
+      ]
+    },
+    {
+      "id": "t6",
+      "number": "6",
+      "part": "uso",
+      "points": 5,
+      "title": "Selecciona el demostrativo correcto según las indicaciones que se dan.",
+      "en": "Pick este / ese / aquel by the distance word in the sentence.",
+      "tip": "aquí → este/esta/estos/estas · ahí → ese/esa/esos/esas · allí → aquel/aquella/aquellos/aquellas. Then match gender and number.",
+      "items": [
+        {
+          "id": "zapatillas",
+          "source": "exam",
+          "kind": "choice",
+          "text": "Necesito unas zapatillas para hacer deporte. ___ de ahí son perfectas.",
+          "options": [
+            "Estas",
+            "Esas",
+            "Aquellas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "ahí → esas."
+        },
+        {
+          "id": "bolso",
+          "source": "exam",
+          "kind": "choice",
+          "text": "___ bolso de allí es perfecto.",
+          "options": [
+            "Este",
+            "Ese",
+            "Aquel"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "allí → aquel."
+        },
+        {
+          "id": "banador",
+          "source": "exam",
+          "kind": "choice",
+          "text": "¿Cuánto cuesta ___ bañador rojo de ahí?",
+          "options": [
+            "este",
+            "ese",
+            "aquel"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "ahí → ese."
+        },
+        {
+          "id": "zapatos",
+          "source": "exam",
+          "kind": "choice",
+          "text": "Me gustan mucho ___ zapatos de allí. Creo que los voy a comprar.",
+          "options": [
+            "estos",
+            "esos",
+            "aquellos"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "allí → aquellos."
+        },
+        {
+          "id": "fotos",
+          "source": "exam",
+          "kind": "choice",
+          "text": "___ de aquí son las fotos del viaje.",
+          "options": [
+            "Estas",
+            "Esas",
+            "Aquellas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "aquí → estas."
+        },
+        {
+          "id": "camiseta",
+          "source": "extra",
+          "kind": "choice",
+          "text": "___ camiseta de aquí es muy bonita.",
+          "options": [
+            "Esta",
+            "Esa",
+            "Aquella"
+          ],
+          "answer": 0,
+          "keepOrder": true
+        },
+        {
+          "id": "coche",
+          "source": "extra",
+          "kind": "choice",
+          "text": "¿Te gusta ___ coche de allí?",
+          "options": [
+            "este",
+            "ese",
+            "aquel"
+          ],
+          "answer": 2,
+          "keepOrder": true
+        },
+        {
+          "id": "libros",
+          "source": "extra",
+          "kind": "choice",
+          "text": "___ libros de ahí son míos.",
+          "options": [
+            "Estos",
+            "Esos",
+            "Aquellos"
+          ],
+          "answer": 1,
+          "keepOrder": true
+        },
+        {
+          "id": "montanas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Mira ___ montañas de allí, ¡qué bonitas!",
+          "options": [
+            "estas",
+            "esas",
+            "aquellas"
+          ],
+          "answer": 2,
+          "keepOrder": true
+        },
+        {
+          "id": "gafas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "¿Cuánto cuestan ___ gafas de aquí?",
+          "options": [
+            "estas",
+            "esas",
+            "aquellas"
+          ],
+          "answer": 0,
+          "keepOrder": true
+        },
+        {
+          "id": "chico",
+          "source": "extra",
+          "kind": "choice",
+          "text": "___ chico de ahí es mi hermano.",
+          "options": [
+            "Este",
+            "Ese",
+            "Aquel"
+          ],
+          "answer": 1,
+          "keepOrder": true
+        },
+        {
+          "id": "pantalones",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Quiero ___ pantalones de aquí, por favor.",
+          "options": [
+            "estos",
+            "esos",
+            "aquellos"
+          ],
+          "answer": 0,
+          "keepOrder": true
+        },
+        {
+          "id": "casa",
+          "source": "extra",
+          "kind": "choice",
+          "text": "___ casa de allí es de mis abuelos.",
+          "options": [
+            "Esta",
+            "Esa",
+            "Aquella"
+          ],
+          "answer": 2,
+          "keepOrder": true
+        },
+        {
+          "id": "falda",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Perdone, ¿___ falda de ahí es de algodón?",
+          "options": [
+            "esta",
+            "esa",
+            "aquella"
+          ],
+          "answer": 1,
+          "keepOrder": true
+        },
+        {
+          "id": "ordenador",
+          "source": "extra",
+          "kind": "choice",
+          "text": "___ ordenador de aquí no funciona.",
+          "options": [
+            "Este",
+            "Ese",
+            "Aquel"
+          ],
+          "answer": 0,
+          "keepOrder": true
+        },
+        {
+          "id": "chicas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "¿Quiénes son ___ chicas de allí?",
+          "options": [
+            "estas",
+            "esas",
+            "aquellas"
+          ],
+          "answer": 2,
+          "keepOrder": true
+        }
+      ]
+    },
+    {
+      "id": "t7",
+      "number": "7",
+      "part": "uso",
+      "points": 5,
+      "title": "Completa las siguientes frases con el posesivo adecuado.",
+      "en": "Fill in the possessive (mi, tu, su, nuestro, vuestro…).",
+      "tip": "yo → mi/mis · tú → tu/tus · él, ella, usted → su/sus · nosotros → nuestro/a/os/as · vosotros → vuestro/a/os/as · ellos, ustedes → su/sus. Plural noun → add -s. Nuestro and vuestro also agree in gender.",
+      "items": [
+        {
+          "id": "jorge",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Hola Jorge, ¿cómo están ___ padres?",
+          "answers": [
+            "tus"
+          ],
+          "note": "Talking to Jorge (tú) about plural padres → tus."
+        },
+        {
+          "id": "garcia",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Buenos días, señora García, ¿cómo están ___ hijos?",
+          "answers": [
+            "sus"
+          ],
+          "note": "señora García = usted → sus."
+        },
+        {
+          "id": "juan",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Juan coge el autobús todos los días porque ___ coche está roto.",
+          "answers": [
+            "su"
+          ]
+        },
+        {
+          "id": "chicos",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Hola chicos. ¿Cómo se llama ___ gato?",
+          "answers": [
+            "vuestro"
+          ],
+          "note": "chicos = vosotros; gato is masculine singular → vuestro."
+        },
+        {
+          "id": "sara-laura",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Sara y Laura viven en la playa. ___ casa es muy bonita.",
+          "answers": [
+            "su"
+          ],
+          "note": "ellas → su (one casa)."
+        },
+        {
+          "id": "nuestro-piso",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Nosotros vivimos en Alicante. ___ piso es pequeño.",
+          "answers": [
+            "nuestro"
+          ]
+        },
+        {
+          "id": "vuestras",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Chicas, ¿dónde están ___ mochilas?",
+          "answers": [
+            "vuestras"
+          ]
+        },
+        {
+          "id": "mi-perro",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Tengo un perro. ___ perro se llama Toby.",
+          "answers": [
+            "mi"
+          ]
+        },
+        {
+          "id": "mis-hermanas",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Tengo dos hermanas. ___ hermanas son muy simpáticas.",
+          "answers": [
+            "mis"
+          ]
+        },
+        {
+          "id": "tu-boli",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Ana, ¿este es ___ bolígrafo?",
+          "answers": [
+            "tu"
+          ]
+        },
+        {
+          "id": "abuelos",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Mis abuelos tienen una casa en el campo. ___ casa es grande.",
+          "answers": [
+            "su"
+          ]
+        },
+        {
+          "id": "nuestra-abuela",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Nosotros queremos mucho a ___ abuela.",
+          "answers": [
+            "nuestra"
+          ]
+        },
+        {
+          "id": "lopez",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Señor López, ¿es este ___ abrigo?",
+          "answers": [
+            "su"
+          ],
+          "note": "usted → su."
+        },
+        {
+          "id": "profesora",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Pedro y yo estudiamos juntos. ___ profesora es de Sevilla.",
+          "answers": [
+            "nuestra"
+          ]
+        },
+        {
+          "id": "vuestros",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Chicos, ___ padres os esperan fuera.",
+          "answers": [
+            "vuestros"
+          ]
+        },
+        {
+          "id": "tus-llaves",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Carlos, ¿dónde están ___ llaves?",
+          "answers": [
+            "tus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t8",
+      "number": "8",
+      "part": "uso",
+      "points": 5,
+      "title": "Completa las siguientes frases con TENER / HAY / ESTÁ (N).",
+      "en": "Fill in tener (conjugated), hay, or está / están.",
+      "bank": [
+        "tener",
+        "hay",
+        "está / están"
+      ],
+      "tip": "hay = there is/are — with un/una, numbers, or no article (hay dos farmacias). está/están = where a specific thing is — with el/la/mis/tus, names (el bar está…). tener = have, age, and tener frío/hambre/sed.",
+      "items": [
+        {
+          "id": "amigos",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Mis amigos ___ en la playa.",
+          "answers": [
+            "están"
+          ],
+          "note": "Specific people (mis amigos) + location → están."
+        },
+        {
+          "id": "calle",
+          "source": "exam",
+          "kind": "gap",
+          "text": "En esta calle ___ dos farmacias y dos supermercados.",
+          "answers": [
+            "hay"
+          ],
+          "note": "Numbers → hay."
+        },
+        {
+          "id": "joven",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Es muy joven, solo ___ 15 años.",
+          "answers": [
+            "tiene"
+          ],
+          "note": "Age → tener."
+        },
+        {
+          "id": "mayor",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Perdone, ¿sabe dónde ___ la calle Mayor, por favor?",
+          "answers": [
+            "está"
+          ]
+        },
+        {
+          "id": "servicios",
+          "source": "exam",
+          "kind": "gap",
+          "text": "¿Dónde ___ los servicios, por favor?",
+          "answers": [
+            "están"
+          ]
+        },
+        {
+          "id": "frio",
+          "source": "exam",
+          "kind": "gap",
+          "text": "La temperatura es de 5º. Hoy yo ___ mucho frío.",
+          "answers": [
+            "tengo"
+          ],
+          "note": "tener frío = to be cold (a person)."
+        },
+        {
+          "id": "bar",
+          "source": "exam",
+          "kind": "gap",
+          "text": "El bar ___ en la calle Sevilla.",
+          "answers": [
+            "está"
+          ]
+        },
+        {
+          "id": "mesa",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Sobre la mesa ___ dos vasos y una botella de agua.",
+          "answers": [
+            "hay"
+          ]
+        },
+        {
+          "id": "jardin",
+          "source": "exam",
+          "kind": "gap",
+          "text": "¡Mamá! ___ dos hombres en el jardín.",
+          "answers": [
+            "Hay"
+          ]
+        },
+        {
+          "id": "zapatos",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Tus zapatos ___ en tu habitación.",
+          "answers": [
+            "están"
+          ]
+        },
+        {
+          "id": "banco",
+          "source": "extra",
+          "kind": "gap",
+          "text": "¿___ un banco cerca de aquí?",
+          "answers": [
+            "Hay"
+          ],
+          "note": "un / una → hay."
+        },
+        {
+          "id": "casa",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Mi casa ___ en el centro.",
+          "answers": [
+            "está"
+          ]
+        },
+        {
+          "id": "coches",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Nosotros ___ dos coches.",
+          "answers": [
+            "tenemos"
+          ]
+        },
+        {
+          "id": "clase",
+          "source": "extra",
+          "kind": "gap",
+          "text": "En mi clase ___ quince estudiantes.",
+          "answers": [
+            "hay"
+          ]
+        },
+        {
+          "id": "llaves",
+          "source": "extra",
+          "kind": "gap",
+          "text": "¿Dónde ___ las llaves?",
+          "answers": [
+            "están"
+          ]
+        },
+        {
+          "id": "hermano",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Mi hermano ___ 25 años.",
+          "answers": [
+            "tiene"
+          ]
+        },
+        {
+          "id": "farmacia",
+          "source": "extra",
+          "kind": "gap",
+          "text": "La farmacia ___ al lado del supermercado.",
+          "answers": [
+            "está"
+          ]
+        },
+        {
+          "id": "leche",
+          "source": "extra",
+          "kind": "gap",
+          "text": "No ___ leche en la nevera.",
+          "answers": [
+            "hay"
+          ],
+          "note": "No article → hay."
+        },
+        {
+          "id": "hambre",
+          "source": "extra",
+          "kind": "gap",
+          "text": "¿___ hambre? Hay pizza en la cocina.",
+          "answers": [
+            "Tienes"
+          ],
+          "hint": "(tú)"
+        },
+        {
+          "id": "ninos",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Los niños ___ en el colegio.",
+          "answers": [
+            "están"
+          ]
+        },
+        {
+          "id": "salon",
+          "source": "extra",
+          "kind": "gap",
+          "text": "En el salón ___ un sofá y dos sillones.",
+          "answers": [
+            "hay"
+          ]
+        },
+        {
+          "id": "padres",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Mis padres ___ una casa en la playa.",
+          "answers": [
+            "tienen"
+          ]
+        },
+        {
+          "id": "alicante",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Alicante ___ en el este de España.",
+          "answers": [
+            "está"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t9",
+      "number": "9",
+      "part": "uso",
+      "points": 5,
+      "title": "Haz frases a partir de las siguientes palabras.",
+      "en": "Build a full sentence with gustar-type verbs.",
+      "example": "Juan / gustar / helados de chocolate. → A Juan le gustan los helados de chocolate.",
+      "tip": "(A mí) me · (A ti) te · A él / Juan le · (A nosotros) nos · (A vosotros) os · A ellos / mis padres les + gusta (one thing or verbs) / gustan (plural thing). Add the article: los helados, la música.",
+      "items": [
+        {
+          "id": "padres",
+          "source": "exam",
+          "kind": "build",
+          "prompt": "Mis padres / encantar / ver series en Netflix.",
+          "accepted": [
+            "A mis padres les encanta ver series en Netflix.",
+            "A mis padres les encanta ver series de Netflix."
+          ],
+          "note": "A verb (ver series) → singular encanta."
+        },
+        {
+          "id": "nosotros",
+          "source": "exam",
+          "kind": "build",
+          "prompt": "Nosotros / gustar / ir a la playa, tomar el sol y nadar.",
+          "accepted": [
+            "(A nosotros) nos gusta ir a la playa, tomar el sol y nadar.",
+            "(A nosotras) nos gusta ir a la playa, tomar el sol y nadar."
+          ],
+          "note": "Several verbs still take the singular: nos gusta."
+        },
+        {
+          "id": "marta",
+          "source": "exam",
+          "kind": "build",
+          "prompt": "¿Marta / mucho / gustar / la música pop?",
+          "accepted": [
+            "¿A Marta le gusta mucho la música pop?",
+            "¿Le gusta mucho la música pop a Marta?"
+          ]
+        },
+        {
+          "id": "lunes",
+          "source": "fill",
+          "kind": "build",
+          "prompt": "Yo / no / gustar / los lunes.",
+          "accepted": [
+            "(A mí) no me gustan los lunes."
+          ],
+          "note": "no goes before the pronoun: no me gustan."
+        },
+        {
+          "id": "arte",
+          "source": "fill",
+          "kind": "build",
+          "prompt": "¿Tú / interesar / el arte moderno?",
+          "accepted": [
+            "¿(A ti) te interesa el arte moderno?"
+          ]
+        },
+        {
+          "id": "videojuegos",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Mi hermano / encantar / los videojuegos.",
+          "accepted": [
+            "A mi hermano le encantan los videojuegos."
+          ]
+        },
+        {
+          "id": "cabeza",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Yo / doler / la cabeza.",
+          "accepted": [
+            "(A mí) me duele la cabeza."
+          ],
+          "note": "doler o → ue: duele / duelen."
+        },
+        {
+          "id": "futbol",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Vosotros / gustar / el fútbol.",
+          "accepted": [
+            "(A vosotros) os gusta el fútbol.",
+            "(A vosotras) os gusta el fútbol."
+          ]
+        },
+        {
+          "id": "madrugar",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Mis amigos / no / gustar / madrugar.",
+          "accepted": [
+            "A mis amigos no les gusta madrugar."
+          ]
+        },
+        {
+          "id": "terror",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "¿Tú / gustar / las películas de terror?",
+          "accepted": [
+            "¿(A ti) te gustan las películas de terror?"
+          ]
+        },
+        {
+          "id": "salsa",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Ana / encantar / bailar salsa.",
+          "accepted": [
+            "A Ana le encanta bailar salsa."
+          ]
+        },
+        {
+          "id": "historia",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Nosotros / interesar / la historia de España.",
+          "accepted": [
+            "(A nosotros) nos interesa la historia de España.",
+            "(A nosotras) nos interesa la historia de España."
+          ]
+        },
+        {
+          "id": "piernas",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Mi abuela / doler / las piernas.",
+          "accepted": [
+            "A mi abuela le duelen las piernas."
+          ]
+        },
+        {
+          "id": "ruido",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Ellos / molestar / el ruido.",
+          "accepted": [
+            "(A ellos) les molesta el ruido."
+          ]
+        },
+        {
+          "id": "chocolate",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Yo / encantar / el chocolate.",
+          "accepted": [
+            "(A mí) me encanta el chocolate."
+          ]
+        },
+        {
+          "id": "perros",
+          "source": "extra",
+          "kind": "build",
+          "prompt": "Mi novia / dar miedo / los perros grandes.",
+          "accepted": [
+            "A mi novia le dan miedo los perros grandes."
+          ],
+          "note": "dar miedo: the thing is the subject → dan (los perros)."
+        }
+      ]
+    },
+    {
+      "id": "t10",
+      "number": "10",
+      "part": "uso",
+      "points": 5,
+      "round": 9,
+      "title": "Señala en el dibujo las siguientes palabras.",
+      "en": "Put each word on the right place in the house.",
+      "tip": "Rooms: el salón, el comedor, el dormitorio, la cocina, el baño. Things: el sofá, el armario, el espejo, la ventana, la escalera, el balcón, el jardín.",
+      "items": [
+        {
+          "id": "casa",
+          "source": "exam",
+          "kind": "label",
+          "figure": "house",
+          "words": [
+            "espejo",
+            "armario",
+            "escalera",
+            "jardin",
+            "salon",
+            "dormitorio",
+            "comedor",
+            "balcon",
+            "sofa",
+            "ventana"
+          ]
+        },
+        {
+          "id": "h-espejo",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🪞",
+          "answer": "el espejo"
+        },
+        {
+          "id": "h-sofa",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🛋️",
+          "answer": "el sofá",
+          "alt": [
+            "el sillón"
+          ]
+        },
+        {
+          "id": "h-ventana",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🪟",
+          "answer": "la ventana"
+        },
+        {
+          "id": "h-puerta",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🚪",
+          "answer": "la puerta"
+        },
+        {
+          "id": "h-cama",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🛏️",
+          "answer": "la cama"
+        },
+        {
+          "id": "h-banera",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🛁",
+          "answer": "la bañera"
+        },
+        {
+          "id": "h-silla",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🪑",
+          "answer": "la silla"
+        },
+        {
+          "id": "h-lampara",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "💡",
+          "answer": "la lámpara",
+          "alt": [
+            "la bombilla",
+            "la luz"
+          ]
+        },
+        {
+          "id": "h-ducha",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🚿",
+          "answer": "la ducha"
+        },
+        {
+          "id": "h-vater",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🚽",
+          "answer": "el váter",
+          "alt": [
+            "el inodoro",
+            "el retrete"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t11",
+      "number": "11",
+      "part": "uso",
+      "points": 5,
+      "figure": "family",
+      "title": "Completa el texto de acuerdo con el dibujo.",
+      "en": "Complete the sentences about the family tree.",
+      "tip": "abuelo/a · padre, madre · hijo/a · hermano/a · tío/a · primo/a · nieto/a · marido (esposo), mujer (esposa) · suegro/a · yerno, nuera. Masculine plural covers mixed groups: cuatro nietos.",
+      "items": [
+        {
+          "id": "jaime",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Jaime es el ___ de Paloma, el ___ de Laura y Víctor.",
+          "answers": [
+            "marido / esposo",
+            "padre"
+          ]
+        },
+        {
+          "id": "nietos",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Jaime tiene cuatro ___: Patricia, David, Bárbara y Óscar.",
+          "answers": [
+            "nietos"
+          ],
+          "note": "Mixed group → masculine plural: nietos."
+        },
+        {
+          "id": "barbara",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Bárbara es la ___ de Patricia y David.",
+          "answers": [
+            "hermana"
+          ],
+          "note": "The sheet is cut off here — the rest of the sentences are ours."
+        },
+        {
+          "id": "oscar",
+          "source": "fill",
+          "kind": "gap",
+          "text": "Óscar es el ___ de Patricia, David y Bárbara.",
+          "answers": [
+            "primo"
+          ]
+        },
+        {
+          "id": "victor",
+          "source": "fill",
+          "kind": "gap",
+          "text": "Víctor es el ___ de Patricia.",
+          "answers": [
+            "tío"
+          ]
+        },
+        {
+          "id": "patricia",
+          "source": "fill",
+          "kind": "gap",
+          "text": "Patricia es la ___ de Laura y Pablo.",
+          "answers": [
+            "hija"
+          ]
+        },
+        {
+          "id": "marta",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Marta es la ___ de Víctor.",
+          "answers": [
+            "mujer / esposa"
+          ]
+        },
+        {
+          "id": "pablo",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Pablo es el ___ de Jaime y Paloma.",
+          "answers": [
+            "yerno"
+          ],
+          "note": "yerno = son-in-law, nuera = daughter-in-law."
+        },
+        {
+          "id": "hermanos",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Laura y Víctor son ___.",
+          "answers": [
+            "hermanos"
+          ]
+        },
+        {
+          "id": "paloma",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Paloma es la ___ de Óscar.",
+          "answers": [
+            "abuela"
+          ]
+        },
+        {
+          "id": "laura",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Laura es la ___ de Óscar.",
+          "answers": [
+            "tía"
+          ]
+        },
+        {
+          "id": "nuera",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Marta es la ___ de Jaime y Paloma.",
+          "answers": [
+            "nuera"
+          ]
+        },
+        {
+          "id": "suegros",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Jaime y Paloma son los ___ de Pablo.",
+          "answers": [
+            "suegros"
+          ]
+        },
+        {
+          "id": "david",
+          "source": "extra",
+          "kind": "gap",
+          "text": "David es el ___ de Jaime y Paloma.",
+          "answers": [
+            "nieto"
+          ]
+        },
+        {
+          "id": "primas",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Patricia y Bárbara son las ___ de Óscar.",
+          "answers": [
+            "primas"
+          ]
+        },
+        {
+          "id": "padres",
+          "source": "extra",
+          "kind": "gap",
+          "text": "Víctor y Marta son los ___ de Óscar.",
+          "answers": [
+            "padres"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t12",
+      "number": "12",
+      "part": "uso",
+      "points": 5,
+      "round": 12,
+      "title": "¿Cómo se llaman estos objetos y personas? Escribe el artículo EL / LA.",
+      "en": "Name each picture with its article (el / la).",
+      "tip": "Most -o nouns are masculine (el zapato), most -a nouns feminine (la cama). Learn the exceptions: el lápiz, el reloj, el avión, la leche, la llave, el coche.",
+      "items": [
+        {
+          "id": "leche",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🥛",
+          "answer": "la leche",
+          "note": "la leche — feminine, although it ends in -e."
+        },
+        {
+          "id": "camarero",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🤵‍♂️🍽️",
+          "answer": "el camarero",
+          "alt": [
+            "la camarera"
+          ]
+        },
+        {
+          "id": "cama",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🛏️",
+          "answer": "la cama"
+        },
+        {
+          "id": "zapato",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "👞",
+          "answer": "el zapato",
+          "alt": [
+            "los zapatos"
+          ]
+        },
+        {
+          "id": "veterinaria",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "👩‍⚕️🐈",
+          "answer": "la veterinaria",
+          "alt": [
+            "el veterinario"
+          ]
+        },
+        {
+          "id": "lapiz",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "✏️",
+          "answer": "el lápiz"
+        },
+        {
+          "id": "reloj",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "⌚",
+          "answer": "el reloj"
+        },
+        {
+          "id": "boligrafo",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🖊️",
+          "answer": "el bolígrafo",
+          "alt": [
+            "el boli"
+          ]
+        },
+        {
+          "id": "falda",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "svg:skirt",
+          "answer": "la falda"
+        },
+        {
+          "id": "ordenador",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🖥️",
+          "answer": "el ordenador"
+        },
+        {
+          "id": "sillon",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🛋️",
+          "answer": "el sillón",
+          "alt": [
+            "el sofá",
+            "la butaca"
+          ]
+        },
+        {
+          "id": "cuaderno",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "📓",
+          "answer": "el cuaderno",
+          "alt": [
+            "la libreta"
+          ]
+        },
+        {
+          "id": "bicicleta",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🚲",
+          "answer": "la bicicleta",
+          "alt": [
+            "la bici"
+          ]
+        },
+        {
+          "id": "coche",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🚗",
+          "answer": "el coche"
+        },
+        {
+          "id": "avion",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "✈️",
+          "answer": "el avión"
+        },
+        {
+          "id": "mochila",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🎒",
+          "answer": "la mochila"
+        },
+        {
+          "id": "lavabo",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "svg:sink",
+          "answer": "el lavabo"
+        },
+        {
+          "id": "lavadora",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "svg:washer",
+          "answer": "la lavadora"
+        },
+        {
+          "id": "cuadro",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "🖼️",
+          "answer": "el cuadro"
+        },
+        {
+          "id": "zapatillas",
+          "source": "exam",
+          "kind": "picture",
+          "icon": "👟",
+          "answer": "las zapatillas",
+          "alt": [
+            "la zapatilla",
+            "las zapatillas de deporte"
+          ]
+        },
+        {
+          "id": "manzana",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🍎",
+          "answer": "la manzana"
+        },
+        {
+          "id": "queso",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🧀",
+          "answer": "el queso"
+        },
+        {
+          "id": "pan",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🍞",
+          "answer": "el pan"
+        },
+        {
+          "id": "movil",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "📱",
+          "answer": "el móvil",
+          "alt": [
+            "el teléfono"
+          ]
+        },
+        {
+          "id": "llave",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🔑",
+          "answer": "la llave"
+        },
+        {
+          "id": "gafas",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👓",
+          "answer": "las gafas"
+        },
+        {
+          "id": "paraguas",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "☂️",
+          "answer": "el paraguas"
+        },
+        {
+          "id": "vestido",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👗",
+          "answer": "el vestido"
+        },
+        {
+          "id": "abrigo",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🧥",
+          "answer": "el abrigo"
+        },
+        {
+          "id": "platano",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🍌",
+          "answer": "el plátano"
+        },
+        {
+          "id": "libro",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "📕",
+          "answer": "el libro"
+        },
+        {
+          "id": "flor",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🌹",
+          "answer": "la flor",
+          "alt": [
+            "la rosa"
+          ]
+        },
+        {
+          "id": "cocinero",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👨‍🍳",
+          "answer": "el cocinero"
+        },
+        {
+          "id": "policia",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👮",
+          "answer": "el policía",
+          "alt": [
+            "la policía"
+          ]
+        },
+        {
+          "id": "profesora",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👩‍🏫",
+          "answer": "la profesora",
+          "alt": [
+            "el profesor"
+          ]
+        },
+        {
+          "id": "plato",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🍽️",
+          "answer": "el plato"
+        },
+        {
+          "id": "huevo",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🥚",
+          "answer": "el huevo"
+        },
+        {
+          "id": "camiseta",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👕",
+          "answer": "la camiseta"
+        },
+        {
+          "id": "sombrero",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "👒",
+          "answer": "el sombrero"
+        },
+        {
+          "id": "maleta",
+          "source": "extra",
+          "kind": "picture",
+          "icon": "🧳",
+          "answer": "la maleta"
+        }
+      ]
+    },
+    {
+      "id": "escrita",
+      "number": "IV",
+      "part": "escrita",
+      "points": 10,
+      "round": 1,
+      "title": "Expresión escrita",
+      "en": "Write a 60–80 word email, then check it against the required points.",
+      "tip": "Cover every point in the task — each missing one costs marks. Short, correct sentences beat long risky ones. Greet (Hola, …:) and sign off (Un abrazo / ¡Hasta el sábado!).",
+      "items": [
+        {
+          "id": "intercambio",
+          "source": "exam",
+          "kind": "writing",
+          "prompt": "Tienes la oportunidad de practicar tu español con un estudiante de la Universidad de Alicante. Para eso, debes escribir un correo de 60–80 palabras para presentarte y quedar con él/ella el próximo sábado.",
+          "to": "estudiante.ua@alu.ua.es",
+          "subject": "¡Hola! Practicar español en Alicante",
+          "start": "Hola,",
+          "points": [
+            "Saludar y presentarte: nombre, años, nacionalidad, estudios.",
+            "Decir dónde vives en Alicante y con quién.",
+            "Describir cómo eres (físicamente y personalidad).",
+            "Hablar de tu rutina: qué haces en Alicante un día normal.",
+            "Proponer un plan / hora / lugar para quedar el próximo sábado y despedirte."
+          ],
+          "min": 60,
+          "max": 80,
+          "phrases": [
+            "Me llamo… y tengo … años.",
+            "Soy polaco / polaca.",
+            "Estudio … en la Universidad de Alicante.",
+            "Vivo en un piso en … con…",
+            "Soy alto/a, moreno/a y bastante simpático/a.",
+            "Normalmente me levanto a las…, por la mañana… y por la tarde…",
+            "¿Quedamos el sábado a las … en…?",
+            "¡Hasta el sábado! Un abrazo,"
+          ],
+          "models": [
+            "Hola, Lucía:\nMe llamo Marek, tengo 22 años y soy polaco. Estudio Derecho en la Universidad de Alicante. Vivo en un piso en el centro con dos chicos italianos. Soy alto, moreno y bastante simpático. Normalmente me levanto a las ocho, voy a clase por la mañana y por la tarde estudio o juego al fútbol en la playa. ¿Quedamos el sábado a las once en la cafetería de la universidad?\n¡Hasta el sábado!\nMarek",
+            "Hola:\nSoy Ola, una chica polaca de 20 años. Estudio Turismo y español. Vivo en San Juan con una familia española. Soy baja, rubia y un poco tímida, pero muy alegre. Por las mañanas tengo clase, como en casa a las dos y por la tarde paseo por el puerto. ¿Te apetece tomar un café el sábado a las cinco en la plaza de los Luceros?\nUn abrazo,\nOla"
+          ]
+        },
+        {
+          "id": "companero",
+          "source": "extra",
+          "kind": "writing",
+          "prompt": "Vas a vivir en un piso compartido en Alicante. Escribe un correo de 60–80 palabras a tu nuevo/a compañero/a de piso.",
+          "subject": "Tu nuevo compañero de piso",
+          "start": "Hola,",
+          "points": [
+            "Saludar y presentarte: nombre, años, de dónde eres.",
+            "Decir qué estudias o en qué trabajas.",
+            "Hablar de tu rutina diaria.",
+            "Decir qué te gusta y qué no te gusta.",
+            "Proponer cenar juntos el viernes y despedirte."
+          ],
+          "min": 60,
+          "max": 80,
+          "phrases": [
+            "Me encanta… / No me gusta nada…",
+            "Me levanto pronto / tarde.",
+            "Por las noches…",
+            "¿Cenamos juntos el viernes?",
+            "¡Hasta pronto!"
+          ],
+          "models": [
+            "Hola, Pablo:\nMe llamo Marek, tengo 22 años y soy de Cracovia, en Polonia. Estudio Económicas en la universidad. Normalmente me levanto a las siete y media, voy a clase y por la tarde voy al gimnasio. Me encanta cocinar y escuchar música, pero no me gusta nada el desorden. ¿Cenamos juntos el viernes? Yo hago una pizza.\n¡Hasta pronto!\nMarek"
+          ]
+        },
+        {
+          "id": "familia",
+          "source": "extra",
+          "kind": "writing",
+          "prompt": "Escribe un correo de 60–80 palabras a un amigo español. Háblale de tu familia y de tu casa e invítalo a visitarte.",
+          "subject": "Mi familia y mi casa",
+          "start": "Hola,",
+          "points": [
+            "Saludar.",
+            "Presentar a tu familia (quién es, cómo es).",
+            "Describir tu casa o tu piso (habitaciones, dónde está).",
+            "Decir qué hacéis juntos normalmente.",
+            "Invitar a tu amigo (cuándo) y despedirte."
+          ],
+          "min": 60,
+          "max": 80,
+          "phrases": [
+            "En mi familia somos cuatro: …",
+            "Mi madre es… / Mi hermano tiene… años.",
+            "Vivimos en un piso / una casa…",
+            "Tiene tres dormitorios, un salón…",
+            "¿Por qué no vienes en julio?",
+            "Un abrazo,"
+          ],
+          "models": [
+            "Hola, Javier:\n¿Qué tal? En mi familia somos cuatro: mis padres, mi hermana Ania y yo. Mi padre es médico y es muy divertido. Mi hermana tiene quince años y es muy simpática. Vivimos en una casa grande cerca de Varsovia. Tiene tres dormitorios, un salón con chimenea y un jardín. Los domingos comemos juntos y paseamos con nuestro perro. ¿Por qué no vienes en julio?\nUn abrazo,\nMarek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "u5-1",
+      "number": "U5 · I",
+      "part": "unidad5",
+      "points": 0,
+      "title": "Completa las siguientes frases.",
+      "en": "Unidad 5 — fill in the pronoun + verb (gustar and friends).",
+      "tip": "A mí me · A ti te · A él / ella / usted le · A nosotros nos · A vosotros os · A ellos / ustedes les + verb. Singular verb (gusta, encanta…) with a singular noun or an infinitive; plural (gustan, encantan…) with a plural noun. Expressions agree too: le vuelve loca (Julia), les ponen nerviosos (los estudiantes), me dan miedo (los insectos).",
+      "items": [
+        {
+          "id": "f1",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mí ___ tomar el sol en la playa.",
+          "answers": [
+            "me encanta"
+          ],
+          "hint": "(encantar)",
+          "note": "An infinitive (tomar) → singular."
+        },
+        {
+          "id": "f2",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mis amigos y a mí ___ mucho el fútbol. Preferimos el cine.",
+          "answers": [
+            "nos aburre"
+          ],
+          "hint": "(aburrir)",
+          "note": "mis amigos y yo = nosotros → nos."
+        },
+        {
+          "id": "f3",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los jóvenes en España ___ mucho su futuro laboral.",
+          "answers": [
+            "les preocupa"
+          ],
+          "hint": "(preocupar)"
+        },
+        {
+          "id": "f4",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mí ___ el humo del tabaco. No lo soporto.",
+          "answers": [
+            "me molesta"
+          ],
+          "hint": "(molestar)"
+        },
+        {
+          "id": "f5",
+          "source": "exam",
+          "kind": "gap",
+          "text": "¿A ti ___ salir a dar un paseo?",
+          "answers": [
+            "te apetece"
+          ],
+          "hint": "(apetecer)"
+        },
+        {
+          "id": "f6",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A muchas personas no ___ nada los problemas del medio ambiente.",
+          "answers": [
+            "les importan"
+          ],
+          "hint": "(importar)",
+          "note": "los problemas is plural → importan."
+        },
+        {
+          "id": "f7",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A nosotros ___ que no puedas venir a la fiesta.",
+          "answers": [
+            "nos da pena / nos da lástima"
+          ],
+          "hint": "(dar pena)"
+        },
+        {
+          "id": "f8",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A ti ___ muy bien ese vestido.",
+          "answers": [
+            "te queda"
+          ],
+          "hint": "(quedar)",
+          "note": "quedar bien/mal = to suit / fit."
+        },
+        {
+          "id": "f9",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Julia ___ el helado de vainilla.",
+          "answers": [
+            "le vuelve loca"
+          ],
+          "hint": "(volver loco, -a)",
+          "note": "loca agrees with Julia; volver o → ue."
+        },
+        {
+          "id": "f10",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los chicos ___ hablar en público.",
+          "answers": [
+            "les pone nerviosos"
+          ],
+          "hint": "(poner nervioso, -a)",
+          "note": "pone (hablar = infinitive), nerviosos agrees with los chicos."
+        },
+        {
+          "id": "f11",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mis hermanas ___ los insectos. Sobre todo las arañas.",
+          "answers": [
+            "les dan miedo"
+          ],
+          "hint": "(dar miedo)",
+          "note": "los insectos is plural → dan."
+        },
+        {
+          "id": "f12",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los estudiantes ___ las clases de Filosofía.",
+          "answers": [
+            "les aburren"
+          ],
+          "hint": "(aburrir)"
+        },
+        {
+          "id": "f13",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mí ___ las muelas.",
+          "answers": [
+            "me duelen"
+          ],
+          "hint": "(doler)",
+          "note": "doler o → ue; las muelas → plural."
+        },
+        {
+          "id": "f14",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A nosotros ___ ir esta tarde a la playa.",
+          "answers": [
+            "nos apetece"
+          ],
+          "hint": "(apetecer)"
+        },
+        {
+          "id": "f15",
+          "source": "exam",
+          "kind": "gap",
+          "text": "Hoy a mí ___ quedarme en casa y ver una película.",
+          "answers": [
+            "me apetece"
+          ],
+          "hint": "(apetecer)"
+        }
+      ]
+    },
+    {
+      "id": "u5-2",
+      "number": "U5 · II",
+      "part": "unidad5",
+      "points": 0,
+      "title": "Completa las siguientes frases.",
+      "en": "Unidad 5 — more gustar-type verbs: pronoun + verb.",
+      "tip": "A mí me · A ti te · A él / ella / usted le · A nosotros nos · A vosotros os · A ellos / ustedes les + verb. Singular verb (gusta, encanta…) with a singular noun or an infinitive; plural (gustan, encantan…) with a plural noun. Expressions agree too: le vuelve loca (Julia), les ponen nerviosos (los estudiantes), me dan miedo (los insectos).",
+      "items": [
+        {
+          "id": "f1",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Germán y a Antonio ___ mucho la nueva película de Tarantino.",
+          "answers": [
+            "les gusta"
+          ],
+          "hint": "(gustar)"
+        },
+        {
+          "id": "f2",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los estudiantes ___ muy interesante la clase de Historia.",
+          "answers": [
+            "les parece"
+          ],
+          "hint": "(parecer)",
+          "note": "parecer + adjective: me parece interesante."
+        },
+        {
+          "id": "f3",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Alexander no ___ la política.",
+          "answers": [
+            "le interesa"
+          ],
+          "hint": "(interesar)"
+        },
+        {
+          "id": "f4",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A ti ___ las películas de terror.",
+          "answers": [
+            "te encantan"
+          ],
+          "hint": "(encantar)"
+        },
+        {
+          "id": "f5",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A ti y a mí ___ cosas muy diferentes.",
+          "answers": [
+            "nos interesan"
+          ],
+          "hint": "(interesar)",
+          "note": "tú y yo = nosotros."
+        },
+        {
+          "id": "f6",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Sonia ___ mucho los pies de caminar.",
+          "answers": [
+            "le duelen"
+          ],
+          "hint": "(doler)"
+        },
+        {
+          "id": "f7",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A ti no ___ mis problemas.",
+          "answers": [
+            "te importan"
+          ],
+          "hint": "(importar)"
+        },
+        {
+          "id": "f8",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los estudiantes ___ mucho el examen final.",
+          "answers": [
+            "les preocupa"
+          ],
+          "hint": "(preocupar)"
+        },
+        {
+          "id": "f9",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A vosotros ___ mucho ver deportes en la televisión.",
+          "answers": [
+            "os aburre"
+          ],
+          "hint": "(aburrir)"
+        },
+        {
+          "id": "f10",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mí ___ salir de copas con mis amigos.",
+          "answers": [
+            "me divierte"
+          ],
+          "hint": "(divertir)",
+          "note": "divertir e → ie."
+        },
+        {
+          "id": "f11",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A nosotros ___ las personas maleducadas.",
+          "answers": [
+            "nos molestan"
+          ],
+          "hint": "(molestar)"
+        },
+        {
+          "id": "f12",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Lucas y a su novia ___ ir al cine esta noche.",
+          "answers": [
+            "les apetece"
+          ],
+          "hint": "(apetecer)"
+        },
+        {
+          "id": "f13",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A muchos políticos no ___ el cambio climático.",
+          "answers": [
+            "les preocupa"
+          ],
+          "hint": "(preocupar)"
+        },
+        {
+          "id": "f14",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A mis hijos ___ estar en casa todo el día.",
+          "answers": [
+            "les aburre"
+          ],
+          "hint": "(aburrir)"
+        },
+        {
+          "id": "f15",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A Marta ___ las serpientes.",
+          "answers": [
+            "le dan miedo"
+          ],
+          "hint": "(dar miedo)"
+        },
+        {
+          "id": "f16",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A nosotros ___ los perros abandonados.",
+          "answers": [
+            "nos dan pena / nos dan lástima"
+          ],
+          "hint": "(dar pena)"
+        },
+        {
+          "id": "f17",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A vosotros no ___ el dinero.",
+          "answers": [
+            "os preocupa"
+          ],
+          "hint": "(preocupar)"
+        },
+        {
+          "id": "f18",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A nosotros ___ la cerveza fría en verano.",
+          "answers": [
+            "nos encanta"
+          ],
+          "hint": "(encantar)"
+        },
+        {
+          "id": "f19",
+          "source": "exam",
+          "kind": "gap",
+          "text": "¿A vosotros ___ ir a un concierto de jazz esta noche?",
+          "answers": [
+            "os apetece"
+          ],
+          "hint": "(apetecer)"
+        },
+        {
+          "id": "f20",
+          "source": "exam",
+          "kind": "gap",
+          "text": "A los estudiantes ___ las notas del examen.",
+          "answers": [
+            "les ponen nerviosos"
+          ],
+          "hint": "(poner nerviosos)",
+          "note": "las notas (plural) → ponen; nerviosos agrees with los estudiantes."
+        }
+      ]
+    },
+    {
+      "id": "u5-3",
+      "number": "U5 · III",
+      "part": "unidad5",
+      "points": 0,
+      "title": "Pregunta a tu compañero qué cosas le interesan, le aburren, le divierten…",
+      "en": "Unidad 5 — answer about yourself, starting with me + verb.",
+      "tip": "A mí me · A ti te · A él / ella / usted le · A nosotros nos · A vosotros os · A ellos / ustedes les + verb. Singular verb (gusta, encanta…) with a singular noun or an infinitive; plural (gustan, encantan…) with a plural noun. Expressions agree too: le vuelve loca (Julia), les ponen nerviosos (los estudiantes), me dan miedo (los insectos). Answering a te … question: te → me (¿Qué te aburre? → Me aburre…).",
+      "items": [
+        {
+          "id": "aburren",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te aburren?",
+          "models": [
+            "Me aburren las películas muy largas.",
+            "Me aburre estudiar matemáticas."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me aburre / me aburren",
+              "any": [
+                "me aburre",
+                "me aburren"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "caen",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué personas de tu entorno o famosas te caen bien / mal?",
+          "models": [
+            "Me cae muy bien mi profesora de español.",
+            "Me caen mal las personas maleducadas."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me cae / me caen",
+              "any": [
+                "me cae",
+                "me caen"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "divierten",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te divierten?",
+          "models": [
+            "Me divierten los juegos de mesa.",
+            "Me divierte bailar con mis amigos."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me divierte / me divierten",
+              "any": [
+                "me divierte",
+                "me divierten"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "interesan",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te interesan?",
+          "models": [
+            "Me interesa mucho la política internacional.",
+            "Me interesan la historia y el arte."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me interesa / me interesan",
+              "any": [
+                "me interesa",
+                "me interesan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "miedo",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te dan miedo?",
+          "models": [
+            "Me dan miedo las arañas.",
+            "Me da miedo volar en avión."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me da / me dan miedo",
+              "any": [
+                "me da miedo",
+                "me dan miedo"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pena",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas o situaciones te dan pena / lástima?",
+          "models": [
+            "Me dan pena los animales abandonados.",
+            "Me da lástima ver a la gente sin casa."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me da(n) pena / lástima",
+              "any": [
+                "me da pena",
+                "me dan pena",
+                "me da lastima",
+                "me dan lastima"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "loco",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas o comidas te vuelven loco?",
+          "models": [
+            "Me vuelve loco el chocolate.",
+            "Me vuelven loca las fresas con nata."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me vuelve(n) loco/a",
+              "any": [
+                "me vuelve",
+                "me vuelven"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "molestan",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te molestan?",
+          "models": [
+            "Me molesta el ruido por la noche.",
+            "Me molestan las personas impuntuales."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me molesta / me molestan",
+              "any": [
+                "me molesta",
+                "me molestan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "preocupan",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te preocupan?",
+          "models": [
+            "Me preocupa el cambio climático.",
+            "Me preocupan los exámenes."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me preocupa / me preocupan",
+              "any": [
+                "me preocupa",
+                "me preocupan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "encantan",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te encantan?",
+          "models": [
+            "Me encanta la playa.",
+            "Me encantan los viajes."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me encanta / me encantan",
+              "any": [
+                "me encanta",
+                "me encantan"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apetece",
+          "source": "exam",
+          "kind": "open",
+          "prompt": "¿Qué cosas te apetece hacer esta tarde?",
+          "models": [
+            "Esta tarde me apetece ir a la playa.",
+            "Me apetece ver una película en casa."
+          ],
+          "checks": [
+            {
+              "label": "Starts with me apetece",
+              "any": [
+                "me apetece",
+                "me apetecen"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

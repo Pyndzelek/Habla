@@ -48,6 +48,22 @@ The `/verbs` page (Practice, Maratón, Contrarreloj) drills full present-tense t
 - Validated at build time by `src/lib/verbs.ts`; logic (regular form, colour-coding, strict grading —
   only accents are forgiven) in `src/lib/conjugate.ts`.
 
+## Exam practice (`content/exam.json`)
+
+The `/exam` page practises the A1 exam sheet task by task and runs a mock exam scored /80
+(`/exam/play?section=t8`, `/exam/play?mode=mock`). Each section has `id`, `number`, `part`
+(`uso | escrita | unidad5`), `title` (Spanish instruction), `en`, `points` (non-`unidad5` sections must
+sum to 80), optional `tip`, `bank`, `example`, `figure: "family"`, `round`. Each item has a permanent
+`id`, a `source` (`exam` = on the sheet, `fill` = our stand-in for a missing part, `extra` = practice
+only; the mock uses `exam` + `fill`) and a `kind`:
+`open` (self-checked, `models`, optional `checks`) · `ask` (write the question, `accepted`) ·
+`gap` (`___` blanks, one `answers` entry each, optional `hint`/`bank`) · `choice` (`options`, `answer`
+index, `keepOrder`) · `build` (sentence from words, `accepted`; `(A mí)` = optional) · `picture`
+(`icon` emoji or `svg:skirt|sink|washer`, `answer` with el/la/los/las) · `label` (house drawing, ids
+from `src/lib/exam-figures.ts`) · `clock` (`time` "h:mm") · `writing` (email, `points`, `min`/`max`).
+Validated by `src/lib/exam.ts`; grading (gaps/sentences strict except accents, pictures need the
+article) in `src/lib/exam-grade.ts`, whose tests check every item accepts its own answer.
+
 ## Code map
 - `src/lib/grade.ts` — forgiving answer checking (accents, keyboard-adjacent typos, articles, alternatives). Tests in `grade.test.ts` (`npm test`).
 - `src/lib/srs.ts` — spaced repetition per card per direction; `progress.ts` — localStorage store.
