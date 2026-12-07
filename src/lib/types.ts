@@ -44,3 +44,21 @@ export function promptLang(d: Direction): Lang {
 export function answerLang(d: Direction): Lang {
   return d === "es-pl" ? "pl" : "es";
 }
+
+// --- verb conjugation ----------------------------------------------------------
+
+export const VERB_GROUPS = ["regular-ar", "regular-er", "regular-ir", "yo", "e-ie", "o-ue", "e-i", "irregular", "reflexive"] as const;
+export type VerbGroup = (typeof VERB_GROUPS)[number];
+
+export interface Verb {
+  /** Stable id — progress is keyed by it. */
+  id: string;
+  es: string;
+  pl: string;
+  group: VerbGroup;
+  tense: "presente";
+  /** yo, tú, él, nosotros, vosotros, ellos — in that order. */
+  forms: string[];
+  pl_forms: string[];
+  note?: string;
+}

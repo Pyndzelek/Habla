@@ -4,10 +4,10 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { useMemo, useSyncExternalStore } from "react";
 import { fadeUp, spring, stagger } from "@/lib/motion";
-import { streak, todayKey, useHydrated, useProgress } from "@/lib/progress";
+import { streak, todayKey, useHydrated, useProgress, type ProgressState } from "@/lib/progress";
 import { emptyStats, setStats, type SetStats } from "@/lib/stats";
 import type { SetSummary } from "@/lib/types";
-import { AnimatedNumber, ProgressRing } from "../ui/controls";
+import { AnimatedNumber, ProgressBar, ProgressRing } from "../ui/controls";
 import { IconCheck, IconChevronRight, IconFlame, IconRepeat, IconSparkle } from "../ui/icons";
 import { MasteryBar } from "../MasteryBar";
 
@@ -24,7 +24,7 @@ function useHour() {
   return useSyncExternalStore(subscribeNoop, () => new Date().getHours(), () => 9);
 }
 
-export function Dashboard({ sets }: { sets: SetSummary[] }) {
+export function Dashboard({ sets, verbIds }: { sets: SetSummary[]; verbIds: string[] }) {
   const p = useProgress();
   const hydrated = useHydrated();
   const hour = useHour();
@@ -80,6 +80,11 @@ export function Dashboard({ sets }: { sets: SetSummary[] }) {
             <AnimatedNumber value={hydrated ? stats.mastered : 0} />
           </StatTile>
         </div>
+      </motion.div>
+
+      {/* Verb conjugation */}
+      <motion.div variants={fadeUp} className="mt-3">
+        <VerbsTile verbIds={verbIds} verbs={hydrated ? (p.verbs ?? {}) : {}} />
       </motion.div>
 
       {/* Sets */}
@@ -147,6 +152,39 @@ function ReviewHero({ due, seen, hydrated }: { due: number; seen: number; hydrat
             )}
           </div>
         </div>
+      </motion.div>
+    </Link>
+  );
+}
+
+function VerbsTile({ verbIds, verbs }: { verbIds: string[]; verbs: ProgressState["verbs"] }) {
+  const stars = verbIds.reduce((n, id) => n + (verbs[id]?.stars ?? 0), 0);
+  const max = verbIds.length * 3;
+  return (
+    <Link href="/verbs" className="block">
+      <motion.div
+        whileHover={{ y: -3, scale: 1.005 }}
+        whileTap={{ scale: 0.98 }}
+        transition={spring.snappy}
+        className="group flex items-center gap-4 rounded-card border border-line bg-surface p-5 shadow-card transition-shadow hover:shadow-lift"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-gradient-to-br from-amber/25 to-amber/5 text-2xl">
+          🔤
+        </span>
+        <div className="min-w-0 flex-1">
+          <div className="font-display text-lg font-bold tracking-tight">Conjugar · verb drills</div>
+          <p className="truncate text-sm text-ink-3">
+            {verbIds.length} verbs · yo, tú, él, nosotros, vosotros, ellos · Maratón & Contrarreloj
+          </p>
+          <ProgressBar value={max ? stars / max : 0} className="mt-2.5 max-w-xs" color="bg-amber" />
+        </div>
+        <div className="hidden text-right sm:block">
+          <div className="font-display text-xl font-bold tabular-nums">
+            <span className="text-amber">★</span> {stars}
+            <span className="text-ink-3">/{max}</span>
+          </div>
+        </div>
+        <IconChevronRight size={20} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5" />
       </motion.div>
     </Link>
   );

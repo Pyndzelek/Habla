@@ -33,7 +33,20 @@ export interface ProgressState {
   /** "YYYY-MM-DD" → answers given that day */
   daily: Record<string, number>;
   matchBest: Record<string, number>;
+  /** Conjugation mode, keyed by verb id. */
+  verbs: Record<string, VerbStat>;
+  verbRecords: { marathon: number; sprint: number };
   settings: Settings;
+}
+
+export interface VerbStat {
+  /** Best result so far, 0–3 stars. */
+  stars: number;
+  plays: number;
+  /** Mistakes per person (yo … ellos), accumulated. */
+  misses: number[];
+  /** "YYYY-MM-DD" of the last full table. */
+  last: string;
 }
 
 export const DEFAULT_SETTINGS: Settings = {
@@ -54,7 +67,16 @@ export const DEFAULT_SETTINGS: Settings = {
 const KEY = STORAGE_KEY;
 
 function empty(): ProgressState {
-  return { version: 1, cards: {}, stars: {}, daily: {}, matchBest: {}, settings: { ...DEFAULT_SETTINGS } };
+  return {
+    version: 1,
+    cards: {},
+    stars: {},
+    daily: {},
+    matchBest: {},
+    verbs: {},
+    verbRecords: { marathon: 0, sprint: 0 },
+    settings: { ...DEFAULT_SETTINGS },
+  };
 }
 
 const SERVER_SNAPSHOT = empty();
@@ -188,6 +210,26 @@ export function recordMatchTime(slug: string, ms: number): boolean {
   const prev = s.matchBest[slug];
   if (prev && prev <= ms) return false;
   commit({ ...s, matchBest: { ...s.matchBest, [slug]: ms } });
+  return true;
+}
+
+/** A full conjugation table was finished. `missed` = person indices answered wrong (or hinted). */
+export function recordVerbRound(id: string, stars: number, missed: number[]) {
+  const s = load();
+  const prev = s.verbs[id] ?? { stars: 0, plays: 0, misses: [0, 0, 0, 0, 0, 0], last: "" };
+  const misses = prev.misses.map((n, i) => n + (missed.includes(i) ? 1 : 0));
+  commit({
+    ...s,
+    verbs: { ...s.verbs, [id]: { stars: Math.max(prev.stars, stars), plays: prev.plays + 1, misses, last: todayKey() } },
+  });
+}
+
+/** Save a Maratón / Contrarreloj score; returns true when it beats the previous best. */
+export function recordVerbRecord(kind: "marathon" | "sprint", score: number): boolean {
+  const s = load();
+  const records = s.verbRecords;
+  if (score <= records[kind]) return false;
+  commit({ ...s, verbRecords: { ...records, [kind]: score } });
   return true;
 }
 
