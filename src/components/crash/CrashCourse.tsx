@@ -344,7 +344,7 @@ function QuickTile({ href, emoji, title, detail, highlight }: { href: string; em
 
 function CheatBlock({ cheat }: { cheat: Cheat }) {
   return (
-    <div>
+    <div className="min-w-0">
       {cheat.title && <div className="mb-2 text-sm font-semibold text-ink-2">{cheat.title}</div>}
       {cheat.table && (
         <div className="overflow-x-auto rounded-xl border border-line">
@@ -352,7 +352,10 @@ function CheatBlock({ cheat }: { cheat: Cheat }) {
             <thead className="bg-surface-2 text-xs uppercase tracking-wider text-ink-3">
               <tr>
                 {cheat.table[0].map((c, i) => (
-                  <th key={i} className="px-3 py-2 font-semibold">
+                  <th
+                    key={i}
+                    className={`px-3 py-2 font-semibold max-sm:px-2.5 ${i === 0 ? "max-sm:sticky max-sm:left-0 max-sm:z-10 max-sm:bg-surface-2" : ""}`}
+                  >
                     <Rich text={c} />
                   </th>
                 ))}
@@ -362,7 +365,14 @@ function CheatBlock({ cheat }: { cheat: Cheat }) {
               {cheat.table.slice(1).map((row, r) => (
                 <tr key={r} className="border-t border-line">
                   {row.map((c, i) => (
-                    <td key={i} className={`px-3 py-2 ${i === 0 ? "whitespace-nowrap text-ink-3" : "text-ink-2"}`}>
+                    <td
+                      key={i}
+                      className={`px-3 py-2 max-sm:px-2.5 ${
+                        i === 0
+                          ? "whitespace-nowrap text-ink-3 max-sm:sticky max-sm:left-0 max-sm:z-10 max-sm:whitespace-normal max-sm:bg-surface max-sm:shadow-[1px_0_0_var(--color-line)]"
+                          : "text-ink-2"
+                      }`}
+                    >
                       <Rich text={c} />
                     </td>
                   ))}
@@ -421,7 +431,7 @@ function StepCard({
       onClickCapture={(e) => {
         if ((e.target as HTMLElement).closest("a")) rememberStep(step.id);
       }}
-      className={`scroll-mt-24 rounded-card border bg-surface shadow-card transition-colors ${
+      className={`min-w-0 scroll-mt-24 rounded-card border bg-surface shadow-card transition-colors ${
         current ? "border-purple/50 ring-2 ring-purple/15" : "border-line"
       }`}
     >
@@ -471,8 +481,8 @@ function StepCard({
             transition={{ duration: 0.25, ease: "easeOut" }}
             className="overflow-hidden"
           >
-            <div className="grid gap-5 border-t border-line p-4 sm:p-5">
-              <div className="grid gap-4">
+            <div className="grid grid-cols-[minmax(0,1fr)] gap-5 border-t border-line p-4 sm:p-5">
+              <div className="grid grid-cols-[minmax(0,1fr)] gap-4">
                 {step.cheat.map((c, i) => (
                   <CheatBlock key={i} cheat={c} />
                 ))}
@@ -481,7 +491,7 @@ function StepCard({
               {sets.length > 0 && (
                 <div>
                   <Label n={1}>Learn the core words</Label>
-                  <div className="mt-2 grid gap-2 sm:grid-cols-2">
+                  <div className="mt-2 grid grid-cols-[minmax(0,1fr)] gap-2 sm:grid-cols-2">
                     {sets.map((s) => (
                       <SetRow key={s.slug} set={s} stats={stats[s.slug]} hydrated={hydrated} />
                     ))}
