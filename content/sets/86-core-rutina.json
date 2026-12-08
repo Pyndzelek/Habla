@@ -6,15 +6,15 @@
   "accent": "purple",
   "unit": "⚡ Crash course · Routine",
   "cards": [
-    {"id": "me-levanto", "es": "me levanto", "pl": "wstaję", "note": "levantarse → me levanto. Reflexive: the pronoun goes first."},
-    {"id": "me-ducho", "es": "me ducho", "pl": "biorę prysznic"},
-    {"id": "desayuno", "es": "desayuno", "pl": "jem śniadanie"},
-    {"id": "como", "es": "como", "pl": "jem obiad / jem", "alt": {"pl": ["jem obiad", "jem"]}, "note": "comer = jeść / jeść obiad (the main meal, around 14:00 in Spain)."},
-    {"id": "ceno", "es": "ceno", "pl": "jem kolację"},
-    {"id": "voy-a-clase", "es": "voy a clase", "pl": "idę na zajęcia", "alt": {"pl": ["chodzę na zajęcia"]}, "note": "ir → voy, vas, va, vamos, vais, van."},
-    {"id": "vuelvo-a-casa", "es": "vuelvo a casa", "pl": "wracam do domu", "note": "volver o→ue: vuelvo, vuelves, vuelve, volvemos."},
-    {"id": "me-acuesto", "es": "me acuesto", "pl": "kładę się spać", "note": "acostarse o→ue: me acuesto, te acuestas, se acuesta."},
-    {"id": "normalmente", "es": "normalmente", "pl": "zwykle / normalnie", "alt": {"pl": ["zwykle", "normalnie", "zazwyczaj"]}},
-    {"id": "todos-los-dias", "es": "todos los días", "pl": "codziennie / każdego dnia", "alt": {"pl": ["codziennie", "każdego dnia"]}}
+    {"id": "me-levanto", "es": "me levanto", "pl": "wstaję", "en": "I get up", "note": "levantarse → me levanto. Reflexive: the pronoun goes first."},
+    {"id": "me-ducho", "es": "me ducho", "pl": "biorę prysznic", "en": "I shower", "alt": {"en": ["I have a shower", "I take a shower"]}},
+    {"id": "desayuno", "es": "desayuno", "pl": "jem śniadanie", "en": "I have breakfast", "alt": {"en": ["I eat breakfast"]}},
+    {"id": "como", "es": "como", "pl": "jem obiad / jem", "en": "I have lunch / I eat", "alt": {"pl": ["jem obiad", "jem"], "en": ["I have lunch", "I eat", "I eat lunch"]}, "note": "comer = jeść / jeść obiad (the main meal, around 14:00 in Spain).", "note_en": "comer = to eat / to have lunch (the main meal, around 14:00 in Spain)."},
+    {"id": "ceno", "es": "ceno", "pl": "jem kolację", "en": "I have dinner", "alt": {"en": ["I eat dinner"]}},
+    {"id": "voy-a-clase", "es": "voy a clase", "pl": "idę na zajęcia", "en": "I go to class", "alt": {"pl": ["chodzę na zajęcia"]}, "note": "ir → voy, vas, va, vamos, vais, van."},
+    {"id": "vuelvo-a-casa", "es": "vuelvo a casa", "pl": "wracam do domu", "en": "I go back home", "note": "volver o→ue: vuelvo, vuelves, vuelve, volvemos.", "alt": {"en": ["I come back home", "I return home", "I go home"]}},
+    {"id": "me-acuesto", "es": "me acuesto", "pl": "kładę się spać", "en": "I go to bed", "note": "acostarse o→ue: me acuesto, te acuestas, se acuesta."},
+    {"id": "normalmente", "es": "normalmente", "pl": "zwykle / normalnie", "en": "usually / normally", "alt": {"pl": ["zwykle", "normalnie", "zazwyczaj"], "en": ["usually", "normally"]}},
+    {"id": "todos-los-dias", "es": "todos los días", "pl": "codziennie / każdego dnia", "en": "every day", "alt": {"pl": ["codziennie", "każdego dnia"], "en": ["everyday", "daily"]}}
   ]
 }

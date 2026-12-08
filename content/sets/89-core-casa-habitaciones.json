@@ -6,13 +6,13 @@
   "accent": "blue",
   "unit": "⚡ Crash course · House",
   "cards": [
-    {"id": "salon", "es": "el salón", "pl": "salon / pokój dzienny", "alt": {"pl": ["salon", "pokój dzienny"]}},
-    {"id": "comedor", "es": "el comedor", "pl": "jadalnia"},
-    {"id": "cocina", "es": "la cocina", "pl": "kuchnia"},
-    {"id": "dormitorio", "es": "el dormitorio", "pl": "sypialnia", "note": "Masculine, though Polish sypialnia is feminine."},
-    {"id": "bano", "es": "el baño", "pl": "łazienka"},
-    {"id": "jardin", "es": "el jardín", "pl": "ogród"},
-    {"id": "balcon", "es": "el balcón", "pl": "balkon"},
-    {"id": "escalera", "es": "la escalera", "pl": "schody", "note": "Singular in Spanish: la escalera."}
+    {"id": "salon", "es": "el salón", "pl": "salon / pokój dzienny", "en": "living room", "alt": {"pl": ["salon", "pokój dzienny"], "en": ["lounge", "sitting room"]}},
+    {"id": "comedor", "es": "el comedor", "pl": "jadalnia", "en": "dining room"},
+    {"id": "cocina", "es": "la cocina", "pl": "kuchnia", "en": "kitchen"},
+    {"id": "dormitorio", "es": "el dormitorio", "pl": "sypialnia", "en": "bedroom", "note": "Masculine, though Polish sypialnia is feminine.", "note_en": "Masculine: el dormitorio."},
+    {"id": "bano", "es": "el baño", "pl": "łazienka", "en": "bathroom"},
+    {"id": "jardin", "es": "el jardín", "pl": "ogród", "en": "garden", "alt": {"en": ["yard"]}},
+    {"id": "balcon", "es": "el balcón", "pl": "balkon", "en": "balcony"},
+    {"id": "escalera", "es": "la escalera", "pl": "schody", "en": "stairs", "note": "Singular in Spanish: la escalera.", "alt": {"en": ["staircase"]}}
   ]
 }

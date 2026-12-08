@@ -6,14 +6,14 @@
   "accent": "blue",
   "unit": "⚡ Crash course · Places",
   "cards": [
-    {"id": "hay", "es": "Hay un supermercado cerca.", "pl": "W pobliżu jest supermarket.", "alt": {"pl": ["Niedaleko jest supermarket."]}, "note": "hay + un/una/number/nothing: there is / there are."},
-    {"id": "donde-esta", "es": "¿Dónde está la farmacia?", "pl": "Gdzie jest apteka?", "note": "está + el/la/my…: where a specific thing is."},
-    {"id": "cerca-de", "es": "cerca de", "pl": "blisko / niedaleko", "alt": {"pl": ["blisko", "niedaleko"]}},
-    {"id": "lejos-de", "es": "lejos de", "pl": "daleko od", "alt": {"pl": ["daleko"]}},
-    {"id": "al-lado-de", "es": "al lado de", "pl": "obok"},
-    {"id": "enfrente-de", "es": "enfrente de", "pl": "naprzeciwko"},
-    {"id": "entre", "es": "entre", "pl": "między / pomiędzy", "alt": {"pl": ["między", "pomiędzy"]}},
-    {"id": "encima-de", "es": "encima de", "pl": "na / nad", "alt": {"pl": ["na", "nad"]}},
-    {"id": "debajo-de", "es": "debajo de", "pl": "pod"}
+    {"id": "hay", "es": "Hay un supermercado cerca.", "pl": "W pobliżu jest supermarket.", "en": "There's a supermarket nearby.", "alt": {"pl": ["Niedaleko jest supermarket."], "en": ["There is a supermarket nearby.", "There's a supermarket near here."]}, "note": "hay + un/una/number/nothing: there is / there are."},
+    {"id": "donde-esta", "es": "¿Dónde está la farmacia?", "pl": "Gdzie jest apteka?", "en": "Where is the pharmacy?", "note": "está + el/la/my…: where a specific thing is.", "alt": {"en": ["Where's the pharmacy?", "Where is the chemist's?"]}},
+    {"id": "cerca-de", "es": "cerca de", "pl": "blisko / niedaleko", "en": "near", "alt": {"pl": ["blisko", "niedaleko"], "en": ["close to", "near to"]}},
+    {"id": "lejos-de", "es": "lejos de", "pl": "daleko od", "en": "far from", "alt": {"pl": ["daleko"], "en": ["far away from"]}},
+    {"id": "al-lado-de", "es": "al lado de", "pl": "obok", "en": "next to", "alt": {"en": ["beside"]}},
+    {"id": "enfrente-de", "es": "enfrente de", "pl": "naprzeciwko", "en": "opposite", "alt": {"en": ["in front of", "across from"]}},
+    {"id": "entre", "es": "entre", "pl": "między / pomiędzy", "en": "between", "alt": {"pl": ["między", "pomiędzy"], "en": ["among"]}},
+    {"id": "encima-de", "es": "encima de", "pl": "na / nad", "en": "on / on top of", "alt": {"pl": ["na", "nad"], "en": ["on", "on top of", "above"]}},
+    {"id": "debajo-de", "es": "debajo de", "pl": "pod", "en": "under", "alt": {"en": ["underneath", "below"]}}
   ]
 }

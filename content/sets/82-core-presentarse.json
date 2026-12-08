@@ -6,15 +6,15 @@
   "accent": "blue",
   "unit": "⚡ Crash course · Me",
   "cards": [
-    {"id": "como-te-llamas", "es": "¿Cómo te llamas?", "pl": "Jak masz na imię?", "alt": {"pl": ["Jak się nazywasz?"]}},
-    {"id": "me-llamo", "es": "Me llamo Ana.", "pl": "Mam na imię Ana.", "alt": {"pl": ["Nazywam się Ana."]}, "note": "llamarse → me llamo, te llamas, se llama."},
-    {"id": "de-donde-eres", "es": "¿De dónde eres?", "pl": "Skąd jesteś?"},
-    {"id": "soy-de-polonia", "es": "Soy de Polonia. Soy polaco.", "pl": "Jestem z Polski. Jestem Polakiem.", "note": "Woman: soy polaca. «Soy de…» = country, «soy polaco» = nationality."},
-    {"id": "cuantos-anos", "es": "¿Cuántos años tienes?", "pl": "Ile masz lat?"},
-    {"id": "tengo-anos", "es": "Tengo veinte años.", "pl": "Mam dwadzieścia lat.", "note": "Age uses TENER, never ser: tengo 20 años."},
-    {"id": "donde-vives", "es": "¿Dónde vives?", "pl": "Gdzie mieszkasz?"},
-    {"id": "vivo-en", "es": "Vivo en Alicante.", "pl": "Mieszkam w Alicante."},
-    {"id": "a-que-te-dedicas", "es": "¿A qué te dedicas?", "pl": "Czym się zajmujesz?", "alt": {"es": ["¿Qué haces?"]}},
-    {"id": "soy-estudiante", "es": "Soy estudiante.", "pl": "Jestem studentem.", "alt": {"pl": ["Jestem studentką.", "Jestem uczniem.", "Jestem uczennicą."]}, "note": "No article with professions: soy estudiante, soy médico."}
+    {"id": "como-te-llamas", "es": "¿Cómo te llamas?", "pl": "Jak masz na imię?", "en": "What's your name?", "alt": {"pl": ["Jak się nazywasz?"], "en": ["What is your name?"]}},
+    {"id": "me-llamo", "es": "Me llamo Ana.", "pl": "Mam na imię Ana.", "en": "My name is Ana.", "alt": {"pl": ["Nazywam się Ana."], "en": ["I'm Ana.", "I am Ana.", "I'm called Ana."]}, "note": "llamarse → me llamo, te llamas, se llama."},
+    {"id": "de-donde-eres", "es": "¿De dónde eres?", "pl": "Skąd jesteś?", "en": "Where are you from?"},
+    {"id": "soy-de-polonia", "es": "Soy de Polonia. Soy polaco.", "pl": "Jestem z Polski. Jestem Polakiem.", "en": "I'm from Poland. I'm Polish.", "note": "Woman: soy polaca. «Soy de…» = country, «soy polaco» = nationality.", "note_en": "Woman: soy polaca. «Soy de…» = country, «soy polaco» = nationality. You'd say: soy de Inglaterra / soy inglés (inglesa).", "alt": {"en": ["I am from Poland. I am Polish."]}},
+    {"id": "cuantos-anos", "es": "¿Cuántos años tienes?", "pl": "Ile masz lat?", "en": "How old are you?"},
+    {"id": "tengo-anos", "es": "Tengo veinte años.", "pl": "Mam dwadzieścia lat.", "en": "I'm twenty years old.", "note": "Age uses TENER, never ser: tengo 20 años.", "note_en": "Age uses TENER (to have), never ser: tengo 20 años = I have 20 years.", "alt": {"en": ["I am twenty years old.", "I'm twenty.", "I'm 20 years old."]}},
+    {"id": "donde-vives", "es": "¿Dónde vives?", "pl": "Gdzie mieszkasz?", "en": "Where do you live?"},
+    {"id": "vivo-en", "es": "Vivo en Alicante.", "pl": "Mieszkam w Alicante.", "en": "I live in Alicante."},
+    {"id": "a-que-te-dedicas", "es": "¿A qué te dedicas?", "pl": "Czym się zajmujesz?", "en": "What do you do?", "alt": {"es": ["¿Qué haces?"], "en": ["What do you do for a living?", "What's your job?"]}},
+    {"id": "soy-estudiante", "es": "Soy estudiante.", "pl": "Jestem studentem.", "en": "I'm a student.", "alt": {"pl": ["Jestem studentką.", "Jestem uczniem.", "Jestem uczennicą."], "en": ["I am a student."]}, "note": "No article with professions: soy estudiante, soy médico."}
   ]
 }

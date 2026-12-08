@@ -6,13 +6,13 @@
   "accent": "green",
   "unit": "⚡ Crash course · House",
   "cards": [
-    {"id": "sofa", "es": "el sofá", "pl": "sofa / kanapa", "alt": {"pl": ["sofa", "kanapa"]}},
-    {"id": "cama", "es": "la cama", "pl": "łóżko"},
-    {"id": "armario", "es": "el armario", "pl": "szafa"},
-    {"id": "espejo", "es": "el espejo", "pl": "lustro"},
-    {"id": "ventana", "es": "la ventana", "pl": "okno"},
-    {"id": "puerta", "es": "la puerta", "pl": "drzwi", "note": "Singular: la puerta."},
-    {"id": "mesa", "es": "la mesa", "pl": "stół"},
-    {"id": "silla", "es": "la silla", "pl": "krzesło"}
+    {"id": "sofa", "es": "el sofá", "pl": "sofa / kanapa", "en": "sofa / couch", "alt": {"pl": ["sofa", "kanapa"], "en": ["sofa", "couch"]}},
+    {"id": "cama", "es": "la cama", "pl": "łóżko", "en": "bed"},
+    {"id": "armario", "es": "el armario", "pl": "szafa", "en": "wardrobe", "alt": {"en": ["closet", "cupboard"]}},
+    {"id": "espejo", "es": "el espejo", "pl": "lustro", "en": "mirror"},
+    {"id": "ventana", "es": "la ventana", "pl": "okno", "en": "window"},
+    {"id": "puerta", "es": "la puerta", "pl": "drzwi", "en": "door", "note": "Singular: la puerta."},
+    {"id": "mesa", "es": "la mesa", "pl": "stół", "en": "table"},
+    {"id": "silla", "es": "la silla", "pl": "krzesło", "en": "chair"}
   ]
 }

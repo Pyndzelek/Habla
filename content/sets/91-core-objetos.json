@@ -6,17 +6,17 @@
   "accent": "purple",
   "unit": "⚡ Crash course · Objects",
   "cards": [
-    {"id": "lapiz", "es": "el lápiz", "pl": "ołówek", "note": "Trap: ends in -z but masculine."},
-    {"id": "boligrafo", "es": "el bolígrafo", "pl": "długopis", "alt": {"es": ["el boli"]}},
-    {"id": "cuaderno", "es": "el cuaderno", "pl": "zeszyt"},
-    {"id": "libro", "es": "el libro", "pl": "książka", "note": "Masculine, unlike Polish książka."},
-    {"id": "mochila", "es": "la mochila", "pl": "plecak", "note": "Feminine, unlike Polish plecak."},
-    {"id": "reloj", "es": "el reloj", "pl": "zegarek / zegar", "alt": {"pl": ["zegarek", "zegar"]}},
-    {"id": "movil", "es": "el móvil", "pl": "komórka / telefon", "alt": {"pl": ["komórka", "telefon", "telefon komórkowy"]}},
-    {"id": "llave", "es": "la llave", "pl": "klucz", "note": "Trap: feminine though it ends in -e."},
-    {"id": "gafas", "es": "las gafas", "pl": "okulary"},
-    {"id": "coche", "es": "el coche", "pl": "samochód"},
-    {"id": "bicicleta", "es": "la bicicleta", "pl": "rower", "alt": {"es": ["la bici"]}},
-    {"id": "avion", "es": "el avión", "pl": "samolot", "note": "-ión words are usually feminine (la canción), but el avión is masculine."}
+    {"id": "lapiz", "es": "el lápiz", "pl": "ołówek", "en": "pencil", "note": "Trap: ends in -z but masculine."},
+    {"id": "boligrafo", "es": "el bolígrafo", "pl": "długopis", "en": "pen", "alt": {"es": ["el boli"], "en": ["ballpoint pen", "biro"]}},
+    {"id": "cuaderno", "es": "el cuaderno", "pl": "zeszyt", "en": "notebook", "alt": {"en": ["exercise book"]}},
+    {"id": "libro", "es": "el libro", "pl": "książka", "en": "book", "note": "Masculine, unlike Polish książka.", "note_en": "Masculine: el libro."},
+    {"id": "mochila", "es": "la mochila", "pl": "plecak", "en": "backpack", "note": "Feminine, unlike Polish plecak.", "note_en": "Feminine: la mochila.", "alt": {"en": ["rucksack", "school bag"]}},
+    {"id": "reloj", "es": "el reloj", "pl": "zegarek / zegar", "en": "watch / clock", "alt": {"pl": ["zegarek", "zegar"], "en": ["watch", "clock"]}},
+    {"id": "movil", "es": "el móvil", "pl": "komórka / telefon", "en": "mobile phone", "alt": {"pl": ["komórka", "telefon", "telefon komórkowy"], "en": ["phone", "cell phone", "mobile"]}},
+    {"id": "llave", "es": "la llave", "pl": "klucz", "en": "key", "note": "Trap: feminine though it ends in -e."},
+    {"id": "gafas", "es": "las gafas", "pl": "okulary", "en": "glasses", "alt": {"en": ["spectacles"]}},
+    {"id": "coche", "es": "el coche", "pl": "samochód", "en": "car"},
+    {"id": "bicicleta", "es": "la bicicleta", "pl": "rower", "en": "bicycle", "alt": {"es": ["la bici"], "en": ["bike"]}},
+    {"id": "avion", "es": "el avión", "pl": "samolot", "en": "plane", "note": "-ión words are usually feminine (la canción), but el avión is masculine.", "alt": {"en": ["aeroplane", "airplane"]}}
   ]
 }

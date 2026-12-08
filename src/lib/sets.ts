@@ -25,6 +25,13 @@ function validate(file: string, raw: unknown): StudySet {
     ids.add(c.id);
     if (!c.es || !c.pl) fail(file, `card "${c.id}" needs both "es" and "pl"`);
   });
+  // English is all-or-nothing per set (English speakers only see fully translated sets)
+  if (s.cards.some((c) => c.en)) {
+    for (const c of s.cards) {
+      if (!c.en) fail(file, `card "${c.id}" needs "en" (other cards in this set have it)`);
+      if (c.example && !c.example.en) fail(file, `card "${c.id}" example needs "en"`);
+    }
+  }
   return s;
 }
 
@@ -49,5 +56,5 @@ export function getSet(slug: string): StudySet | undefined {
 
 export function summarize(s: StudySet): SetSummary {
   const { cards, ...rest } = s;
-  return { ...rest, cardCount: cards.length, cardIds: cards.map((c) => c.id) };
+  return { ...rest, cardCount: cards.length, english: cards.every((c) => !!c.en), cardIds: cards.map((c) => c.id) };
 }

@@ -6,13 +6,13 @@
   "accent": "purple",
   "unit": "⚡ Crash course · People",
   "cards": [
-    {"id": "alto", "es": "alto/a", "pl": "wysoki"},
-    {"id": "bajo", "es": "bajo/a", "pl": "niski"},
-    {"id": "simpatico", "es": "simpático/a", "pl": "sympatyczny / miły", "alt": {"pl": ["sympatyczny", "miły"]}},
-    {"id": "divertido", "es": "divertido/a", "pl": "zabawny"},
-    {"id": "guapo", "es": "guapo/a", "pl": "przystojny / ładny", "alt": {"pl": ["przystojny", "ładny", "piękny"]}},
-    {"id": "es-alto", "es": "Es alto y simpático.", "pl": "Jest wysoki i sympatyczny.", "note": "SER for what someone is like."},
-    {"id": "tiene-pelo", "es": "Tiene el pelo rubio y los ojos azules.", "pl": "Ma blond włosy i niebieskie oczy.", "alt": {"pl": ["Ma jasne włosy i niebieskie oczy."]}, "note": "TENER for hair and eyes: tiene el pelo moreno / largo."},
-    {"id": "lleva-gafas", "es": "Lleva gafas.", "pl": "Nosi okulary.", "note": "LLEVAR for glasses, beard, clothes."}
+    {"id": "alto", "es": "alto/a", "pl": "wysoki", "en": "tall"},
+    {"id": "bajo", "es": "bajo/a", "pl": "niski", "en": "short"},
+    {"id": "simpatico", "es": "simpático/a", "pl": "sympatyczny / miły", "en": "nice / friendly", "alt": {"pl": ["sympatyczny", "miły"], "en": ["nice", "friendly", "likeable"]}},
+    {"id": "divertido", "es": "divertido/a", "pl": "zabawny", "en": "funny / fun", "alt": {"en": ["funny", "fun"]}},
+    {"id": "guapo", "es": "guapo/a", "pl": "przystojny / ładny", "en": "good-looking / handsome / pretty", "alt": {"pl": ["przystojny", "ładny", "piękny"], "en": ["good-looking", "handsome", "pretty", "beautiful", "attractive"]}},
+    {"id": "es-alto", "es": "Es alto y simpático.", "pl": "Jest wysoki i sympatyczny.", "en": "He's tall and nice.", "note": "SER for what someone is like.", "alt": {"en": ["He is tall and nice.", "He's tall and friendly."]}},
+    {"id": "tiene-pelo", "es": "Tiene el pelo rubio y los ojos azules.", "pl": "Ma blond włosy i niebieskie oczy.", "en": "He has blond hair and blue eyes.", "alt": {"pl": ["Ma jasne włosy i niebieskie oczy."], "en": ["She has blond hair and blue eyes.", "He has blonde hair and blue eyes.", "She has blonde hair and blue eyes."]}, "note": "TENER for hair and eyes: tiene el pelo moreno / largo."},
+    {"id": "lleva-gafas", "es": "Lleva gafas.", "pl": "Nosi okulary.", "en": "He wears glasses.", "note": "LLEVAR for glasses, beard, clothes.", "alt": {"en": ["She wears glasses.", "He's wearing glasses."]}}
   ]
 }

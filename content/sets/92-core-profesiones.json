@@ -6,12 +6,12 @@
   "accent": "blue",
   "unit": "⚡ Crash course · Jobs",
   "cards": [
-    {"id": "camarero", "es": "el camarero / la camarera", "pl": "kelner / kelnerka", "note": "Trabaja en un restaurante o en un bar."},
-    {"id": "profesor", "es": "el profesor / la profesora", "pl": "nauczyciel / nauczycielka", "note": "Trabaja en una escuela o en la universidad."},
-    {"id": "medico", "es": "el médico / la médica", "pl": "lekarz / lekarka", "note": "Trabaja en un hospital."},
-    {"id": "dependiente", "es": "el dependiente / la dependienta", "pl": "sprzedawca / sprzedawczyni", "note": "Trabaja en una tienda."},
-    {"id": "cocinero", "es": "el cocinero / la cocinera", "pl": "kucharz / kucharka"},
-    {"id": "policia", "es": "el policía / la policía", "pl": "policjant / policjantka"},
-    {"id": "trabaja-en", "es": "Trabaja en un hospital.", "pl": "Pracuje w szpitalu."}
+    {"id": "camarero", "es": "el camarero / la camarera", "pl": "kelner / kelnerka", "en": "waiter / waitress", "note": "Trabaja en un restaurante o en un bar."},
+    {"id": "profesor", "es": "el profesor / la profesora", "pl": "nauczyciel / nauczycielka", "en": "teacher", "note": "Trabaja en una escuela o en la universidad."},
+    {"id": "medico", "es": "el médico / la médica", "pl": "lekarz / lekarka", "en": "doctor", "note": "Trabaja en un hospital."},
+    {"id": "dependiente", "es": "el dependiente / la dependienta", "pl": "sprzedawca / sprzedawczyni", "en": "shop assistant", "note": "Trabaja en una tienda.", "alt": {"en": ["sales assistant", "salesperson"]}},
+    {"id": "cocinero", "es": "el cocinero / la cocinera", "pl": "kucharz / kucharka", "en": "cook", "alt": {"en": ["chef"]}},
+    {"id": "policia", "es": "el policía / la policía", "pl": "policjant / policjantka", "en": "police officer", "alt": {"en": ["policeman", "policewoman"]}},
+    {"id": "trabaja-en", "es": "Trabaja en un hospital.", "pl": "Pracuje w szpitalu.", "en": "He works in a hospital.", "alt": {"en": ["She works in a hospital.", "He works at a hospital.", "She works at a hospital."]}}
   ]
 }

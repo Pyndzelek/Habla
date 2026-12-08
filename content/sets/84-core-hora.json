@@ -6,13 +6,13 @@
   "accent": "blue",
   "unit": "⚡ Crash course · Time",
   "cards": [
-    {"id": "que-hora-es", "es": "¿Qué hora es?", "pl": "Która jest godzina?", "alt": {"pl": ["Która godzina?"]}},
-    {"id": "es-la-una", "es": "Es la una.", "pl": "Jest pierwsza.", "note": "Only one o'clock is singular: es la una."},
-    {"id": "son-las-dos", "es": "Son las dos.", "pl": "Jest druga.", "note": "Every other hour: son las + number."},
-    {"id": "y-cuarto", "es": "Son las tres y cuarto.", "pl": "Jest kwadrans po trzeciej.", "alt": {"pl": ["Jest trzecia piętnaście."]}},
-    {"id": "y-media", "es": "Son las cuatro y media.", "pl": "Jest wpół do piątej.", "alt": {"pl": ["Jest czwarta trzydzieści."]}, "note": "Spanish counts from the hour that passed: 4:30 = las cuatro y media."},
-    {"id": "menos-cuarto", "es": "Son las seis menos cuarto.", "pl": "Jest za kwadrans szósta.", "alt": {"pl": ["Jest piąta czterdzieści pięć."]}, "note": "After half past, go to the NEXT hour with menos: 5:45 = las seis menos cuarto."},
-    {"id": "menos-diez", "es": "Son las ocho menos diez.", "pl": "Jest za dziesięć ósma.", "alt": {"pl": ["Jest siódma pięćdziesiąt."]}},
-    {"id": "a-las", "es": "a las nueve de la noche", "pl": "o dziewiątej wieczorem", "alt": {"pl": ["o dwudziestej pierwszej"]}, "note": "At a time: a las…/a la una. de la mañana / de la tarde / de la noche."}
+    {"id": "que-hora-es", "es": "¿Qué hora es?", "pl": "Która jest godzina?", "en": "What time is it?", "alt": {"pl": ["Która godzina?"], "en": ["What's the time?"]}},
+    {"id": "es-la-una", "es": "Es la una.", "pl": "Jest pierwsza.", "en": "It's one o'clock.", "note": "Only one o'clock is singular: es la una.", "alt": {"en": ["It is one o'clock.", "It's one."]}},
+    {"id": "son-las-dos", "es": "Son las dos.", "pl": "Jest druga.", "en": "It's two o'clock.", "note": "Every other hour: son las + number.", "alt": {"en": ["It is two o'clock.", "It's two."]}},
+    {"id": "y-cuarto", "es": "Son las tres y cuarto.", "pl": "Jest kwadrans po trzeciej.", "en": "It's quarter past three.", "alt": {"pl": ["Jest trzecia piętnaście."], "en": ["It's a quarter past three.", "It's three fifteen.", "It is quarter past three."]}},
+    {"id": "y-media", "es": "Son las cuatro y media.", "pl": "Jest wpół do piątej.", "en": "It's half past four.", "alt": {"pl": ["Jest czwarta trzydzieści."], "en": ["It's four thirty.", "It is half past four."]}, "note": "Spanish counts from the hour that passed: 4:30 = las cuatro y media."},
+    {"id": "menos-cuarto", "es": "Son las seis menos cuarto.", "pl": "Jest za kwadrans szósta.", "en": "It's quarter to six.", "alt": {"pl": ["Jest piąta czterdzieści pięć."], "en": ["It's a quarter to six.", "It's five forty-five.", "It is quarter to six."]}, "note": "After half past, go to the NEXT hour with menos: 5:45 = las seis menos cuarto."},
+    {"id": "menos-diez", "es": "Son las ocho menos diez.", "pl": "Jest za dziesięć ósma.", "en": "It's ten to eight.", "alt": {"pl": ["Jest siódma pięćdziesiąt."], "en": ["It's seven fifty.", "It is ten to eight."]}},
+    {"id": "a-las", "es": "a las nueve de la noche", "pl": "o dziewiątej wieczorem", "en": "at nine in the evening", "alt": {"pl": ["o dwudziestej pierwszej"], "en": ["at nine at night", "at 9 pm", "at nine pm"]}, "note": "At a time: a las…/a la una. de la mañana / de la tarde / de la noche."}
   ]
 }

@@ -6,15 +6,15 @@
   "accent": "purple",
   "unit": "⚡ Crash course · Questions",
   "cards": [
-    {"id": "que", "es": "¿Qué?", "pl": "Co?", "example": {"es": "¿Qué desayunas?", "pl": "Co jesz na śniadanie?"}},
-    {"id": "como", "es": "¿Cómo?", "pl": "Jak?", "example": {"es": "¿Cómo es tu casa?", "pl": "Jaki jest twój dom?"}, "note": "¿Cómo es…? = what is it like? (description)."},
-    {"id": "donde", "es": "¿Dónde?", "pl": "Gdzie?", "example": {"es": "¿Dónde está el baño?", "pl": "Gdzie jest łazienka?"}},
-    {"id": "de-donde", "es": "¿De dónde?", "pl": "Skąd?", "example": {"es": "¿De dónde eres?", "pl": "Skąd jesteś?"}},
-    {"id": "cuando", "es": "¿Cuándo?", "pl": "Kiedy?"},
-    {"id": "a-que-hora", "es": "¿A qué hora?", "pl": "O której (godzinie)?", "alt": {"pl": ["O której?", "O której godzinie?"]}, "example": {"es": "¿A qué hora cenas?", "pl": "O której jesz kolację?"}},
-    {"id": "cuantos", "es": "¿Cuántos? / ¿Cuántas?", "pl": "Ile?", "note": "Agrees with the noun: ¿cuántos años?, ¿cuántas hermanas?"},
-    {"id": "cual", "es": "¿Cuál?", "pl": "Który? / Jaki?", "alt": {"pl": ["Który?", "Jaki?"]}, "example": {"es": "¿Cuál es tu número de teléfono?", "pl": "Jaki jest twój numer telefonu?"}},
-    {"id": "quien", "es": "¿Quién?", "pl": "Kto?"},
-    {"id": "por-que", "es": "¿Por qué?", "pl": "Dlaczego?", "note": "Answer with porque (= bo / ponieważ) — one word, no accent."}
+    {"id": "que", "es": "¿Qué?", "pl": "Co?", "en": "What?", "example": {"es": "¿Qué desayunas?", "pl": "Co jesz na śniadanie?", "en": "What do you have for breakfast?"}},
+    {"id": "como", "es": "¿Cómo?", "pl": "Jak?", "en": "How? / What … like?", "example": {"es": "¿Cómo es tu casa?", "pl": "Jaki jest twój dom?", "en": "What is your house like?"}, "note": "¿Cómo es…? = what is it like? (description).", "alt": {"en": ["How?"]}},
+    {"id": "donde", "es": "¿Dónde?", "pl": "Gdzie?", "en": "Where?", "example": {"es": "¿Dónde está el baño?", "pl": "Gdzie jest łazienka?", "en": "Where is the bathroom?"}},
+    {"id": "de-donde", "es": "¿De dónde?", "pl": "Skąd?", "en": "Where from?", "example": {"es": "¿De dónde eres?", "pl": "Skąd jesteś?", "en": "Where are you from?"}, "alt": {"en": ["From where?"]}},
+    {"id": "cuando", "es": "¿Cuándo?", "pl": "Kiedy?", "en": "When?"},
+    {"id": "a-que-hora", "es": "¿A qué hora?", "pl": "O której (godzinie)?", "en": "At what time?", "alt": {"pl": ["O której?", "O której godzinie?"], "en": ["What time?", "When?"]}, "example": {"es": "¿A qué hora cenas?", "pl": "O której jesz kolację?", "en": "What time do you have dinner?"}},
+    {"id": "cuantos", "es": "¿Cuántos? / ¿Cuántas?", "pl": "Ile?", "en": "How many?", "note": "Agrees with the noun: ¿cuántos años?, ¿cuántas hermanas?", "alt": {"en": ["How much?"]}},
+    {"id": "cual", "es": "¿Cuál?", "pl": "Który? / Jaki?", "en": "Which? / What?", "alt": {"pl": ["Który?", "Jaki?"], "en": ["Which?", "What?", "Which one?"]}, "example": {"es": "¿Cuál es tu número de teléfono?", "pl": "Jaki jest twój numer telefonu?", "en": "What is your phone number?"}},
+    {"id": "quien", "es": "¿Quién?", "pl": "Kto?", "en": "Who?"},
+    {"id": "por-que", "es": "¿Por qué?", "pl": "Dlaczego?", "en": "Why?", "note": "Answer with porque (= bo / ponieważ) — one word, no accent.", "note_en": "Answer with porque (= because) — one word, no accent."}
   ]
 }

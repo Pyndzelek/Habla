@@ -6,13 +6,13 @@
   "accent": "green",
   "unit": "⚡ Crash course · Email",
   "cards": [
-    {"id": "hola-que-tal", "es": "Hola, ¿qué tal?", "pl": "Cześć, co słychać?", "alt": {"pl": ["Cześć, jak się masz?"]}},
-    {"id": "me-presento", "es": "Me llamo Ana, tengo veinte años y soy de Polonia.", "pl": "Mam na imię Ana, mam dwadzieścia lat i jestem z Polski."},
-    {"id": "estudio-en", "es": "Estudio en la universidad.", "pl": "Studiuję na uniwersytecie."},
-    {"id": "en-mi-tiempo-libre", "es": "En mi tiempo libre me gusta leer.", "pl": "W wolnym czasie lubię czytać."},
-    {"id": "quedamos", "es": "¿Quedamos el sábado?", "pl": "Spotkamy się w sobotę?", "alt": {"pl": ["Umówmy się na sobotę?", "Umówimy się w sobotę?"]}, "note": "quedar = umówić się / spotkać się."},
-    {"id": "a-las-cinco", "es": "¿A las cinco en la cafetería?", "pl": "O piątej w kawiarni?"},
-    {"id": "hasta-el-sabado", "es": "¡Hasta el sábado!", "pl": "Do soboty!"},
-    {"id": "un-abrazo", "es": "Un abrazo", "pl": "Uściski / Pozdrawiam", "alt": {"pl": ["Uściski", "Pozdrawiam", "Ściskam"]}}
+    {"id": "hola-que-tal", "es": "Hola, ¿qué tal?", "pl": "Cześć, co słychać?", "en": "Hi, how are you?", "alt": {"pl": ["Cześć, jak się masz?"], "en": ["Hello, how are you?", "Hi, how's it going?"]}},
+    {"id": "me-presento", "es": "Me llamo Ana, tengo veinte años y soy de Polonia.", "pl": "Mam na imię Ana, mam dwadzieścia lat i jestem z Polski.", "en": "My name is Ana, I'm twenty and I'm from Poland.", "alt": {"en": ["My name is Ana, I'm twenty years old and I'm from Poland."]}},
+    {"id": "estudio-en", "es": "Estudio en la universidad.", "pl": "Studiuję na uniwersytecie.", "en": "I study at university.", "alt": {"en": ["I study at the university."]}},
+    {"id": "en-mi-tiempo-libre", "es": "En mi tiempo libre me gusta leer.", "pl": "W wolnym czasie lubię czytać.", "en": "In my free time I like reading.", "alt": {"en": ["In my free time I like to read.", "In my spare time I like reading."]}},
+    {"id": "quedamos", "es": "¿Quedamos el sábado?", "pl": "Spotkamy się w sobotę?", "en": "Shall we meet on Saturday?", "alt": {"pl": ["Umówmy się na sobotę?", "Umówimy się w sobotę?"], "en": ["Shall we meet up on Saturday?", "Do you want to meet on Saturday?"]}, "note": "quedar = umówić się / spotkać się.", "note_en": "quedar = to meet up / to arrange to meet."},
+    {"id": "a-las-cinco", "es": "¿A las cinco en la cafetería?", "pl": "O piątej w kawiarni?", "en": "At five in the café?", "alt": {"en": ["At five at the café?", "At five o'clock in the café?"]}},
+    {"id": "hasta-el-sabado", "es": "¡Hasta el sábado!", "pl": "Do soboty!", "en": "See you on Saturday!", "alt": {"en": ["See you Saturday!", "Until Saturday!"]}},
+    {"id": "un-abrazo", "es": "Un abrazo", "pl": "Uściski / Pozdrawiam", "en": "Hugs / Best wishes", "alt": {"pl": ["Uściski", "Pozdrawiam", "Ściskam"], "en": ["Hugs", "Best wishes", "A hug", "Love"]}}
   ]
 }

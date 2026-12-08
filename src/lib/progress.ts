@@ -9,6 +9,8 @@ import type { Direction, DirectionSetting } from "./types";
 export type Theme = "light" | "dark" | "system";
 
 export interface Settings {
+  /** The learner's own language: English (default, for sharing) or Polish. */
+  native: "en" | "pl";
   theme: Theme;
   direction: DirectionSetting;
   shuffle: boolean;
@@ -21,7 +23,7 @@ export interface Settings {
   learnWithChoices: boolean;
   /** After a wrong typed answer, copy the correct one before moving on. */
   retypeMistakes: boolean;
-  /** Type Polish answers instead of revealing & self-grading them. */
+  /** Type native-language (Polish / English) answers instead of revealing & self-grading them. */
   typePolish: boolean;
   roundSize: number;
 }
@@ -68,6 +70,7 @@ export interface VerbStat {
 }
 
 export const DEFAULT_SETTINGS: Settings = {
+  native: "en",
   theme: "light",
   direction: "es-pl",
   shuffle: true,

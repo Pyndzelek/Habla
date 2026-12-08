@@ -6,14 +6,14 @@
   "accent": "purple",
   "unit": "⚡ Crash course · Clothes",
   "cards": [
-    {"id": "camiseta", "es": "la camiseta", "pl": "koszulka / T-shirt", "alt": {"pl": ["koszulka", "t-shirt"]}},
-    {"id": "pantalones", "es": "los pantalones", "pl": "spodnie", "note": "Plural, like Polish: unos pantalones."},
-    {"id": "falda", "es": "la falda", "pl": "spódnica"},
-    {"id": "vestido", "es": "el vestido", "pl": "sukienka", "note": "Masculine: el vestido rojo."},
-    {"id": "zapatos", "es": "los zapatos", "pl": "buty"},
-    {"id": "zapatillas", "es": "las zapatillas", "pl": "buty sportowe / adidasy", "alt": {"pl": ["buty sportowe", "adidasy", "trampki"]}},
-    {"id": "abrigo", "es": "el abrigo", "pl": "płaszcz"},
-    {"id": "sombrero", "es": "el sombrero", "pl": "kapelusz"},
-    {"id": "llevo", "es": "Hoy llevo una camiseta blanca.", "pl": "Dziś mam na sobie białą koszulkę.", "note": "llevar = mieć na sobie. The colour agrees: camiseta blanca, zapatos negros."}
+    {"id": "camiseta", "es": "la camiseta", "pl": "koszulka / T-shirt", "en": "T-shirt", "alt": {"pl": ["koszulka", "t-shirt"], "en": ["tshirt", "tee"]}},
+    {"id": "pantalones", "es": "los pantalones", "pl": "spodnie", "en": "trousers / pants", "note": "Plural, like Polish: unos pantalones.", "note_en": "Plural, like in English: unos pantalones.", "alt": {"en": ["trousers", "pants"]}},
+    {"id": "falda", "es": "la falda", "pl": "spódnica", "en": "skirt"},
+    {"id": "vestido", "es": "el vestido", "pl": "sukienka", "en": "dress", "note": "Masculine: el vestido rojo."},
+    {"id": "zapatos", "es": "los zapatos", "pl": "buty", "en": "shoes"},
+    {"id": "zapatillas", "es": "las zapatillas", "pl": "buty sportowe / adidasy", "en": "trainers / sneakers", "alt": {"pl": ["buty sportowe", "adidasy", "trampki"], "en": ["trainers", "sneakers", "running shoes"]}},
+    {"id": "abrigo", "es": "el abrigo", "pl": "płaszcz", "en": "coat"},
+    {"id": "sombrero", "es": "el sombrero", "pl": "kapelusz", "en": "hat"},
+    {"id": "llevo", "es": "Hoy llevo una camiseta blanca.", "pl": "Dziś mam na sobie białą koszulkę.", "en": "Today I'm wearing a white T-shirt.", "note": "llevar = mieć na sobie. The colour agrees: camiseta blanca, zapatos negros.", "note_en": "llevar = to wear. The colour agrees: camiseta blanca, zapatos negros.", "alt": {"en": ["I'm wearing a white T-shirt today."]}}
   ]
 }

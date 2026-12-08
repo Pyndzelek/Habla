@@ -7,13 +7,17 @@ export interface Card {
   id: string;
   es: string;
   pl: string;
+  /** English translation, used in place of `pl` for English speakers (core sets). */
+  en?: string;
   /** Additional accepted answers per language. */
-  alt?: Partial<Record<Lang, string[]>>;
+  alt?: Partial<Record<Lang | "en", string[]>>;
   /** Disambiguation shown under the prompt, per prompt language (e.g. być → "stan, położenie"). */
-  hint?: Partial<Record<Lang, string>>;
+  hint?: Partial<Record<Lang | "en", string>>;
   /** Short hint shown after answering (grammar, register, gender…). */
   note?: string;
-  example?: { es: string; pl: string };
+  /** Replaces `note` for English speakers when the note mentions Polish. */
+  note_en?: string;
+  example?: { es: string; pl: string; en?: string };
 }
 
 export interface StudySet {
@@ -28,6 +32,8 @@ export interface StudySet {
 
 export type SetSummary = Omit<StudySet, "cards"> & {
   cardCount: number;
+  /** Every card has an English translation. */
+  english: boolean;
   cardIds: string[];
 };
 
@@ -60,7 +66,10 @@ export interface Verb {
   /** yo, tú, él, nosotros, vosotros, ellos — in that order. */
   forms: string[];
   pl_forms: string[];
+  /** English infinitive ("to get up"); English forms are generated from it. */
+  en?: string;
   note?: string;
+  note_en?: string;
 }
 
 // --- exam practice -------------------------------------------------------------

@@ -6,13 +6,13 @@
   "accent": "green",
   "unit": "⚡ Crash course · Food",
   "cards": [
-    {"id": "pan", "es": "el pan", "pl": "chleb"},
-    {"id": "leche", "es": "la leche", "pl": "mleko", "note": "Feminine! la leche blanca — a classic exam trap."},
-    {"id": "agua", "es": "el agua", "pl": "woda", "note": "Feminine, but el agua (stressed a-): el agua fría."},
-    {"id": "cafe", "es": "el café", "pl": "kawa", "note": "Masculine, unlike Polish kawa: un café con leche."},
-    {"id": "queso", "es": "el queso", "pl": "ser"},
-    {"id": "huevo", "es": "el huevo", "pl": "jajko", "alt": {"pl": ["jajo"]}},
-    {"id": "manzana", "es": "la manzana", "pl": "jabłko"},
-    {"id": "platano", "es": "el plátano", "pl": "banan"}
+    {"id": "pan", "es": "el pan", "pl": "chleb", "en": "bread"},
+    {"id": "leche", "es": "la leche", "pl": "mleko", "en": "milk", "note": "Feminine! la leche blanca — a classic exam trap."},
+    {"id": "agua", "es": "el agua", "pl": "woda", "en": "water", "note": "Feminine, but el agua (stressed a-): el agua fría."},
+    {"id": "cafe", "es": "el café", "pl": "kawa", "en": "coffee", "note": "Masculine, unlike Polish kawa: un café con leche.", "note_en": "Masculine: un café con leche."},
+    {"id": "queso", "es": "el queso", "pl": "ser", "en": "cheese"},
+    {"id": "huevo", "es": "el huevo", "pl": "jajko", "en": "egg", "alt": {"pl": ["jajo"], "en": ["an egg"]}},
+    {"id": "manzana", "es": "la manzana", "pl": "jabłko", "en": "apple", "alt": {"en": ["an apple"]}},
+    {"id": "platano", "es": "el plátano", "pl": "banan", "en": "banana", "alt": {"en": ["a banana"]}}
   ]
 }

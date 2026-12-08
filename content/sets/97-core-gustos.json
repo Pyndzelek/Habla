@@ -6,15 +6,15 @@
   "accent": "purple",
   "unit": "⚡ Crash course · Likes",
   "cards": [
-    {"id": "me-gusta", "es": "Me gusta el chocolate.", "pl": "Lubię czekoladę.", "note": "Singular thing → gusta."},
-    {"id": "me-gustan", "es": "Me gustan los perros.", "pl": "Lubię psy.", "note": "Plural thing → gustan."},
-    {"id": "me-gusta-verbo", "es": "Me gusta bailar.", "pl": "Lubię tańczyć.", "note": "Verb(s) → always singular gusta."},
-    {"id": "no-me-gusta", "es": "No me gustan los lunes.", "pl": "Nie lubię poniedziałków.", "note": "no goes BEFORE the pronoun."},
-    {"id": "te-gusta", "es": "¿Te gusta la música pop?", "pl": "Lubisz muzykę pop?"},
-    {"id": "le-encanta", "es": "A mi hermano le encantan los videojuegos.", "pl": "Mój brat uwielbia gry wideo.", "note": "A + person + le. encantar = uwielbiać."},
-    {"id": "nos-gusta", "es": "Nos gusta ir a la playa.", "pl": "Lubimy chodzić na plażę.", "alt": {"pl": ["Lubimy jeździć na plażę."]}},
-    {"id": "les-gusta", "es": "A mis padres les gusta viajar.", "pl": "Moi rodzice lubią podróżować."},
-    {"id": "me-interesa", "es": "Me interesa el arte.", "pl": "Interesuje mnie sztuka."},
-    {"id": "me-aburre", "es": "Me aburre el fútbol.", "pl": "Nudzi mnie piłka nożna.", "alt": {"pl": ["Nudzi mnie futbol."]}}
+    {"id": "me-gusta", "es": "Me gusta el chocolate.", "pl": "Lubię czekoladę.", "en": "I like chocolate.", "note": "Singular thing → gusta."},
+    {"id": "me-gustan", "es": "Me gustan los perros.", "pl": "Lubię psy.", "en": "I like dogs.", "note": "Plural thing → gustan."},
+    {"id": "me-gusta-verbo", "es": "Me gusta bailar.", "pl": "Lubię tańczyć.", "en": "I like dancing.", "note": "Verb(s) → always singular gusta.", "alt": {"en": ["I like to dance."]}},
+    {"id": "no-me-gusta", "es": "No me gustan los lunes.", "pl": "Nie lubię poniedziałków.", "en": "I don't like Mondays.", "note": "no goes BEFORE the pronoun.", "alt": {"en": ["I do not like Mondays."]}},
+    {"id": "te-gusta", "es": "¿Te gusta la música pop?", "pl": "Lubisz muzykę pop?", "en": "Do you like pop music?"},
+    {"id": "le-encanta", "es": "A mi hermano le encantan los videojuegos.", "pl": "Mój brat uwielbia gry wideo.", "en": "My brother loves video games.", "note": "A + person + le. encantar = uwielbiać.", "note_en": "A + person + le. encantar = to love (lit. «video games enchant him»)."},
+    {"id": "nos-gusta", "es": "Nos gusta ir a la playa.", "pl": "Lubimy chodzić na plażę.", "en": "We like going to the beach.", "alt": {"pl": ["Lubimy jeździć na plażę."], "en": ["We like to go to the beach."]}},
+    {"id": "les-gusta", "es": "A mis padres les gusta viajar.", "pl": "Moi rodzice lubią podróżować.", "en": "My parents like travelling.", "alt": {"en": ["My parents like to travel.", "My parents like traveling."]}},
+    {"id": "me-interesa", "es": "Me interesa el arte.", "pl": "Interesuje mnie sztuka.", "en": "I'm interested in art.", "alt": {"en": ["Art interests me.", "I am interested in art."]}},
+    {"id": "me-aburre", "es": "Me aburre el fútbol.", "pl": "Nudzi mnie piłka nożna.", "en": "Football bores me.", "alt": {"pl": ["Nudzi mnie futbol."], "en": ["Soccer bores me.", "I find football boring."]}}
   ]
 }

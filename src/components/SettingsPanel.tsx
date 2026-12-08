@@ -10,6 +10,7 @@ import {
   useSettings,
   type Settings,
 } from "@/lib/progress";
+import { useLangNames } from "@/lib/english";
 import { Button } from "./ui/Button";
 import { SegmentedControl, Toggle } from "./ui/controls";
 
@@ -34,11 +35,14 @@ function Group({ label, children }: { label: string; children: React.ReactNode }
   );
 }
 
-export const DIRECTION_OPTIONS: { value: Settings["direction"]; label: string }[] = [
-  { value: "es-pl", label: "🇪🇸 → 🇵🇱" },
-  { value: "pl-es", label: "🇵🇱 → 🇪🇸" },
-  { value: "mixed", label: "Mixed" },
-];
+export function useDirectionOptions(): { value: Settings["direction"]; label: string }[] {
+  const { flag } = useLangNames();
+  return [
+    { value: "es-pl", label: `🇪🇸 → ${flag.pl}` },
+    { value: "pl-es", label: `${flag.pl} → 🇪🇸` },
+    { value: "mixed", label: "Mixed" },
+  ];
+}
 
 const STRICTNESS_DETAIL: Record<Settings["strictness"], string> = {
   strict: "Only accents are forgiven.",
@@ -48,6 +52,8 @@ const STRICTNESS_DETAIL: Record<Settings["strictness"], string> = {
 
 export function SettingsPanel({ compact = false }: { compact?: boolean }) {
   const s = useSettings();
+  const directionOptions = useDirectionOptions();
+  const native = s.native === "en" ? "English" : "Polish";
   const fileRef = useRef<HTMLInputElement>(null);
   const [confirmReset, setConfirmReset] = useState(false);
   const [message, setMessage] = useState<string | null>(null);
@@ -78,13 +84,33 @@ export function SettingsPanel({ compact = false }: { compact?: boolean }) {
 
   return (
     <div className="pb-2">
+      <Group label="Language">
+        <div className="py-3.5">
+          <div className="mb-2.5 text-[15px] font-medium">I speak</div>
+          <SegmentedControl
+            className="w-full"
+            value={s.native}
+            options={[
+              { value: "en", label: "🇬🇧 English" },
+              { value: "pl", label: "🇵🇱 Polish" },
+            ]}
+            onChange={(native) => updateSettings({ native })}
+          />
+          <p className="mt-2 px-1 text-[13px] text-ink-3">
+            {s.native === "en"
+              ? "Cards are translated into English. Only the exam crash-course sets are available in English."
+              : "Cards are translated into Polish. All sets are available."}
+          </p>
+        </div>
+      </Group>
+
       <Group label="Cards">
         <div className="py-3.5">
           <div className="mb-2.5 text-[15px] font-medium">Prompt → answer</div>
           <SegmentedControl
             className="w-full"
             value={s.direction}
-            options={DIRECTION_OPTIONS}
+            options={directionOptions}
             onChange={(direction) => updateSettings({ direction })}
           />
         </div>
@@ -117,7 +143,7 @@ export function SettingsPanel({ compact = false }: { compact?: boolean }) {
         <Row title="Retype mistakes" detail="Copy the right answer once — it sticks better.">
           <Toggle checked={s.retypeMistakes} onChange={(retypeMistakes) => updateSettings({ retypeMistakes })} />
         </Row>
-        <Row title="Type Polish answers" detail="Off: reveal the Polish and mark whether you knew it.">
+        <Row title={`Type ${native} answers`} detail={`Off: reveal the ${native} and mark whether you knew it.`}>
           <Toggle checked={s.typePolish} onChange={(typePolish) => updateSettings({ typePolish })} />
         </Row>
         <Row title="Round size">

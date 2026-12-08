@@ -18,7 +18,8 @@ import { buildItems, makeItem, shuffle, type Item } from "@/lib/session";
 import { sfx } from "@/lib/sounds";
 import { speak } from "@/lib/speech";
 import { isDue } from "@/lib/srs";
-import { answerLang, LANG_FLAG, LANG_LABEL, promptLang, type Direction, type StudySet } from "@/lib/types";
+import { useLangNames, useLocalSets } from "@/lib/english";
+import { answerLang, promptLang, type Direction, type StudySet } from "@/lib/types";
 import { Button, IconButton } from "../ui/Button";
 import { ProgressRing } from "../ui/controls";
 import { IconCheck, IconSpeaker } from "../ui/icons";
@@ -46,13 +47,15 @@ export function StudySession({
   title?: string;
 }) {
   const s = useSettings();
+  // a single set opened directly is shown even without English (falls back to Polish)
+  const local = useLocalSets(sets, { keepAll: sets.length === 1 });
   const [run, setRun] = useState<{ n: number; onlyKeys?: string[] }>({ n: 0 });
   return (
     <ClientOnly>
       <Session
-        key={`${s.direction}|${s.shuffle}|${s.starredOnly}|${s.learnWithChoices}|${s.roundSize}|${run.n}`}
+        key={`${s.native}|${s.direction}|${s.shuffle}|${s.starredOnly}|${s.learnWithChoices}|${s.roundSize}|${run.n}`}
         mode={mode}
-        sets={sets}
+        sets={local}
         backHref={backHref}
         title={title ?? MODE_TITLE[mode]}
         onlyKeys={run.onlyKeys}
@@ -416,6 +419,7 @@ function Prompt({
   mode: Mode;
   autoSpeak: boolean;
 }) {
+  const { label, flag } = useLangNames();
   const pl = promptLang(item.dir);
   const al = answerLang(item.dir);
   const text = item.card[pl];
@@ -430,7 +434,7 @@ function Prompt({
       <div aria-hidden className="pointer-events-none absolute inset-x-0 top-0 h-32 bg-gradient-to-b from-purple/10 to-transparent" />
       <div className="relative flex items-center justify-between gap-2">
         <span className="rounded-full bg-surface-2 px-3 py-1 text-xs font-semibold text-ink-2">
-          {LANG_FLAG[pl]} {LANG_LABEL[pl]} → {LANG_FLAG[al]} {LANG_LABEL[al]}
+          {flag[pl]} {label[pl]} → {flag[al]} {label[al]}
         </span>
         <div className="flex items-center gap-1">
           {mode === "learn" && level === 0 && (

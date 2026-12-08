@@ -3,6 +3,7 @@
 import { motion } from "motion/react";
 import Link from "next/link";
 import { useMemo, useSyncExternalStore } from "react";
+import { useNative } from "@/lib/english";
 import { fadeUp, spring, stagger } from "@/lib/motion";
 import { streak, todayKey, useHydrated, useProgress, type ProgressState } from "@/lib/progress";
 import { emptyStats, setStats, type SetStats } from "@/lib/stats";
@@ -48,8 +49,10 @@ export function Dashboard({ sets, verbIds, examTasks }: { sets: SetSummary[]; ve
   const today = hydrated ? (p.daily[todayKey()] ?? 0) : 0;
   const goal = p.settings.dailyGoal;
   const days = hydrated ? streak(p.daily) : 0;
-  // the crash-course sets live on /crash; keep the main grid to the course material
-  const listed = sets.filter((s) => !s.slug.startsWith("core-"));
+  const native = useNative();
+  // the crash-course sets live on /crash; keep the main grid to the course material.
+  // English speakers only get the crash-course sets (the only ones translated to English).
+  const listed = native === "en" ? sets.filter((s) => s.english) : sets.filter((s) => !s.slug.startsWith("core-"));
   const crashSteps = hydrated ? Object.keys(p.crash.done).length : 0;
 
   return (

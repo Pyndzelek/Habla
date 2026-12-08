@@ -5,7 +5,8 @@ import { useRef, useState } from "react";
 import { spring } from "@/lib/motion";
 import { sfx } from "@/lib/sounds";
 import type { Item } from "@/lib/session";
-import { answerLang, LANG_FLAG, LANG_LABEL } from "@/lib/types";
+import { useLangNames } from "@/lib/english";
+import { answerLang } from "@/lib/types";
 import { Button } from "../ui/Button";
 import { Kbd } from "../ui/controls";
 import { IconCheck, IconLightbulb, IconX } from "../ui/icons";
@@ -17,6 +18,7 @@ import type { Outcome } from "./TypedQuestion";
  * think of the answer, reveal it, say honestly whether you knew it.
  */
 export function RevealQuestion({ item, onDone }: { item: Item; onDone: (o: Outcome) => void }) {
+  const { label, flag } = useLangNames();
   const lang = answerLang(item.dir);
   const answer = item.card[lang];
   const [revealed, setRevealed] = useState(false);
@@ -70,7 +72,7 @@ export function RevealQuestion({ item, onDone }: { item: Item; onDone: (o: Outco
               className="flex min-h-36 w-full flex-col items-center justify-center gap-2 rounded-[1.75rem] border-2 border-dashed border-line-strong bg-surface/60 px-6 py-8 text-center transition-colors hover:border-purple/50"
             >
               <span className="text-[15px] font-medium text-ink-3">
-                Think of the {LANG_FLAG[lang]} {LANG_LABEL[lang]} meaning…
+                Think of the {flag[lang]} {label[lang]} meaning…
               </span>
               <span className="flex items-center gap-2 font-display text-lg font-bold text-purple">
                 Show answer <span className="hidden sm:inline"><Kbd>Space</Kbd></span>
@@ -85,7 +87,7 @@ export function RevealQuestion({ item, onDone }: { item: Item; onDone: (o: Outco
               className="flex min-h-36 w-full flex-col items-center justify-center rounded-[1.75rem] border border-line bg-surface px-6 py-7 text-center shadow-card"
             >
               <span className="mb-2 rounded-full bg-surface-2 px-3 py-1 text-xs font-semibold text-ink-2">
-                {LANG_FLAG[lang]} {LANG_LABEL[lang]}
+                {flag[lang]} {label[lang]}
               </span>
               <div className="font-display text-3xl font-bold leading-tight tracking-tight sm:text-4xl">{answer}</div>
               {item.card.note && (

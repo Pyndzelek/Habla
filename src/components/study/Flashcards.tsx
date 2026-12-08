@@ -19,7 +19,8 @@ import { buildItems, type Item } from "@/lib/session";
 import { sfx } from "@/lib/sounds";
 import { speak } from "@/lib/speech";
 import type { CardState } from "@/lib/srs";
-import { answerLang, LANG_FLAG, LANG_LABEL, promptLang, type StudySet } from "@/lib/types";
+import { useLangNames, useLocalSet } from "@/lib/english";
+import { answerLang, promptLang, type StudySet } from "@/lib/types";
 import { Button, IconButton } from "../ui/Button";
 import { Kbd, ProgressRing } from "../ui/controls";
 import { IconCheck, IconShuffle, IconSpeaker, IconStar, IconSwap, IconUndo, IconX } from "../ui/icons";
@@ -27,14 +28,15 @@ import { ClientOnly, fitText, ResultScreen, StudyStage, StudyTopBar, useKeys } f
 
 type Grade = "know" | "learning";
 
-export function Flashcards({ set }: { set: StudySet }) {
+export function Flashcards({ set: raw }: { set: StudySet }) {
   const s = useSettings();
+  const set = useLocalSet(raw);
   const [onlyIds, setOnlyIds] = useState<string[] | undefined>();
   const [run, setRun] = useState(0);
   return (
     <ClientOnly>
       <Deck
-        key={`${s.direction}|${s.shuffle}|${s.starredOnly}|${run}`}
+        key={`${s.native}|${s.direction}|${s.shuffle}|${s.starredOnly}|${run}`}
         set={set}
         onlyIds={onlyIds}
         onRestart={(ids) => {
@@ -56,6 +58,7 @@ interface HistoryEntry {
 function Deck({ set, onlyIds, onRestart }: { set: StudySet; onlyIds?: string[]; onRestart: (ids?: string[]) => void }) {
   const p = useProgress();
   const settings = p.settings;
+  const { flag } = useLangNames();
   const [items] = useState<Item[]>(() => {
     const { settings, stars } = getProgress();
     return buildItems(set, settings, stars, { onlyIds });
@@ -257,7 +260,7 @@ function Deck({ set, onlyIds, onRestart }: { set: StudySet; onlyIds?: string[]; 
                   }
                   icon={<IconSwap size={15} />}
                 >
-                  {settings.direction === "mixed" ? "Mixed" : settings.direction === "es-pl" ? "🇪🇸 front" : "🇵🇱 front"}
+                  {settings.direction === "mixed" ? "Mixed" : settings.direction === "es-pl" ? "🇪🇸 front" : `${flag.pl} front`}
                 </Chip>
               </div>
 
@@ -419,6 +422,7 @@ function Face({
   item: Item;
   starred: boolean;
 }) {
+  const { label, flag } = useLangNames();
   return (
     <div
       className={`backface-hidden absolute inset-0 flex flex-col overflow-hidden rounded-[2rem] border border-line bg-surface p-6 shadow-lift ${
@@ -433,7 +437,7 @@ function Face({
       />
       <div className="relative flex items-center justify-between">
         <span className="rounded-full bg-surface-2 px-3 py-1 text-xs font-semibold text-ink-2">
-          {LANG_FLAG[lang]} {LANG_LABEL[lang]}
+          {flag[lang]} {label[lang]}
         </span>
         <div className="flex items-center" onPointerDown={(e) => e.stopPropagation()}>
           {lang === "es" && (

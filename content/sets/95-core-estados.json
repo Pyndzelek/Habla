@@ -6,15 +6,15 @@
   "accent": "blue",
   "unit": "⚡ Crash course · Feelings",
   "cards": [
-    {"id": "contento", "es": "estar contento/a", "pl": "być zadowolonym", "alt": {"pl": ["być szczęśliwym", "być zadowolonym"]}, "note": "Temporary states use ESTAR: estoy contento."},
-    {"id": "cansado", "es": "estar cansado/a", "pl": "być zmęczonym"},
-    {"id": "triste", "es": "estar triste", "pl": "być smutnym"},
-    {"id": "nervioso", "es": "estar nervioso/a", "pl": "być zdenerwowanym"},
-    {"id": "enfermo", "es": "estar enfermo/a", "pl": "być chorym"},
-    {"id": "hambre", "es": "tener hambre", "pl": "być głodnym", "note": "Spanish HAS hunger: tengo mucha hambre (hambre is feminine → mucha)."},
-    {"id": "sed", "es": "tener sed", "pl": "chcieć pić / być spragnionym", "alt": {"pl": ["chcieć pić", "być spragnionym"]}},
-    {"id": "frio", "es": "tener frío", "pl": "marznąć / być zimno (komuś)", "alt": {"pl": ["marznąć", "jest mi zimno"]}, "note": "Tengo frío = jest mi zimno. The weather: hace frío."},
-    {"id": "calor", "es": "tener calor", "pl": "być gorąco (komuś)", "alt": {"pl": ["jest mi gorąco"]}},
-    {"id": "me-duele", "es": "Me duele la cabeza.", "pl": "Boli mnie głowa.", "note": "doler works like gustar: me duele la cabeza, me duelen los pies."}
+    {"id": "contento", "es": "estar contento/a", "pl": "być zadowolonym", "en": "to be happy", "alt": {"pl": ["być szczęśliwym", "być zadowolonym"], "en": ["to be glad", "to be pleased"]}, "note": "Temporary states use ESTAR: estoy contento."},
+    {"id": "cansado", "es": "estar cansado/a", "pl": "być zmęczonym", "en": "to be tired"},
+    {"id": "triste", "es": "estar triste", "pl": "być smutnym", "en": "to be sad"},
+    {"id": "nervioso", "es": "estar nervioso/a", "pl": "być zdenerwowanym", "en": "to be nervous"},
+    {"id": "enfermo", "es": "estar enfermo/a", "pl": "być chorym", "en": "to be ill / sick", "alt": {"en": ["to be ill", "to be sick"]}},
+    {"id": "hambre", "es": "tener hambre", "pl": "być głodnym", "en": "to be hungry", "note": "Spanish HAS hunger: tengo mucha hambre (hambre is feminine → mucha)."},
+    {"id": "sed", "es": "tener sed", "pl": "chcieć pić / być spragnionym", "en": "to be thirsty", "alt": {"pl": ["chcieć pić", "być spragnionym"]}},
+    {"id": "frio", "es": "tener frío", "pl": "marznąć / być zimno (komuś)", "en": "to be cold", "alt": {"pl": ["marznąć", "jest mi zimno"], "en": ["to feel cold"]}, "note": "Tengo frío = jest mi zimno. The weather: hace frío.", "note_en": "Tengo frío = I'm cold (lit. I have cold). The weather: hace frío."},
+    {"id": "calor", "es": "tener calor", "pl": "być gorąco (komuś)", "en": "to be hot", "alt": {"pl": ["jest mi gorąco"], "en": ["to feel hot", "to be warm"]}},
+    {"id": "me-duele", "es": "Me duele la cabeza.", "pl": "Boli mnie głowa.", "en": "I have a headache.", "note": "doler works like gustar: me duele la cabeza, me duelen los pies.", "alt": {"en": ["My head hurts."]}}
   ]
 }

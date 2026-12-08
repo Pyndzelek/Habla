@@ -3,6 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { useLocalSet } from "@/lib/english";
 import { fadeUp, spring, stagger } from "@/lib/motion";
 import { resetSet, starKey, toggleStar, updateSettings, useHydrated, useProgress } from "@/lib/progress";
 import { countStarred } from "@/lib/session";
@@ -11,7 +12,7 @@ import { cardMastery, emptyStats, MASTERY_COLOR, MASTERY_LABEL, setStats } from 
 import type { StudySet } from "@/lib/types";
 import { useOpenSettings } from "../AppShell";
 import { MasteryBar } from "../MasteryBar";
-import { DIRECTION_OPTIONS } from "../SettingsPanel";
+import { useDirectionOptions } from "../SettingsPanel";
 import { Button, IconButton } from "../ui/Button";
 import { SegmentedControl, Toggle } from "../ui/controls";
 import {
@@ -32,7 +33,9 @@ const ACCENT_BG: Record<string, string> = {
   green: "from-green/25 to-green/5",
 };
 
-export function SetView({ set }: { set: StudySet }) {
+export function SetView({ set: raw }: { set: StudySet }) {
+  const set = useLocalSet(raw);
+  const directionOptions = useDirectionOptions();
   const p = useProgress();
   const hydrated = useHydrated();
   const openSettings = useOpenSettings();
@@ -159,7 +162,7 @@ export function SetView({ set }: { set: StudySet }) {
         <SegmentedControl
           size="sm"
           value={s.direction}
-          options={DIRECTION_OPTIONS}
+          options={directionOptions}
           onChange={(direction) => updateSettings({ direction })}
         />
         <label className="flex items-center gap-3 text-sm font-medium">

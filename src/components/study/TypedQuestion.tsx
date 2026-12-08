@@ -6,6 +6,7 @@ import { grade, type DiffSegment, type GradeResult, type Strictness, type Verdic
 import { spring } from "@/lib/motion";
 import { sfx } from "@/lib/sounds";
 import { speak } from "@/lib/speech";
+import { useLangNames } from "@/lib/english";
 import type { Item } from "@/lib/session";
 import { answerLang } from "@/lib/types";
 import { Button } from "../ui/Button";
@@ -35,6 +36,7 @@ export function TypedQuestion({
   onDone: (o: Outcome) => void;
 }) {
   const lang = answerLang(item.dir);
+  const { label } = useLangNames();
   const expected = item.card[lang];
   const alts = item.card.alt?.[lang];
 
@@ -153,7 +155,7 @@ export function TypedQuestion({
               else if (accepted) finish({ accepted: true, verdict: result!.verdict });
               else if (!retype) continueAfterWrong();
             }}
-            placeholder={lang === "es" ? "Type in Spanish…" : "Type in Polish…"}
+            placeholder={`Type in ${label[lang]}…`}
             autoComplete="off"
             autoCorrect="off"
             autoCapitalize="off"

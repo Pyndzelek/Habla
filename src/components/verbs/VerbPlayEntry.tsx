@@ -2,6 +2,7 @@
 
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
+import { useLocalVerbs, useNative } from "@/lib/english";
 import { getProgress } from "@/lib/progress";
 import type { Verb } from "@/lib/types";
 import { ClientOnly } from "../study/StudyChrome";
@@ -15,11 +16,13 @@ import { SprintGame } from "./SprintGame";
  *   &group=e-ie    — limit to one group
  *   &weak=1        — the verbs that need most work (practice)
  */
-export function VerbPlayEntry({ verbs }: { verbs: Verb[] }) {
+export function VerbPlayEntry({ verbs: raw }: { verbs: Verb[] }) {
   const params = useSearchParams();
+  const verbs = useLocalVerbs(raw);
+  const native = useNative();
   return (
     <ClientOnly>
-      <Play key={params.toString()} verbs={verbs} params={params} />
+      <Play key={`${native}|${params}`} verbs={verbs} params={params} />
     </ClientOnly>
   );
 }

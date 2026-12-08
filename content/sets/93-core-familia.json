@@ -6,14 +6,14 @@
   "accent": "green",
   "unit": "⚡ Crash course · Family",
   "cards": [
-    {"id": "padres", "es": "los padres", "pl": "rodzice", "note": "el padre (ojciec) + la madre (matka) = los padres."},
-    {"id": "hermano", "es": "el hermano", "pl": "brat", "note": "la hermana = siostra. Mixed group: mis hermanos."},
-    {"id": "hijo", "es": "el hijo", "pl": "syn", "note": "la hija = córka."},
-    {"id": "abuelo", "es": "el abuelo", "pl": "dziadek", "note": "la abuela = babcia."},
-    {"id": "nieto", "es": "el nieto", "pl": "wnuk", "note": "la nieta = wnuczka. Jaime tiene cuatro nietos."},
-    {"id": "tio", "es": "el tío", "pl": "wujek", "alt": {"pl": ["stryj"]}, "note": "la tía = ciocia."},
-    {"id": "primo", "es": "el primo", "pl": "kuzyn", "note": "la prima = kuzynka."},
-    {"id": "marido", "es": "el marido", "pl": "mąż", "alt": {"es": ["el esposo"]}},
-    {"id": "mujer", "es": "la mujer", "pl": "żona", "alt": {"es": ["la esposa"]}, "hint": {"pl": "w rodzinie"}}
+    {"id": "padres", "es": "los padres", "pl": "rodzice", "en": "parents", "note": "el padre (ojciec) + la madre (matka) = los padres.", "note_en": "el padre (father) + la madre (mother) = los padres."},
+    {"id": "hermano", "es": "el hermano", "pl": "brat", "en": "brother", "note": "la hermana = siostra. Mixed group: mis hermanos.", "note_en": "la hermana = sister. Mixed group: mis hermanos (my brothers and sisters)."},
+    {"id": "hijo", "es": "el hijo", "pl": "syn", "en": "son", "note": "la hija = córka.", "note_en": "la hija = daughter."},
+    {"id": "abuelo", "es": "el abuelo", "pl": "dziadek", "en": "grandfather", "note": "la abuela = babcia.", "note_en": "la abuela = grandmother.", "alt": {"en": ["grandpa"]}},
+    {"id": "nieto", "es": "el nieto", "pl": "wnuk", "en": "grandson", "note": "la nieta = wnuczka. Jaime tiene cuatro nietos.", "note_en": "la nieta = granddaughter. Jaime tiene cuatro nietos (grandchildren).", "alt": {"en": ["grandchild"]}},
+    {"id": "tio", "es": "el tío", "pl": "wujek", "en": "uncle", "alt": {"pl": ["stryj"]}, "note": "la tía = ciocia.", "note_en": "la tía = aunt."},
+    {"id": "primo", "es": "el primo", "pl": "kuzyn", "en": "cousin", "note": "la prima = kuzynka.", "note_en": "la prima = (female) cousin."},
+    {"id": "marido", "es": "el marido", "pl": "mąż", "en": "husband", "alt": {"es": ["el esposo"]}},
+    {"id": "mujer", "es": "la mujer", "pl": "żona", "en": "wife", "alt": {"es": ["la esposa"]}, "hint": {"pl": "w rodzinie", "en": "in the family"}, "note_en": "la mujer = woman, and also wife."}
   ]
 }

@@ -4,6 +4,7 @@ import { motion } from "motion/react";
 import Link from "next/link";
 import { useMemo, useState } from "react";
 import { GROUP_LABEL } from "@/lib/conjugate";
+import { useLocalVerbs } from "@/lib/english";
 import { fadeUp, spring, stagger } from "@/lib/motion";
 import { useHydrated, useProgress } from "@/lib/progress";
 import { VERB_GROUPS, type Verb, type VerbGroup } from "@/lib/types";
@@ -22,7 +23,8 @@ const GROUP_HINT: Record<VerbGroup, string> = {
   reflexive: "me, te, se, nos, os, se + the verb",
 };
 
-export function VerbHub({ verbs }: { verbs: Verb[] }) {
+export function VerbHub({ verbs: raw }: { verbs: Verb[] }) {
+  const verbs = useLocalVerbs(raw);
   const p = useProgress();
   const hydrated = useHydrated();
   const [filter, setFilter] = useState<VerbGroup | "all">("all");

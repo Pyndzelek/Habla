@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 import { celebrate } from "@/lib/confetti";
+import { useLangNames, useLocalSet, useNative } from "@/lib/english";
 import { spring } from "@/lib/motion";
 import { getProgress, recordActivity, recordMatchTime, starKey } from "@/lib/progress";
 import { shuffle } from "@/lib/session";
@@ -50,11 +51,13 @@ function deal(set: StudySet): Tile[] {
   );
 }
 
-export function MatchGame({ set }: { set: StudySet }) {
+export function MatchGame({ set: raw }: { set: StudySet }) {
   const [game, setGame] = useState(0);
+  const set = useLocalSet(raw);
+  const native = useNative();
   return (
     <ClientOnly>
-      <Board key={game} set={set} onAgain={() => setGame((g) => g + 1)} />
+      <Board key={`${native}|${game}`} set={set} onAgain={() => setGame((g) => g + 1)} />
     </ClientOnly>
   );
 }
@@ -66,6 +69,7 @@ function fmt(ms: number) {
 
 function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
   const [tiles] = useState(() => deal(set));
+  const { label, flag } = useLangNames();
   const [selected, setSelected] = useState<string | null>(null);
   const [matched, setMatched] = useState<Set<string>>(new Set());
   const [wrong, setWrong] = useState<string[]>([]);
@@ -173,7 +177,7 @@ function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
             <motion.div key="board" exit={{ opacity: 0, scale: 0.96 }}>
               <div className="mb-5 text-center text-[15px] text-ink-3">
                 {startedAt === null ? (
-                  <>Match each Spanish word with its Polish meaning. The clock starts on your first tap.</>
+                  <>Match each Spanish word with its {label.pl} meaning. The clock starts on your first tap.</>
                 ) : (
                   <>Wrong pairs add {PENALTY_MS / 1000}s.</>
                 )}
@@ -211,7 +215,7 @@ function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
                     >
                       <span>
                         {t.text}
-                        <span className="mt-1 block text-[11px] font-medium text-ink-3">{t.lang === "es" ? "🇪🇸" : "🇵🇱"}</span>
+                        <span className="mt-1 block text-[11px] font-medium text-ink-3">{flag[t.lang]}</span>
                       </span>
                     </motion.button>
                   );
