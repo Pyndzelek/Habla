@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { grade } from "./grade.ts";
+import { findMixUp, grade } from "./grade.ts";
 
 const v = (input: string, expected: string, opts = {}) => grade(input, expected, opts).verdict;
 
@@ -56,4 +56,19 @@ test("commas are part of a phrase", () => {
   assert.equal(v("puedes repetir por favor", "¿Puedes repetir, por favor?"), "correct");
   assert.equal(v("por favor", "¿Puedes repetir, por favor?"), "wrong");
   assert.equal(v("entiendo", "No, no entiendo."), "wrong");
+});
+
+test("mixed-up words are recognised", () => {
+  const desayuno = { es: "desayuno", pl: "jem śniadanie" };
+  const ceno = { es: "ceno", pl: "jem kolację" };
+  const pan = { es: "el pan", pl: "chleb" };
+  const cards = [desayuno, ceno, pan];
+  assert.equal(findMixUp("ceno", "es", desayuno, cards), ceno);
+  assert.equal(findMixUp("cemo", "es", desayuno, cards), ceno); // typo of the other word
+  assert.equal(findMixUp("pan", "es", desayuno, cards), pan); // article omitted
+  assert.equal(findMixUp("jem kolacje", "pl", desayuno, cards), ceno);
+  assert.equal(findMixUp("desayuno", "es", desayuno, cards), null); // right answer
+  assert.equal(findMixUp("desayumo", "es", desayuno, cards), null); // near-miss of the right word
+  assert.equal(findMixUp("almuerzo", "es", desayuno, cards), null); // not in the set
+  assert.equal(findMixUp("", "es", desayuno, cards), null);
 });

@@ -123,6 +123,7 @@ function Session({
 }) {
   const settings = useSettings();
   const [all] = useState<Item[]>(() => buildPool(mode, sets, onlyKeys));
+  const allCards = useMemo(() => sets.flatMap((s) => s.cards), [sets]);
   const [levels, setLevels] = useState<Record<string, Level>>(() => {
     const cards = getProgress().cards;
     return Object.fromEntries(all.map((i) => [i.key, mode === "learn" ? (cards[i.key]?.learn ?? 0) : 0]));
@@ -360,6 +361,7 @@ function Session({
                     strictness={settings.strictness}
                     retype={settings.retypeMistakes}
                     autoSpeak={settings.autoSpeak}
+                    others={allCards}
                     onDone={onOutcome}
                   />
                 )}

@@ -2,13 +2,13 @@
 
 import { AnimatePresence, motion, useAnimate } from "motion/react";
 import { useEffect, useRef, useState } from "react";
-import { grade, type DiffSegment, type GradeResult, type Strictness, type Verdict } from "@/lib/grade";
+import { findMixUp, grade, type DiffSegment, type GradeResult, type Strictness, type Verdict } from "@/lib/grade";
 import { spring } from "@/lib/motion";
 import { sfx } from "@/lib/sounds";
 import { speak } from "@/lib/speech";
 import { useLangNames } from "@/lib/english";
 import type { Item } from "@/lib/session";
-import { answerLang } from "@/lib/types";
+import { answerLang, promptLang, type Card } from "@/lib/types";
 import { Button } from "../ui/Button";
 import { Kbd } from "../ui/controls";
 import { IconCheck, IconLightbulb, IconX } from "../ui/icons";
@@ -27,12 +27,15 @@ export function TypedQuestion({
   strictness,
   retype,
   autoSpeak,
+  others = [],
   onDone,
 }: {
   item: Item;
   strictness: Strictness;
   retype: boolean;
   autoSpeak: boolean;
+  /** Cards in play, to recognise an answer that belongs to another word. */
+  others?: readonly Card[];
   onDone: (o: Outcome) => void;
 }) {
   const lang = answerLang(item.dir);
@@ -44,6 +47,7 @@ export function TypedQuestion({
   const [input, setInput] = useState("");
   const [typed, setTyped] = useState("");
   const [result, setResult] = useState<GradeResult | null>(null);
+  const [mixUp, setMixUp] = useState<Card | null>(null);
   const [retypeValue, setRetypeValue] = useState("");
   const inputRef = useRef<HTMLInputElement>(null);
   const retypeRef = useRef<HTMLInputElement>(null);
@@ -80,6 +84,7 @@ export function TypedQuestion({
       : grade(input, expected, { alts, strictness, lang });
     setTyped(dontKnow ? "" : input);
     setResult(r);
+    setMixUp(r.accepted || dontKnow ? null : findMixUp(input, lang, item.card, others, strictness));
     setPhase("feedback");
     if (autoSpeak && item.dir === "pl-es") speak(item.card.es, "es");
 
@@ -215,6 +220,7 @@ export function TypedQuestion({
               <Feedback
                 result={result}
                 typed={typed}
+                mixUp={mixUp && { typed: mixUp[lang], meaning: mixUp[promptLang(item.dir)] }}
                 note={item.card.note}
                 onContinue={() => finish({ accepted: true, verdict: result.verdict })}
               />
@@ -277,11 +283,14 @@ export function TypedQuestion({
 function Feedback({
   result,
   typed,
+  mixUp,
   note,
   onContinue,
 }: {
   result: GradeResult;
   typed: string;
+  /** The answer was another word of the set: that word and what it means. */
+  mixUp?: { typed: string; meaning: string } | null;
   note?: string;
   onContinue: () => void;
 }) {
@@ -294,7 +303,7 @@ function Feedback({
         ? { title: "Almost! Accepted with a typo", cls: "bg-amber/12 text-amber" }
         : result.accepted
           ? { title: "Correct — remember the article", cls: "bg-amber/12 text-amber" }
-          : { title: typed ? "Not quite" : "Here's the answer", cls: "bg-red/10 text-red" };
+          : { title: mixUp ? "That's a different word" : typed ? "Not quite" : "Here's the answer", cls: "bg-red/10 text-red" };
 
   return (
     <motion.div
@@ -311,6 +320,14 @@ function Feedback({
           <div className="text-[13px] font-medium text-ink-3">{result.accepted ? "Correct spelling" : "Correct answer"}</div>
           <div className="mt-0.5 text-2xl font-semibold tracking-tight">
             <Diff segments={showDiff(result, typed) ? result.diff : [{ text: result.expected, ok: true }]} />
+          </div>
+        </div>
+      )}
+      {mixUp && (
+        <div className="mt-3 rounded-2xl bg-surface/70 px-4 py-3 text-ink">
+          <div className="text-[13px] font-medium text-ink-3">What you wrote means</div>
+          <div className="mt-0.5 text-lg font-semibold tracking-tight">
+            {mixUp.typed} <span className="font-normal text-ink-3">=</span> {mixUp.meaning}
           </div>
         </div>
       )}

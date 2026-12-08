@@ -260,3 +260,39 @@ export function grade(
     missingArticle: best.missingArticle && best.verdict !== "wrong",
   };
 }
+
+// --- mixed-up words ---------------------------------------------------------
+
+interface Gradable {
+  es: string;
+  pl: string;
+  alt?: Partial<Record<string, string[]>>;
+}
+
+/**
+ * A wrong answer that is really another card's answer (asked "jem śniadanie", typed "ceno"):
+ * returns that card so the user can see what they actually wrote. Never lenient, so a near-miss of
+ * the right word isn't mistaken for a different one.
+ */
+export function findMixUp<C extends Gradable>(
+  input: string,
+  lang: "es" | "pl",
+  current: C,
+  candidates: readonly C[],
+  strictness: Strictness = "normal",
+): C | null {
+  if (!normalize(input)) return null;
+  const s: Strictness = strictness === "strict" ? "strict" : "normal";
+  if (grade(input, current[lang], { alts: current.alt?.[lang], strictness: s, lang }).accepted) return null;
+  const own = new Set(answerVariants(current[lang], current.alt?.[lang]));
+  let best: { card: C; rank: number } | null = null;
+  for (const c of candidates) {
+    if (c === current || own.has(normalize(c[lang]))) continue;
+    const r = grade(input, c[lang], { alts: c.alt?.[lang], strictness: s, lang });
+    if (!r.accepted) continue; // a bare noun ("pan" for "el pan") still names that card
+    const rank = RANK[r.verdict];
+    if (!best || rank < best.rank) best = { card: c, rank };
+    if (rank === 0) break;
+  }
+  return best?.card ?? null;
+}
