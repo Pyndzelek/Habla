@@ -6,12 +6,15 @@ import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { Cheat, CrashBlock, CrashStep } from "@/lib/crash";
 import { SURVIVAL_SHEET } from "@/lib/crash";
 import { fadeUp, spring, stagger } from "@/lib/motion";
-import { setCrashExamAt, toggleCrashStep, useHydrated, useProgress, type ProgressState } from "@/lib/progress";
+import { toggleCrashStep, useHydrated, useProgress, type ProgressState } from "@/lib/progress";
 import { emptyStats, setStats, type SetStats } from "@/lib/stats";
 import type { ExamPart, SetSummary } from "@/lib/types";
 import { MasteryBar } from "../MasteryBar";
 import { ProgressRing } from "../ui/controls";
 import { IconCheck, IconChevronRight, IconLightbulb, IconTimer } from "../ui/icons";
+
+/** The exam is fixed: 9 December 2026, 16:00 local time. */
+const EXAM_AT = "2026-12-09T16:00";
 
 export interface ExamRef {
   id: string;
@@ -124,7 +127,7 @@ export function CrashCourse({ plan, sets, exam }: { plan: CrashBlock[]; sets: Se
 
       <motion.div variants={fadeUp} className="mt-8 grid gap-3 lg:grid-cols-[1.5fr_1fr]">
         <Hero next={next} doneCount={doneCount} total={steps.length} minutesLeft={minutesLeft} hydrated={hydrated} />
-        <Countdown examAt={hydrated ? p.crash.examAt : ""} minutesLeft={minutesLeft} hydrated={hydrated} />
+        <Countdown examAt={EXAM_AT} minutesLeft={minutesLeft} hydrated={hydrated} />
       </motion.div>
 
       <motion.div variants={fadeUp} className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -297,7 +300,7 @@ function Countdown({ examAt, minutesLeft, hydrated }: { examAt: string; minutesL
       </div>
       <div>
         {!valid ? (
-          <p className="text-ink-3">Set the exam&apos;s date and time to see how long you have.</p>
+          <p className="text-ink-3">Counting down…</p>
         ) : ms <= 0 ? (
           <div className="font-display text-3xl font-bold tracking-tight">¡Es la hora! 🍀</div>
         ) : (
@@ -313,13 +316,7 @@ function Countdown({ examAt, minutesLeft, hydrated }: { examAt: string; minutesL
           </>
         )}
       </div>
-      <input
-        type="datetime-local"
-        aria-label="Exam date and time"
-        value={hydrated ? examAt : ""}
-        onChange={(e) => setCrashExamAt(e.target.value)}
-        className="h-11 rounded-xl border border-line bg-surface-2 px-3 text-[15px] text-ink outline-none focus:border-purple"
-      />
+      <div className="text-sm font-medium text-ink-3">Exam: Wed 9 Dec 2026, 16:00</div>
     </div>
   );
 }

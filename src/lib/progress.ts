@@ -314,11 +314,6 @@ export function toggleCrashStep(id: string) {
   commit({ ...s, crash: { ...s.crash, done } });
 }
 
-export function setCrashExamAt(examAt: string) {
-  const s = load();
-  commit({ ...s, crash: { ...s.crash, examAt } });
-}
-
 export function exportProgress(): string {
   return JSON.stringify(load(), null, 2);
 }
