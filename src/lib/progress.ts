@@ -37,7 +37,15 @@ export interface ProgressState {
   verbs: Record<string, VerbStat>;
   verbRecords: { marathon: number; sprint: number };
   exam: ExamProgress;
+  /** Exam crash course (/crash): finished steps and the exam's date & time. */
+  crash: CrashProgress;
   settings: Settings;
+}
+
+export interface CrashProgress {
+  done: Record<string, true>;
+  /** "YYYY-MM-DDTHH:mm" (local), from a datetime-local input. */
+  examAt: string;
 }
 
 export interface ExamProgress {
@@ -86,6 +94,7 @@ function empty(): ProgressState {
     verbs: {},
     verbRecords: { marathon: 0, sprint: 0 },
     exam: { sections: {}, missed: {}, mockBest: 0, mocks: [] },
+    crash: { done: {}, examAt: "" },
     settings: { ...DEFAULT_SETTINGS },
   };
 }
@@ -292,6 +301,19 @@ export function recordMock(score: number, results: { key: string; ok: boolean }[
     },
   });
   return score > exam.mockBest;
+}
+
+export function toggleCrashStep(id: string) {
+  const s = load();
+  const done = { ...s.crash.done };
+  if (done[id]) delete done[id];
+  else done[id] = true;
+  commit({ ...s, crash: { ...s.crash, done } });
+}
+
+export function setCrashExamAt(examAt: string) {
+  const s = load();
+  commit({ ...s, crash: { ...s.crash, examAt } });
 }
 
 export function exportProgress(): string {

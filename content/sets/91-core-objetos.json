@@ -1,0 +1,22 @@
+{
+  "slug": "core-objetos",
+  "title": "Core: Everyday objects",
+  "description": "12 objects for the picture task (el / la) — including the gender traps.",
+  "emoji": "🎒",
+  "accent": "purple",
+  "unit": "⚡ Crash course · Objects",
+  "cards": [
+    {"id": "lapiz", "es": "el lápiz", "pl": "ołówek", "note": "Trap: ends in -z but masculine."},
+    {"id": "boligrafo", "es": "el bolígrafo", "pl": "długopis", "alt": {"es": ["el boli"]}},
+    {"id": "cuaderno", "es": "el cuaderno", "pl": "zeszyt"},
+    {"id": "libro", "es": "el libro", "pl": "książka", "note": "Masculine, unlike Polish książka."},
+    {"id": "mochila", "es": "la mochila", "pl": "plecak", "note": "Feminine, unlike Polish plecak."},
+    {"id": "reloj", "es": "el reloj", "pl": "zegarek / zegar", "alt": {"pl": ["zegarek", "zegar"]}},
+    {"id": "movil", "es": "el móvil", "pl": "komórka / telefon", "alt": {"pl": ["komórka", "telefon", "telefon komórkowy"]}},
+    {"id": "llave", "es": "la llave", "pl": "klucz", "note": "Trap: feminine though it ends in -e."},
+    {"id": "gafas", "es": "las gafas", "pl": "okulary"},
+    {"id": "coche", "es": "el coche", "pl": "samochód"},
+    {"id": "bicicleta", "es": "la bicicleta", "pl": "rower", "alt": {"es": ["la bici"]}},
+    {"id": "avion", "es": "el avión", "pl": "samolot", "note": "-ión words are usually feminine (la canción), but el avión is masculine."}
+  ]
+}

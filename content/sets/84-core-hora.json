@@ -1,0 +1,18 @@
+{
+  "slug": "core-hora",
+  "title": "Core: Telling the time",
+  "description": "Es la una, son las dos y cuarto, menos cuarto — the whole of task 4 in 8 cards.",
+  "emoji": "🕒",
+  "accent": "blue",
+  "unit": "⚡ Crash course · Time",
+  "cards": [
+    {"id": "que-hora-es", "es": "¿Qué hora es?", "pl": "Która jest godzina?", "alt": {"pl": ["Która godzina?"]}},
+    {"id": "es-la-una", "es": "Es la una.", "pl": "Jest pierwsza.", "note": "Only one o'clock is singular: es la una."},
+    {"id": "son-las-dos", "es": "Son las dos.", "pl": "Jest druga.", "note": "Every other hour: son las + number."},
+    {"id": "y-cuarto", "es": "Son las tres y cuarto.", "pl": "Jest kwadrans po trzeciej.", "alt": {"pl": ["Jest trzecia piętnaście."]}},
+    {"id": "y-media", "es": "Son las cuatro y media.", "pl": "Jest wpół do piątej.", "alt": {"pl": ["Jest czwarta trzydzieści."]}, "note": "Spanish counts from the hour that passed: 4:30 = las cuatro y media."},
+    {"id": "menos-cuarto", "es": "Son las seis menos cuarto.", "pl": "Jest za kwadrans szósta.", "alt": {"pl": ["Jest piąta czterdzieści pięć."]}, "note": "After half past, go to the NEXT hour with menos: 5:45 = las seis menos cuarto."},
+    {"id": "menos-diez", "es": "Son las ocho menos diez.", "pl": "Jest za dziesięć ósma.", "alt": {"pl": ["Jest siódma pięćdziesiąt."]}},
+    {"id": "a-las", "es": "a las nueve de la noche", "pl": "o dziewiątej wieczorem", "alt": {"pl": ["o dwudziestej pierwszej"]}, "note": "At a time: a las…/a la una. de la mañana / de la tarde / de la noche."}
+  ]
+}

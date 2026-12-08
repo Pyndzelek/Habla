@@ -48,6 +48,9 @@ export function Dashboard({ sets, verbIds, examTasks }: { sets: SetSummary[]; ve
   const today = hydrated ? (p.daily[todayKey()] ?? 0) : 0;
   const goal = p.settings.dailyGoal;
   const days = hydrated ? streak(p.daily) : 0;
+  // the crash-course sets live on /crash; keep the main grid to the course material
+  const listed = sets.filter((s) => !s.slug.startsWith("core-"));
+  const crashSteps = hydrated ? Object.keys(p.crash.done).length : 0;
 
   return (
     <motion.div variants={stagger(0.06)} initial="hidden" animate="show">
@@ -58,8 +61,12 @@ export function Dashboard({ sets, verbIds, examTasks }: { sets: SetSummary[]; ve
         <p className="mt-3 text-lg text-ink-3">{g.en}</p>
       </motion.div>
 
+      <motion.div variants={fadeUp} className="mt-8">
+        <CrashTile done={crashSteps} />
+      </motion.div>
+
       {/* Today */}
-      <motion.div variants={fadeUp} className="mt-8 grid gap-3 sm:grid-cols-[1.4fr_1fr]">
+      <motion.div variants={fadeUp} className="mt-3 grid gap-3 sm:grid-cols-[1.4fr_1fr]">
         <ReviewHero due={hydrated ? stats.due : 0} seen={stats.seen} hydrated={hydrated} />
         <div className="grid grid-cols-3 gap-3 sm:grid-cols-1 sm:grid-rows-3">
           <StatTile
@@ -93,10 +100,10 @@ export function Dashboard({ sets, verbIds, examTasks }: { sets: SetSummary[]; ve
       {/* Sets */}
       <motion.div variants={fadeUp} className="mt-12 flex items-end justify-between">
         <h2 className="font-display text-2xl font-bold tracking-tight">Your sets</h2>
-        <span className="text-sm text-ink-3">{sets.length} sets · {sets.reduce((n, s) => n + s.cardCount, 0)} terms</span>
+        <span className="text-sm text-ink-3">{listed.length} sets · {listed.reduce((n, s) => n + s.cardCount, 0)} terms</span>
       </motion.div>
       <motion.div id="sets" variants={stagger(0.05)} className="mt-4 scroll-mt-24 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {sets.map((s) => (
+        {listed.map((s) => (
           <SetCard key={s.slug} set={s} stats={stats.per[s.slug]} hydrated={hydrated} />
         ))}
       </motion.div>
@@ -186,6 +193,30 @@ function VerbsTile({ verbIds, verbs }: { verbIds: string[]; verbs: ProgressState
             <span className="text-amber">★</span> {stars}
             <span className="text-ink-3">/{max}</span>
           </div>
+        </div>
+        <IconChevronRight size={20} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5" />
+      </motion.div>
+    </Link>
+  );
+}
+
+function CrashTile({ done }: { done: number }) {
+  return (
+    <Link href="/crash" className="block">
+      <motion.div
+        whileHover={{ y: -3, scale: 1.005 }}
+        whileTap={{ scale: 0.98 }}
+        transition={spring.snappy}
+        className="group flex items-center gap-4 rounded-card border-2 border-purple/40 bg-gradient-to-br from-purple/12 to-blue/5 p-5 shadow-card transition-shadow hover:shadow-lift"
+      >
+        <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-brand text-2xl">⚡</span>
+        <div className="min-w-0 flex-1">
+          <div className="font-display text-lg font-bold tracking-tight">Exam in 24 hours · crash course</div>
+          <p className="truncate text-sm text-ink-3">Cheat sheets + 5–10 core words per topic + the matching exam task, step by step</p>
+        </div>
+        <div className="hidden text-right sm:block">
+          <div className="text-xs font-semibold uppercase tracking-wider text-ink-3">Steps done</div>
+          <div className="font-display text-xl font-bold tabular-nums">{done}</div>
         </div>
         <IconChevronRight size={20} className="shrink-0 text-ink-3 transition-transform group-hover:translate-x-0.5" />
       </motion.div>

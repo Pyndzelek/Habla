@@ -1,0 +1,18 @@
+{
+  "slug": "core-casa-cosas",
+  "title": "Core: Things at home",
+  "description": "Sofa, bed, wardrobe, mirror, window… the furniture from task 10 and 12.",
+  "emoji": "🛋️",
+  "accent": "green",
+  "unit": "⚡ Crash course · House",
+  "cards": [
+    {"id": "sofa", "es": "el sofá", "pl": "sofa / kanapa", "alt": {"pl": ["sofa", "kanapa"]}},
+    {"id": "cama", "es": "la cama", "pl": "łóżko"},
+    {"id": "armario", "es": "el armario", "pl": "szafa"},
+    {"id": "espejo", "es": "el espejo", "pl": "lustro"},
+    {"id": "ventana", "es": "la ventana", "pl": "okno"},
+    {"id": "puerta", "es": "la puerta", "pl": "drzwi", "note": "Singular: la puerta."},
+    {"id": "mesa", "es": "la mesa", "pl": "stół"},
+    {"id": "silla", "es": "la silla", "pl": "krzesło"}
+  ]
+}

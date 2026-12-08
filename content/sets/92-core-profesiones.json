@@ -1,0 +1,17 @@
+{
+  "slug": "core-profesiones",
+  "title": "Core: Jobs",
+  "description": "6 jobs and where people work.",
+  "emoji": "👩‍⚕️",
+  "accent": "blue",
+  "unit": "⚡ Crash course · Jobs",
+  "cards": [
+    {"id": "camarero", "es": "el camarero / la camarera", "pl": "kelner / kelnerka", "note": "Trabaja en un restaurante o en un bar."},
+    {"id": "profesor", "es": "el profesor / la profesora", "pl": "nauczyciel / nauczycielka", "note": "Trabaja en una escuela o en la universidad."},
+    {"id": "medico", "es": "el médico / la médica", "pl": "lekarz / lekarka", "note": "Trabaja en un hospital."},
+    {"id": "dependiente", "es": "el dependiente / la dependienta", "pl": "sprzedawca / sprzedawczyni", "note": "Trabaja en una tienda."},
+    {"id": "cocinero", "es": "el cocinero / la cocinera", "pl": "kucharz / kucharka"},
+    {"id": "policia", "es": "el policía / la policía", "pl": "policjant / policjantka"},
+    {"id": "trabaja-en", "es": "Trabaja en un hospital.", "pl": "Pracuje w szpitalu."}
+  ]
+}

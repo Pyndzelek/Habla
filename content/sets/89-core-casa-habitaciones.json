@@ -1,0 +1,18 @@
+{
+  "slug": "core-casa-habitaciones",
+  "title": "Core: Rooms of the house",
+  "description": "The rooms from task 10 — label the house drawing.",
+  "emoji": "🏠",
+  "accent": "blue",
+  "unit": "⚡ Crash course · House",
+  "cards": [
+    {"id": "salon", "es": "el salón", "pl": "salon / pokój dzienny", "alt": {"pl": ["salon", "pokój dzienny"]}},
+    {"id": "comedor", "es": "el comedor", "pl": "jadalnia"},
+    {"id": "cocina", "es": "la cocina", "pl": "kuchnia"},
+    {"id": "dormitorio", "es": "el dormitorio", "pl": "sypialnia", "note": "Masculine, though Polish sypialnia is feminine."},
+    {"id": "bano", "es": "el baño", "pl": "łazienka"},
+    {"id": "jardin", "es": "el jardín", "pl": "ogród"},
+    {"id": "balcon", "es": "el balcón", "pl": "balkon"},
+    {"id": "escalera", "es": "la escalera", "pl": "schody", "note": "Singular in Spanish: la escalera."}
+  ]
+}

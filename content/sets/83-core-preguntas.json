@@ -1,0 +1,20 @@
+{
+  "slug": "core-preguntas",
+  "title": "Core: Question words",
+  "description": "The 10 question words you need for task 2 — writing the question for an answer.",
+  "emoji": "❓",
+  "accent": "purple",
+  "unit": "⚡ Crash course · Questions",
+  "cards": [
+    {"id": "que", "es": "¿Qué?", "pl": "Co?", "example": {"es": "¿Qué desayunas?", "pl": "Co jesz na śniadanie?"}},
+    {"id": "como", "es": "¿Cómo?", "pl": "Jak?", "example": {"es": "¿Cómo es tu casa?", "pl": "Jaki jest twój dom?"}, "note": "¿Cómo es…? = what is it like? (description)."},
+    {"id": "donde", "es": "¿Dónde?", "pl": "Gdzie?", "example": {"es": "¿Dónde está el baño?", "pl": "Gdzie jest łazienka?"}},
+    {"id": "de-donde", "es": "¿De dónde?", "pl": "Skąd?", "example": {"es": "¿De dónde eres?", "pl": "Skąd jesteś?"}},
+    {"id": "cuando", "es": "¿Cuándo?", "pl": "Kiedy?"},
+    {"id": "a-que-hora", "es": "¿A qué hora?", "pl": "O której (godzinie)?", "alt": {"pl": ["O której?", "O której godzinie?"]}, "example": {"es": "¿A qué hora cenas?", "pl": "O której jesz kolację?"}},
+    {"id": "cuantos", "es": "¿Cuántos? / ¿Cuántas?", "pl": "Ile?", "note": "Agrees with the noun: ¿cuántos años?, ¿cuántas hermanas?"},
+    {"id": "cual", "es": "¿Cuál?", "pl": "Który? / Jaki?", "alt": {"pl": ["Który?", "Jaki?"]}, "example": {"es": "¿Cuál es tu número de teléfono?", "pl": "Jaki jest twój numer telefonu?"}},
+    {"id": "quien", "es": "¿Quién?", "pl": "Kto?"},
+    {"id": "por-que", "es": "¿Por qué?", "pl": "Dlaczego?", "note": "Answer with porque (= bo / ponieważ) — one word, no accent."}
+  ]
+}

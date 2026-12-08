@@ -1,0 +1,18 @@
+{
+  "slug": "core-comida",
+  "title": "Core: Food & drink",
+  "description": "The 8 foods that come up on picture tasks — with their article.",
+  "emoji": "🥖",
+  "accent": "green",
+  "unit": "⚡ Crash course · Food",
+  "cards": [
+    {"id": "pan", "es": "el pan", "pl": "chleb"},
+    {"id": "leche", "es": "la leche", "pl": "mleko", "note": "Feminine! la leche blanca — a classic exam trap."},
+    {"id": "agua", "es": "el agua", "pl": "woda", "note": "Feminine, but el agua (stressed a-): el agua fría."},
+    {"id": "cafe", "es": "el café", "pl": "kawa", "note": "Masculine, unlike Polish kawa: un café con leche."},
+    {"id": "queso", "es": "el queso", "pl": "ser"},
+    {"id": "huevo", "es": "el huevo", "pl": "jajko", "alt": {"pl": ["jajo"]}},
+    {"id": "manzana", "es": "la manzana", "pl": "jabłko"},
+    {"id": "platano", "es": "el plátano", "pl": "banan"}
+  ]
+}

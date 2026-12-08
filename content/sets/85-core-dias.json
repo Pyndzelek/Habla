@@ -1,0 +1,19 @@
+{
+  "slug": "core-dias",
+  "title": "Core: Days of the week",
+  "description": "Lunes to domingo, hoy and el fin de semana.",
+  "emoji": "📅",
+  "accent": "green",
+  "unit": "⚡ Crash course · Time",
+  "cards": [
+    {"id": "lunes", "es": "el lunes", "pl": "poniedziałek", "note": "Days are lowercase in Spanish. el lunes = w poniedziałek, los lunes = w poniedziałki."},
+    {"id": "martes", "es": "el martes", "pl": "wtorek"},
+    {"id": "miercoles", "es": "el miércoles", "pl": "środa"},
+    {"id": "jueves", "es": "el jueves", "pl": "czwartek"},
+    {"id": "viernes", "es": "el viernes", "pl": "piątek"},
+    {"id": "sabado", "es": "el sábado", "pl": "sobota"},
+    {"id": "domingo", "es": "el domingo", "pl": "niedziela"},
+    {"id": "fin-de-semana", "es": "el fin de semana", "pl": "weekend"},
+    {"id": "hoy-es", "es": "Hoy es lunes.", "pl": "Dzisiaj jest poniedziałek.", "alt": {"pl": ["Dziś jest poniedziałek."]}}
+  ]
+}

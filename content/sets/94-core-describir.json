@@ -1,0 +1,18 @@
+{
+  "slug": "core-describir",
+  "title": "Core: Describing people",
+  "description": "es alto, tiene el pelo rubio, lleva gafas — the three verbs for describing someone.",
+  "emoji": "🧑",
+  "accent": "purple",
+  "unit": "⚡ Crash course · People",
+  "cards": [
+    {"id": "alto", "es": "alto/a", "pl": "wysoki"},
+    {"id": "bajo", "es": "bajo/a", "pl": "niski"},
+    {"id": "simpatico", "es": "simpático/a", "pl": "sympatyczny / miły", "alt": {"pl": ["sympatyczny", "miły"]}},
+    {"id": "divertido", "es": "divertido/a", "pl": "zabawny"},
+    {"id": "guapo", "es": "guapo/a", "pl": "przystojny / ładny", "alt": {"pl": ["przystojny", "ładny", "piękny"]}},
+    {"id": "es-alto", "es": "Es alto y simpático.", "pl": "Jest wysoki i sympatyczny.", "note": "SER for what someone is like."},
+    {"id": "tiene-pelo", "es": "Tiene el pelo rubio y los ojos azules.", "pl": "Ma blond włosy i niebieskie oczy.", "alt": {"pl": ["Ma jasne włosy i niebieskie oczy."]}, "note": "TENER for hair and eyes: tiene el pelo moreno / largo."},
+    {"id": "lleva-gafas", "es": "Lleva gafas.", "pl": "Nosi okulary.", "note": "LLEVAR for glasses, beard, clothes."}
+  ]
+}

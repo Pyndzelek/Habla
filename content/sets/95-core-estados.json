@@ -1,0 +1,20 @@
+{
+  "slug": "core-estados",
+  "title": "Core: Feelings & states",
+  "description": "estar contento / cansado… and tener hambre / sed / frío.",
+  "emoji": "😊",
+  "accent": "blue",
+  "unit": "⚡ Crash course · Feelings",
+  "cards": [
+    {"id": "contento", "es": "estar contento/a", "pl": "być zadowolonym", "alt": {"pl": ["być szczęśliwym", "być zadowolonym"]}, "note": "Temporary states use ESTAR: estoy contento."},
+    {"id": "cansado", "es": "estar cansado/a", "pl": "być zmęczonym"},
+    {"id": "triste", "es": "estar triste", "pl": "być smutnym"},
+    {"id": "nervioso", "es": "estar nervioso/a", "pl": "być zdenerwowanym"},
+    {"id": "enfermo", "es": "estar enfermo/a", "pl": "być chorym"},
+    {"id": "hambre", "es": "tener hambre", "pl": "być głodnym", "note": "Spanish HAS hunger: tengo mucha hambre (hambre is feminine → mucha)."},
+    {"id": "sed", "es": "tener sed", "pl": "chcieć pić / być spragnionym", "alt": {"pl": ["chcieć pić", "być spragnionym"]}},
+    {"id": "frio", "es": "tener frío", "pl": "marznąć / być zimno (komuś)", "alt": {"pl": ["marznąć", "jest mi zimno"]}, "note": "Tengo frío = jest mi zimno. The weather: hace frío."},
+    {"id": "calor", "es": "tener calor", "pl": "być gorąco (komuś)", "alt": {"pl": ["jest mi gorąco"]}},
+    {"id": "me-duele", "es": "Me duele la cabeza.", "pl": "Boli mnie głowa.", "note": "doler works like gustar: me duele la cabeza, me duelen los pies."}
+  ]
+}

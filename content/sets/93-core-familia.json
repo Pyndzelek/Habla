@@ -1,0 +1,19 @@
+{
+  "slug": "core-familia",
+  "title": "Core: Family",
+  "description": "The family tree words for task 11 — masculine forms; add -a for women.",
+  "emoji": "👨‍👩‍👧",
+  "accent": "green",
+  "unit": "⚡ Crash course · Family",
+  "cards": [
+    {"id": "padres", "es": "los padres", "pl": "rodzice", "note": "el padre (ojciec) + la madre (matka) = los padres."},
+    {"id": "hermano", "es": "el hermano", "pl": "brat", "note": "la hermana = siostra. Mixed group: mis hermanos."},
+    {"id": "hijo", "es": "el hijo", "pl": "syn", "note": "la hija = córka."},
+    {"id": "abuelo", "es": "el abuelo", "pl": "dziadek", "note": "la abuela = babcia."},
+    {"id": "nieto", "es": "el nieto", "pl": "wnuk", "note": "la nieta = wnuczka. Jaime tiene cuatro nietos."},
+    {"id": "tio", "es": "el tío", "pl": "wujek", "alt": {"pl": ["stryj"]}, "note": "la tía = ciocia."},
+    {"id": "primo", "es": "el primo", "pl": "kuzyn", "note": "la prima = kuzynka."},
+    {"id": "marido", "es": "el marido", "pl": "mąż", "alt": {"es": ["el esposo"]}},
+    {"id": "mujer", "es": "la mujer", "pl": "żona", "alt": {"es": ["la esposa"]}, "hint": {"pl": "w rodzinie"}}
+  ]
+}

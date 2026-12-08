@@ -1,0 +1,20 @@
+{
+  "slug": "core-rutina",
+  "title": "Core: My day",
+  "description": "The yo-forms that describe your day — perfect for task 1 and the email.",
+  "emoji": "⏰",
+  "accent": "purple",
+  "unit": "⚡ Crash course · Routine",
+  "cards": [
+    {"id": "me-levanto", "es": "me levanto", "pl": "wstaję", "note": "levantarse → me levanto. Reflexive: the pronoun goes first."},
+    {"id": "me-ducho", "es": "me ducho", "pl": "biorę prysznic"},
+    {"id": "desayuno", "es": "desayuno", "pl": "jem śniadanie"},
+    {"id": "como", "es": "como", "pl": "jem obiad / jem", "alt": {"pl": ["jem obiad", "jem"]}, "note": "comer = jeść / jeść obiad (the main meal, around 14:00 in Spain)."},
+    {"id": "ceno", "es": "ceno", "pl": "jem kolację"},
+    {"id": "voy-a-clase", "es": "voy a clase", "pl": "idę na zajęcia", "alt": {"pl": ["chodzę na zajęcia"]}, "note": "ir → voy, vas, va, vamos, vais, van."},
+    {"id": "vuelvo-a-casa", "es": "vuelvo a casa", "pl": "wracam do domu", "note": "volver o→ue: vuelvo, vuelves, vuelve, volvemos."},
+    {"id": "me-acuesto", "es": "me acuesto", "pl": "kładę się spać", "note": "acostarse o→ue: me acuesto, te acuestas, se acuesta."},
+    {"id": "normalmente", "es": "normalmente", "pl": "zwykle / normalnie", "alt": {"pl": ["zwykle", "normalnie", "zazwyczaj"]}},
+    {"id": "todos-los-dias", "es": "todos los días", "pl": "codziennie / każdego dnia", "alt": {"pl": ["codziennie", "każdego dnia"]}}
+  ]
+}

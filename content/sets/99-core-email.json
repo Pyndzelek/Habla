@@ -1,0 +1,18 @@
+{
+  "slug": "core-email",
+  "title": "Core: Email phrases",
+  "description": "8 ready-made lines for the 10-point email (60–80 words).",
+  "emoji": "✉️",
+  "accent": "green",
+  "unit": "⚡ Crash course · Email",
+  "cards": [
+    {"id": "hola-que-tal", "es": "Hola, ¿qué tal?", "pl": "Cześć, co słychać?", "alt": {"pl": ["Cześć, jak się masz?"]}},
+    {"id": "me-presento", "es": "Me llamo Ana, tengo veinte años y soy de Polonia.", "pl": "Mam na imię Ana, mam dwadzieścia lat i jestem z Polski."},
+    {"id": "estudio-en", "es": "Estudio en la universidad.", "pl": "Studiuję na uniwersytecie."},
+    {"id": "en-mi-tiempo-libre", "es": "En mi tiempo libre me gusta leer.", "pl": "W wolnym czasie lubię czytać."},
+    {"id": "quedamos", "es": "¿Quedamos el sábado?", "pl": "Spotkamy się w sobotę?", "alt": {"pl": ["Umówmy się na sobotę?", "Umówimy się w sobotę?"]}, "note": "quedar = umówić się / spotkać się."},
+    {"id": "a-las-cinco", "es": "¿A las cinco en la cafetería?", "pl": "O piątej w kawiarni?"},
+    {"id": "hasta-el-sabado", "es": "¡Hasta el sábado!", "pl": "Do soboty!"},
+    {"id": "un-abrazo", "es": "Un abrazo", "pl": "Uściski / Pozdrawiam", "alt": {"pl": ["Uściski", "Pozdrawiam", "Ściskam"]}}
+  ]
+}

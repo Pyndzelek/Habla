@@ -1,0 +1,19 @@
+{
+  "slug": "core-ropa",
+  "title": "Core: Clothes",
+  "description": "The 8 most common clothes, plus llevar (to wear).",
+  "emoji": "👕",
+  "accent": "purple",
+  "unit": "⚡ Crash course · Clothes",
+  "cards": [
+    {"id": "camiseta", "es": "la camiseta", "pl": "koszulka / T-shirt", "alt": {"pl": ["koszulka", "t-shirt"]}},
+    {"id": "pantalones", "es": "los pantalones", "pl": "spodnie", "note": "Plural, like Polish: unos pantalones."},
+    {"id": "falda", "es": "la falda", "pl": "spódnica"},
+    {"id": "vestido", "es": "el vestido", "pl": "sukienka", "note": "Masculine: el vestido rojo."},
+    {"id": "zapatos", "es": "los zapatos", "pl": "buty"},
+    {"id": "zapatillas", "es": "las zapatillas", "pl": "buty sportowe / adidasy", "alt": {"pl": ["buty sportowe", "adidasy", "trampki"]}},
+    {"id": "abrigo", "es": "el abrigo", "pl": "płaszcz"},
+    {"id": "sombrero", "es": "el sombrero", "pl": "kapelusz"},
+    {"id": "llevo", "es": "Hoy llevo una camiseta blanca.", "pl": "Dziś mam na sobie białą koszulkę.", "note": "llevar = mieć na sobie. The colour agrees: camiseta blanca, zapatos negros."}
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "core-lugares",
+  "title": "Core: Hay, está & places",
+  "description": "hay vs. está and the 5 place words for task 5 and 8.",
+  "emoji": "📍",
+  "accent": "blue",
+  "unit": "⚡ Crash course · Places",
+  "cards": [
+    {"id": "hay", "es": "Hay un supermercado cerca.", "pl": "W pobliżu jest supermarket.", "alt": {"pl": ["Niedaleko jest supermarket."]}, "note": "hay + un/una/number/nothing: there is / there are."},
+    {"id": "donde-esta", "es": "¿Dónde está la farmacia?", "pl": "Gdzie jest apteka?", "note": "está + el/la/my…: where a specific thing is."},
+    {"id": "cerca-de", "es": "cerca de", "pl": "blisko / niedaleko", "alt": {"pl": ["blisko", "niedaleko"]}},
+    {"id": "lejos-de", "es": "lejos de", "pl": "daleko od", "alt": {"pl": ["daleko"]}},
+    {"id": "al-lado-de", "es": "al lado de", "pl": "obok"},
+    {"id": "enfrente-de", "es": "enfrente de", "pl": "naprzeciwko"},
+    {"id": "entre", "es": "entre", "pl": "między / pomiędzy", "alt": {"pl": ["między", "pomiędzy"]}},
+    {"id": "encima-de", "es": "encima de", "pl": "na / nad", "alt": {"pl": ["na", "nad"]}},
+    {"id": "debajo-de", "es": "debajo de", "pl": "pod"}
+  ]
+}

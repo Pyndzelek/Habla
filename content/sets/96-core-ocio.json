@@ -1,0 +1,18 @@
+{
+  "slug": "core-ocio",
+  "title": "Core: Free time",
+  "description": "7 hobbies with the right verb — jugar al, tocar la, ver, salir…",
+  "emoji": "⚽",
+  "accent": "green",
+  "unit": "⚡ Crash course · Free time",
+  "cards": [
+    {"id": "jugar-futbol", "es": "jugar al fútbol", "pl": "grać w piłkę nożną", "alt": {"pl": ["grać w piłkę", "grać w futbol"]}, "note": "jugar (u→ue) + al for sports: juego al tenis."},
+    {"id": "tocar-guitarra", "es": "tocar la guitarra", "pl": "grać na gitarze", "note": "tocar + instrument: toco el piano."},
+    {"id": "ver-series", "es": "ver series", "pl": "oglądać seriale"},
+    {"id": "leer", "es": "leer libros", "pl": "czytać książki"},
+    {"id": "escuchar-musica", "es": "escuchar música", "pl": "słuchać muzyki"},
+    {"id": "salir-amigos", "es": "salir con mis amigos", "pl": "wychodzić z przyjaciółmi", "alt": {"pl": ["wychodzić ze znajomymi", "wychodzić z kolegami"]}, "note": "salir → salgo (irregular yo)."},
+    {"id": "hacer-deporte", "es": "hacer deporte", "pl": "uprawiać sport", "note": "hacer → hago (irregular yo)."},
+    {"id": "ir-al-cine", "es": "ir al cine", "pl": "chodzić do kina", "alt": {"pl": ["iść do kina"]}, "note": "a + el = al: voy al cine, voy a la playa."}
+  ]
+}
