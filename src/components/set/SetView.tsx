@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useFromCrash } from "@/lib/back";
 import { useMemo, useState } from "react";
-import { useLocalSet } from "@/lib/english";
+import { useLangNames, useLocalSet } from "@/lib/english";
 import { fadeUp, spring, stagger } from "@/lib/motion";
 import { resetSet, starKey, toggleStar, updateSettings, useHydrated, useProgress } from "@/lib/progress";
 import { countStarred } from "@/lib/session";
@@ -40,6 +40,7 @@ export function SetView({ set: raw }: { set: StudySet }) {
   const p = useProgress();
   const hydrated = useHydrated();
   const fromCrash = useFromCrash();
+  const names = useLangNames();
   const q = fromCrash ? "?from=crash" : "";
   const openSettings = useOpenSettings();
   const [filter, setFilter] = useState<"all" | "starred" | "weak">("all");
@@ -156,6 +157,14 @@ export function SetView({ set: raw }: { set: StudySet }) {
           </motion.div>
         ))}
       </motion.div>
+
+      <motion.p variants={fadeUp} className="mt-3 px-1 text-[13px] leading-relaxed text-ink-3">
+        <span className="font-semibold text-ink-2">How Learn works:</span> rounds of a few words — first pick the answer
+        from choices, next time type it. Wrong answers come back a moment later; a word is learned once you type it
+        right. You see {names.label.es} or {names.label.pl} prompts depending on the direction below: {names.flag.es} →{" "}
+        {names.flag.pl} shows {names.label.es}, {names.flag.pl} → {names.flag.es} shows {names.label.pl}, Mixed switches
+        between both.
+      </motion.p>
 
       {/* Quick options */}
       <motion.div
