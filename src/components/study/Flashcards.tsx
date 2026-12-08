@@ -232,15 +232,15 @@ function Deck({ set, onlyIds, onRestart }: { set: StudySet; onlyIds?: string[]; 
                 </AnimatePresence>
               </div>
 
-              <div className="mx-auto mt-8 flex max-w-xl items-center justify-between gap-3">
-                <Button size="lg" onClick={() => grade("learning")} className="flex-1 !text-purple">
-                  <IconX size={20} /> Still learning
+              <div className="mx-auto mt-8 flex max-w-xl items-center justify-between gap-3 max-sm:gap-2">
+                <Button size="lg" onClick={() => grade("learning")} className="min-w-0 flex-1 !text-purple max-sm:gap-1.5 max-sm:px-3 max-sm:text-[15px]">
+                  <IconX size={20} className="max-sm:hidden" /> Still learning
                 </Button>
-                <IconButton label="Undo (Z)" onClick={undo} disabled={history.length === 0} className="h-14 w-14 bg-surface shadow-card disabled:opacity-30">
+                <IconButton label="Undo (Z)" onClick={undo} disabled={history.length === 0} className="h-14 w-14 shrink-0 bg-surface shadow-card disabled:opacity-30 max-sm:w-12">
                   <IconUndo />
                 </IconButton>
-                <Button size="lg" onClick={() => grade("know")} className="flex-1 !text-green">
-                  <IconCheck size={20} /> Know it
+                <Button size="lg" onClick={() => grade("know")} className="min-w-0 flex-1 !text-green max-sm:gap-1.5 max-sm:px-3 max-sm:text-[15px]">
+                  <IconCheck size={20} className="max-sm:hidden" /> Know it
                 </Button>
               </div>
 

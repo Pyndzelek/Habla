@@ -218,7 +218,7 @@ export function ConjugationTable({
       {!done && !frozen && (
         <>
           <AccentKeys onKey={insert} />
-          <div className="mt-5 flex items-center justify-between gap-3">
+          <div className="mt-5 flex items-center justify-between gap-3 max-sm:gap-2">
             {phase === "answer" ? (
               <div className="flex gap-1">
                 <Button variant="ghost" onClick={takeHint} disabled={hinted[active]}>
@@ -231,7 +231,7 @@ export function ConjugationTable({
             ) : (
               <span className="text-sm font-medium text-ink-3">Type it once to lock it in</span>
             )}
-            <Button variant="primary" size="lg" onClick={phase === "answer" ? () => submit() : submitRetype} className="min-w-32">
+            <Button variant="primary" size="lg" onClick={phase === "answer" ? () => submit() : submitRetype} className="min-w-32 shrink-0 max-sm:min-w-0 max-sm:px-6">
               {phase === "answer" ? "Check" : "Continue"}
               <span className="ml-1 hidden opacity-70 sm:inline">
                 <Kbd>↵</Kbd>

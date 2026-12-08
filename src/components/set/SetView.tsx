@@ -87,7 +87,7 @@ export function SetView({ set: raw }: { set: StudySet }) {
           >
             {set.emoji}
           </motion.span>
-          <div>
+          <div className="min-w-0">
             {set.unit && (
               <motion.div variants={fadeUp} className="text-xs font-semibold uppercase tracking-wider text-ink-3">
                 {set.unit}
@@ -95,7 +95,7 @@ export function SetView({ set: raw }: { set: StudySet }) {
             )}
             <motion.h1
               layoutId={`title-${set.slug}`}
-              className="font-display text-3xl font-bold leading-tight tracking-[-0.025em] sm:text-4xl"
+              className="font-display text-3xl font-bold leading-tight tracking-[-0.025em] break-words max-[360px]:text-[1.75rem] sm:text-4xl"
             >
               {set.title}
             </motion.h1>
@@ -235,8 +235,8 @@ export function SetView({ set: raw }: { set: StudySet }) {
                     style={{ background: hydrated ? MASTERY_COLOR[m] : MASTERY_COLOR.new }}
                   />
                   <div className="min-w-0 sm:contents">
-                    <div className="truncate text-[17px] font-semibold">{c.es}</div>
-                    <div className="truncate text-[15px] text-ink-3 sm:text-[17px] sm:text-ink-2">
+                    <div className="truncate text-[17px] font-semibold max-sm:whitespace-normal max-sm:[overflow-wrap:anywhere]">{c.es}</div>
+                    <div className="truncate text-[15px] text-ink-3 max-sm:whitespace-normal max-sm:[overflow-wrap:anywhere] sm:text-[17px] sm:text-ink-2">
                       {c.pl}
                       {c.hint?.pl && <span className="text-ink-3"> · {c.hint.pl}</span>}
                     </div>
