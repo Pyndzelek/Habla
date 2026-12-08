@@ -2,7 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import type { Cheat, CrashBlock, CrashStep } from "@/lib/crash";
 import { SURVIVAL_SHEET } from "@/lib/crash";
 import { fadeUp, spring, stagger } from "@/lib/motion";
@@ -57,6 +57,15 @@ function useNow(): number {
   return useSyncExternalStore(subscribeTick, () => Math.floor(Date.now() / TICK) * TICK, () => 0);
 }
 
+/** sessionStorage key: the step whose link was followed last, so returning to /crash lands back on it. */
+const LAST_STEP = "habla:crash-step";
+
+function rememberStep(id: string) {
+  try {
+    sessionStorage.setItem(LAST_STEP, id);
+  } catch {}
+}
+
 export function CrashCourse({ plan, sets, exam }: { plan: CrashBlock[]; sets: SetSummary[]; exam: Record<string, ExamRef> }) {
   const p = useProgress();
   const hydrated = useHydrated();
@@ -65,6 +74,21 @@ export function CrashCourse({ plan, sets, exam }: { plan: CrashBlock[]; sets: Se
   const next = steps.find((s) => !done[s.id]);
   const [open, setOpen] = useState<Record<string, boolean>>({});
   const isOpen = (id: string) => open[id] ?? id === next?.id;
+
+  // Coming back from a set, drill or exam task opened inside a step: reopen that step and scroll to it.
+  useEffect(() => {
+    let id: string | null = null;
+    try {
+      id = sessionStorage.getItem(LAST_STEP);
+      sessionStorage.removeItem(LAST_STEP);
+    } catch {}
+    if (!id || !steps.some((s) => s.id === id)) return;
+    const stepId = id;
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- the step comes from sessionStorage, unknown while prerendering
+    setOpen((o) => ({ ...o, [stepId]: true }));
+    requestAnimationFrame(() => document.getElementById(`step-${stepId}`)?.scrollIntoView({ block: "start" }));
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
 
   const stats = useMemo(() => {
     const per: Stats = {};
@@ -166,6 +190,7 @@ export function CrashCourse({ plan, sets, exam }: { plan: CrashBlock[]; sets: Se
                 stats={stats.per}
                 exam={exam}
                 examProgress={hydrated ? p.exam : null}
+                verbProgress={hydrated ? p.verbs : {}}
                 hydrated={hydrated}
               />
             ))}
@@ -377,6 +402,7 @@ function StepCard({
   stats,
   exam,
   examProgress,
+  verbProgress,
   hydrated,
 }: {
   step: CrashStep;
@@ -389,11 +415,15 @@ function StepCard({
   stats: Stats;
   exam: Record<string, ExamRef>;
   examProgress: ProgressState["exam"] | null;
+  verbProgress: ProgressState["verbs"];
   hydrated: boolean;
 }) {
   return (
     <div
       id={`step-${step.id}`}
+      onClickCapture={(e) => {
+        if ((e.target as HTMLElement).closest("a")) rememberStep(step.id);
+      }}
       className={`scroll-mt-24 rounded-card border bg-surface shadow-card transition-colors ${
         current ? "border-purple/50 ring-2 ring-purple/15" : "border-line"
       }`}
@@ -422,6 +452,7 @@ function StepCard({
               </span>{" "}
               · {step.why}
             </div>
+            {hydrated && <StepProgress step={step} sets={sets} stats={stats} examProgress={examProgress} verbProgress={verbProgress} />}
           </div>
           {step.minutes > 0 && (
             <span className="hidden shrink-0 rounded-full bg-surface-2 px-2.5 py-1 text-xs font-semibold text-ink-2 sm:inline">
@@ -580,4 +611,71 @@ function SetRow({ set, stats, hydrated }: { set: SetSummary; stats: SetStats; hy
       />
     </div>
   );
+}
+
+/** What's been done inside a step, shown on its header even while collapsed. */
+function StepProgress({
+  step,
+  sets,
+  stats,
+  examProgress,
+  verbProgress,
+}: {
+  step: CrashStep;
+  sets: SetSummary[];
+  stats: Stats;
+  examProgress: ProgressState["exam"] | null;
+  verbProgress: ProgressState["verbs"];
+}) {
+  const words = sets.reduce(
+    (a, s) => {
+      const st = stats[s.slug];
+      return { known: a.known + st.familiar + st.mastered, total: a.total + st.total, started: a.started + st.total - st.new };
+    },
+    { known: 0, total: 0, started: 0 },
+  );
+  const tasks = (step.exam ?? []).map((id) => examProgress?.sections[id]?.best);
+  const tried = tasks.filter((b) => b !== undefined) as number[];
+  const verbs = step.verbs ?? [];
+  const stars = verbs.reduce((n, id) => n + (verbProgress[id]?.stars ?? 0), 0);
+
+  const chips: { label: string; full: boolean }[] = [];
+  if (words.total && words.started) chips.push({ label: `${words.known}/${words.total} words known`, full: words.known === words.total });
+  if (verbs.length && stars) chips.push({ label: `★ ${stars}/${verbs.length * 3} verbs`, full: stars === verbs.length * 3 });
+  if (tried.length)
+    chips.push({
+      label: tasks.length === 1 ? `task best ${Math.round(tried[0] * 100)}%` : `${tried.length}/${tasks.length} tasks · best ${Math.round(Math.max(...tried) * 100)}%`,
+      full: tried.length === tasks.length && tried.every((b) => b >= 0.8),
+    });
+  if (!chips.length) return null;
+
+  return (
+    <div className="mt-1.5 flex flex-wrap items-center gap-1.5">
+      {words.total > 0 && words.started > 0 && (
+        <div className="w-16">
+          <MasteryBar className="h-1.5" stats={sets.reduce((a, s) => sumStats(a, stats[s.slug]), emptyStats(0))} />
+        </div>
+      )}
+      {chips.map((c) => (
+        <span
+          key={c.label}
+          className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${c.full ? "bg-green/12 text-green" : "bg-purple/10 text-purple"}`}
+        >
+          {c.full && "✓ "}
+          {c.label}
+        </span>
+      ))}
+    </div>
+  );
+}
+
+function sumStats(a: SetStats, b: SetStats): SetStats {
+  return {
+    total: a.total + b.total,
+    new: a.new + b.new,
+    learning: a.learning + b.learning,
+    familiar: a.familiar + b.familiar,
+    mastered: a.mastered + b.mastered,
+    due: a.due + b.due,
+  };
 }
