@@ -148,17 +148,23 @@ function Session({
   // first-attempt bookkeeping: what was asked, what was missed
   const [tally, setTally] = useState<{ asked: string[]; missed: string[] }>({ asked: [], missed: [] });
 
+  // Learn: a missed Spanish write-up is followed by a flip card (Spanish → meaning), at most MAX_FLIPS times per word.
+  const [flips, setFlips] = useState<{ count: Record<string, number>; pending: string[] }>({ count: {}, pending: [] });
+
   const head = queue[0];
   const isChoice = !!head && mode === "learn" && levels[head.key] === 0 && settings.learnWithChoices;
+  const isFlip = !!head && mode === "learn" && !isChoice && flips.pending.includes(head.key);
   // A word only counts as learned once its Spanish has been typed: Learn's typing step always asks for Spanish.
-  const current = head && mode === "learn" && !isChoice ? writeSpanish(head) : head;
+  const current = head && mode === "learn" && !isChoice ? (isFlip ? showSpanish(head) : writeSpanish(head)) : head;
 
   // Native-language (Polish) answers are self-graded flashcard style unless the user wants to type them.
   const kind: Kind = !current
     ? "type"
     : isChoice
       ? "mc"
-      : answerLang(current.dir) === "pl" && !settings.typePolish
+      : isFlip
+        ? "reveal"
+        : answerLang(current.dir) === "pl" && !settings.typePolish
         ? "reveal"
         : "type";
 
@@ -200,7 +206,15 @@ function Session({
 
     let nextLevels = levels;
     let nextQueue = queue.slice(1);
-    if (kind === "reveal" && mode === "write") {
+    if (kind === "reveal" && mode === "learn") {
+      // Seen the meaning again; now it comes back to be written in Spanish.
+      setFlips((f) => ({
+        count: { ...f.count, [item.key]: (f.count[item.key] ?? 0) + 1 },
+        pending: f.pending.filter((k) => k !== item.key),
+      }));
+      const at = Math.min(nextQueue.length, 2 + Math.floor(Math.random() * 2));
+      nextQueue = [...nextQueue.slice(0, at), item, ...nextQueue.slice(at)];
+    } else if (kind === "reveal" && mode === "write") {
       // Flipping only checks the meaning; the word comes back to be written in Spanish.
       const at = Math.min(nextQueue.length, 2 + Math.floor(Math.random() * 2));
       nextQueue = [...nextQueue.slice(0, at), writeSpanish(item), ...nextQueue.slice(at)];
@@ -213,6 +227,9 @@ function Session({
       }
       setLog((l) => [...l.filter((e) => e.item.key !== item.key), { item, firstTry: first, level: nextLevels[item.key] }]);
     } else {
+      if (mode === "learn" && kind === "type" && (flips.count[item.key] ?? 0) < MAX_FLIPS) {
+        setFlips((f) => ({ ...f, pending: [...f.pending, item.key] }));
+      }
       // Ask again a little later in this round.
       const at = Math.min(nextQueue.length, 2 + Math.floor(Math.random() * 2));
       nextQueue = [...nextQueue.slice(0, at), item, ...nextQueue.slice(at)];
@@ -401,6 +418,13 @@ function homeDir(item: Item): Direction {
   return item.key.slice(item.key.lastIndexOf(":") + 1) as Direction;
 }
 
+const MAX_FLIPS = 3;
+
+/** The same word as a flip card: Spanish shown, meaning revealed. */
+function showSpanish(item: Item): Item {
+  return item.dir === "es-pl" ? item : { ...item, dir: "es-pl" };
+}
+
 /** The same word, asked so that the answer is typed in Spanish (progress stays keyed to the original item). */
 function writeSpanish(item: Item): Item {
   return item.dir === "pl-es" ? item : { ...item, dir: "pl-es" };
@@ -477,7 +501,7 @@ function Prompt({
           )}
           {mode === "learn" && level === 1 && kind !== "mc" && (
             <span className="rounded-full bg-purple/12 px-2.5 py-1 text-xs font-semibold text-purple">
-              {kind === "type" ? "Now type it" : "Now recall it"}
+              {kind === "type" ? "Write it in Spanish" : "Flip to see the meaning"}
             </span>
           )}
           {followUp && (

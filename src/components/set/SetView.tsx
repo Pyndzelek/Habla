@@ -159,9 +159,9 @@ export function SetView({ set: raw }: { set: StudySet }) {
       </motion.div>
 
       <motion.p variants={fadeUp} className="mt-3 px-1 text-[13px] leading-relaxed text-ink-3">
-        <span className="font-semibold text-ink-2">How Learn works:</span> rounds of a few words — first pick the answer
-        from choices, next time type it in {names.label.es}. Wrong answers come back a moment later; a word is learned
-        only once you write its {names.label.es} correctly. The direction below sets which language the questions show:{" "}
+        <span className="font-semibold text-ink-2">How Learn works:</span> pick the answer from choices, then write it
+        in {names.label.es} — a word is learned only once you write it correctly. Miss it and it comes back as a{" "}
+        {names.label.es} card to flip (space), then to write again; after 3 flips it&apos;s writing only. The direction below sets which language the questions show:{" "}
         {names.flag.es} → {names.flag.pl} shows {names.label.es}, {names.flag.pl} → {names.flag.es} shows{" "}
         {names.label.pl}, Mixed switches between both. In Write, a {names.label.es} card flips with space, then comes back
         for you to write in {names.label.es}.
