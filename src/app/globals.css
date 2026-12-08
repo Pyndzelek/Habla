@@ -89,7 +89,6 @@
 
 html {
   -webkit-tap-highlight-color: transparent;
-  text-rendering: optimizeLegibility;
 }
 
 body {
@@ -120,8 +119,8 @@ body {
 
 .glass {
   background: var(--surface-glass);
-  backdrop-filter: saturate(180%) blur(20px);
-  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(160%) blur(12px);
+  -webkit-backdrop-filter: saturate(160%) blur(12px);
 }
 
 .perspective {
@@ -137,34 +136,13 @@ body {
   -webkit-backface-visibility: hidden;
 }
 
-/* Ambient background */
-.blob {
-  position: absolute;
-  border-radius: 9999px;
-  filter: blur(80px);
+/* Ambient background: static soft gradients (cheap to composite, no repaint per frame) */
+.ambient {
   opacity: var(--blob-opacity);
-  will-change: transform;
-}
-
-@keyframes drift-a {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(8vw, 6vh) scale(1.1); }
-  66% { transform: translate(-4vw, 10vh) scale(0.95); }
-}
-@keyframes drift-b {
-  0%, 100% { transform: translate(0, 0) scale(1); }
-  50% { transform: translate(-10vw, -6vh) scale(1.15); }
-}
-@keyframes drift-c {
-  0%, 100% { transform: translate(0, 0) scale(1.05); }
-  40% { transform: translate(6vw, -8vh) scale(0.9); }
-  80% { transform: translate(-6vw, 4vh) scale(1.1); }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .blob {
-    animation: none !important;
-  }
+  background:
+    radial-gradient(42vw 42vw at 13% 9%, var(--blue) 0%, transparent 70%),
+    radial-gradient(36vw 36vw at 92% 30%, var(--purple) 0%, transparent 70%),
+    radial-gradient(30vw 30vw at 45% 100%, color-mix(in srgb, var(--green) 70%, transparent) 0%, transparent 70%);
 }
 
 /* Text fields draw their own rounded focus glow on the wrapper */

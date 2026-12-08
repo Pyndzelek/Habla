@@ -207,11 +207,9 @@ function Hero({
   const finished = hydrated && !next;
   return (
     <div className={`relative overflow-hidden rounded-card p-6 text-white shadow-lift ${finished ? "bg-brand-green" : "bg-brand"}`}>
-      <motion.div
+      <div
         aria-hidden
         className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/15 blur-2xl"
-        animate={{ scale: [1, 1.2, 1], x: [0, -20, 0] }}
-        transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
       />
       <div className="relative flex items-center justify-between gap-6">
         <div className="min-w-0">

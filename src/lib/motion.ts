@@ -8,8 +8,8 @@ export const spring = {
 };
 
 export const fadeUp: Variants = {
-  hidden: { opacity: 0, y: 16, filter: "blur(6px)" },
-  show: { opacity: 1, y: 0, filter: "blur(0px)", transition: spring.gentle },
+  hidden: { opacity: 0, y: 16 },
+  show: { opacity: 1, y: 0, transition: spring.gentle },
 };
 
 export const stagger = (step = 0.05, delay = 0): Variants => ({

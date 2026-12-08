@@ -46,11 +46,9 @@ export function ExamHub({ exam }: { exam: Exam }) {
             transition={spring.snappy}
             className="bg-brand relative overflow-hidden rounded-card p-6 text-white shadow-lift sm:p-7"
           >
-            <motion.div
+            <div
               aria-hidden
               className="absolute -right-16 -top-20 h-60 w-60 rounded-full bg-white/15 blur-2xl"
-              animate={{ scale: [1, 1.15, 1], x: [0, -16, 0] }}
-              transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
             />
             <div className="relative flex flex-wrap items-end justify-between gap-6">
               <div>

@@ -124,11 +124,9 @@ function ReviewHero({ due, seen, hydrated }: { due: number; seen: number; hydrat
           caughtUp && !fresh ? "bg-brand-green" : "bg-brand"
         }`}
       >
-        <motion.div
+        <div
           aria-hidden
           className="absolute -right-16 -top-16 h-56 w-56 rounded-full bg-white/15 blur-2xl"
-          animate={{ scale: [1, 1.2, 1], x: [0, -20, 0] }}
-          transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
         />
         <div className="relative flex h-full flex-col justify-between gap-6">
           <div className="flex items-center gap-2 text-sm font-semibold text-white/80">

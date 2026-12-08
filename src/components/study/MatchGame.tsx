@@ -77,12 +77,10 @@ function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
 
   useEffect(() => {
     if (startedAt === null || result) return;
-    const tick = () => {
-      setNow(clock());
-      raf.current = requestAnimationFrame(tick);
-    };
-    raf.current = requestAnimationFrame(tick);
-    return () => cancelAnimationFrame(raf.current);
+    // 10 updates a second is plenty for a tenths display and keeps the whole board from
+    // re-rendering on every animation frame.
+    raf.current = window.setInterval(() => setNow(clock()), 100);
+    return () => window.clearInterval(raf.current);
   }, [startedAt, result]);
 
   const elapsed = startedAt === null ? 0 : (result?.ms ?? Math.max(0, now - startedAt) + penalty);

@@ -56,7 +56,7 @@ export function Header() {
             >
               <motion.span
                 animate={today > 0 ? { scale: [1, 1.18, 1] } : {}}
-                transition={{ duration: 1.6, repeat: Infinity, repeatDelay: 2 }}
+                transition={{ duration: 1.6, delay: 0.3 }}
               >
                 <IconFlame size={16} />
               </motion.span>

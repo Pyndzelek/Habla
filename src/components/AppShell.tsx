@@ -31,20 +31,8 @@ export function AppShell({ children }: { children: React.ReactNode }) {
 }
 
 export function AmbientBackground() {
-  return (
-    <div aria-hidden className="pointer-events-none fixed inset-0 -z-10 overflow-hidden">
-      <div
-        className="blob h-[42vw] w-[42vw] bg-blue"
-        style={{ top: "-12vw", left: "-8vw", animation: "drift-a 28s ease-in-out infinite" }}
-      />
-      <div
-        className="blob h-[36vw] w-[36vw] bg-purple"
-        style={{ top: "10vh", right: "-10vw", animation: "drift-b 34s ease-in-out infinite" }}
-      />
-      <div
-        className="blob h-[30vw] w-[30vw] bg-green"
-        style={{ bottom: "-10vw", left: "30vw", animation: "drift-c 40s ease-in-out infinite", opacity: "calc(var(--blob-opacity) * 0.7)" }}
-      />
-    </div>
-  );
+  // One static, GPU-cheap layer (soft radial gradients) instead of animated blurred blobs:
+  // big `filter: blur()` layers animating forever made every frame — and every glass header
+  // sampling them — expensive to repaint.
+  return <div aria-hidden className="ambient pointer-events-none fixed inset-0 -z-10" />;
 }
