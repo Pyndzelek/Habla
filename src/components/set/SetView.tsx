@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import { useFromCrash } from "@/lib/back";
 import { useMemo, useState } from "react";
 import { useLocalSet } from "@/lib/english";
 import { fadeUp, spring, stagger } from "@/lib/motion";
@@ -38,6 +39,8 @@ export function SetView({ set: raw }: { set: StudySet }) {
   const directionOptions = useDirectionOptions();
   const p = useProgress();
   const hydrated = useHydrated();
+  const fromCrash = useFromCrash();
+  const q = fromCrash ? "?from=crash" : "";
   const openSettings = useOpenSettings();
   const [filter, setFilter] = useState<"all" | "starred" | "weak">("all");
   const [confirmReset, setConfirmReset] = useState(false);
@@ -56,22 +59,22 @@ export function SetView({ set: raw }: { set: StudySet }) {
   const base = `/sets/${set.slug}`;
   const modes = [
     {
-      href: `${base}/learn`,
+      href: `${base}/learn${q}`,
       title: "Learn",
       detail: "Adaptive rounds: recognise, then type",
       icon: <IconBrain size={22} />,
       featured: true,
     },
-    { href: `${base}/flashcards`, title: "Flashcards", detail: "Flip, swipe, sort", icon: <IconCards size={22} /> },
-    { href: `${base}/write`, title: "Write", detail: "Recall every word", icon: <IconKeyboard size={22} /> },
-    { href: `${base}/match`, title: "Match", detail: "Race the clock", icon: <IconGrid size={22} /> },
+    { href: `${base}/flashcards${q}`, title: "Flashcards", detail: "Flip, swipe, sort", icon: <IconCards size={22} /> },
+    { href: `${base}/write${q}`, title: "Write", detail: "Recall every word", icon: <IconKeyboard size={22} /> },
+    { href: `${base}/match${q}`, title: "Match", detail: "Race the clock", icon: <IconGrid size={22} /> },
   ];
 
   return (
     <motion.div variants={stagger(0.06)} initial="hidden" animate="show">
       <motion.div variants={fadeUp}>
-        <Link href="/" className="-ml-1 inline-flex items-center gap-1 text-[15px] font-medium text-blue">
-          <IconChevronLeft size={18} /> Home
+        <Link href={fromCrash ? "/crash" : "/"} className="-ml-1 inline-flex items-center gap-1 text-[15px] font-medium text-blue">
+          <IconChevronLeft size={18} /> {fromCrash ? "Crash course" : "Home"}
         </Link>
       </motion.div>
 

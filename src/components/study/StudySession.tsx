@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import { backLabel, useBackHref } from "@/lib/back";
 import { useEffect, useMemo, useState } from "react";
 import { burst, celebrate } from "@/lib/confetti";
 import { normalize, type Verdict } from "@/lib/grade";
@@ -47,6 +48,7 @@ export function StudySession({
   title?: string;
 }) {
   const s = useSettings();
+  const back = useBackHref(backHref);
   // a single set opened directly is shown even without English (falls back to Polish)
   const local = useLocalSets(sets, { keepAll: sets.length === 1 });
   const [run, setRun] = useState<{ n: number; onlyKeys?: string[] }>({ n: 0 });
@@ -56,7 +58,7 @@ export function StudySession({
         key={`${s.native}|${s.direction}|${s.shuffle}|${s.starredOnly}|${s.learnWithChoices}|${s.roundSize}|${run.n}`}
         mode={mode}
         sets={local}
-        backHref={backHref}
+        backHref={back}
         title={title ?? MODE_TITLE[mode]}
         onlyKeys={run.onlyKeys}
         restart={(onlyKeys) => setRun((r) => ({ n: r.n + 1, onlyKeys }))}
@@ -289,7 +291,7 @@ function Session({
             actions={
               <Link href={mode === "review" ? "/" : backHref}>
                 <Button variant="primary" size="lg">
-                  {mode === "review" ? "Back home" : "Back to set"}
+                  {mode === "review" ? "Back home" : backLabel(backHref)}
                 </Button>
               </Link>
             }
@@ -533,7 +535,7 @@ function DoneScreen({
         }
         actions={
           <>
-            <Link href={`/sets/${slug}/write`}>
+            <Link href={`/sets/${slug}/write${backHref === "/crash" ? "?from=crash" : ""}`}>
               <Button variant="primary" size="lg" className="w-full">
                 Test yourself in Write
               </Button>
@@ -543,7 +545,7 @@ function DoneScreen({
             </Button>
             <Link href={backHref}>
               <Button size="lg" variant="ghost" className="w-full">
-                Back to set
+                {backLabel(backHref)}
               </Button>
             </Link>
           </>
@@ -572,7 +574,7 @@ function DoneScreen({
           )}
           <Link href={mode === "review" ? "/" : backHref}>
             <Button size="lg" variant={missed.length ? "ghost" : "primary"} className="w-full">
-              {mode === "review" ? "Back home" : "Back to set"}
+              {mode === "review" ? "Back home" : backLabel(backHref)}
             </Button>
           </Link>
         </>

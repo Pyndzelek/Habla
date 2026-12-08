@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from "motion/react";
 import Link from "next/link";
+import { backLabel, useBackHref } from "@/lib/back";
 import { useEffect, useRef, useState } from "react";
 import { celebrate } from "@/lib/confetti";
 import { spring } from "@/lib/motion";
@@ -133,14 +134,14 @@ function Deck({ set, onlyIds, onRestart }: { set: StudySet; onlyIds?: string[]; 
     [done, item, index, history, flipped],
   );
 
-  const backHref = `/sets/${set.slug}`;
+  const backHref = useBackHref(`/sets/${set.slug}`);
 
   if (items.length === 0) {
     return (
       <>
         <StudyTopBar backHref={backHref} title="Flashcards" />
         <StudyStage>
-          <ResultScreen emoji="🫥" title="No cards" subtitle="Turn off “Starred only” to study the whole set." actions={<Link href={backHref}><Button>Back to set</Button></Link>} />
+          <ResultScreen emoji="🫥" title="No cards" subtitle="Turn off “Starred only” to study the whole set." actions={<Link href={backHref}><Button>{backLabel(backHref)}</Button></Link>} />
         </StudyStage>
       </>
     );

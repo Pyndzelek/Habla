@@ -2,6 +2,7 @@
 
 import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
+import { backLabel, useBackHref } from "@/lib/back";
 import { useEffect, useRef, useState } from "react";
 import { celebrate } from "@/lib/confetti";
 import { useLangNames, useLocalSet, useNative } from "@/lib/english";
@@ -131,7 +132,7 @@ function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
   };
 
   const best = getProgress().matchBest[set.slug];
-  const backHref = `/sets/${set.slug}`;
+  const backHref = useBackHref(`/sets/${set.slug}`);
 
   return (
     <>
@@ -166,7 +167,7 @@ function Board({ set, onAgain }: { set: StudySet; onAgain: () => void }) {
                     </Button>
                     <Link href={backHref}>
                       <Button size="lg" className="w-full">
-                        Back to set
+                        {backLabel(backHref)}
                       </Button>
                     </Link>
                   </>

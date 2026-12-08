@@ -564,13 +564,13 @@ function SetRow({ set, stats, hydrated }: { set: SetSummary; stats: SetStats; hy
     <div className="rounded-2xl border border-line bg-surface-2/60 p-3">
       <div className="flex items-center gap-3">
         <span className="text-xl">{set.emoji}</span>
-        <Link href={base} className="min-w-0 flex-1 truncate text-sm font-semibold hover:underline">
+        <Link href={`${base}?from=crash`} className="min-w-0 flex-1 truncate text-sm font-semibold hover:underline">
           {set.title.replace(/^Core: /, "")} <span className="font-normal text-ink-3">· {set.cardCount}</span>
         </Link>
-        <Link href={`${base}/learn`} className="shrink-0 rounded-full bg-purple/12 px-3 py-1 text-xs font-semibold text-purple hover:bg-purple/20">
+        <Link href={`${base}/learn?from=crash`} className="shrink-0 rounded-full bg-purple/12 px-3 py-1 text-xs font-semibold text-purple hover:bg-purple/20">
           Learn
         </Link>
-        <Link href={`${base}/match`} className="shrink-0 rounded-full bg-surface px-3 py-1 text-xs font-semibold text-ink-2 hover:text-ink">
+        <Link href={`${base}/match?from=crash`} className="shrink-0 rounded-full bg-surface px-3 py-1 text-xs font-semibold text-ink-2 hover:text-ink">
           Match
         </Link>
       </div>
