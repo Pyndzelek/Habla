@@ -6,6 +6,7 @@ import { spring } from "@/lib/motion";
 import { sfx } from "@/lib/sounds";
 import { speak } from "@/lib/speech";
 import type { Item } from "@/lib/session";
+import { answerLang, promptLang, type Card } from "@/lib/types";
 import { Button } from "../ui/Button";
 import { Kbd } from "../ui/controls";
 import { IconCheck, IconX } from "../ui/icons";
@@ -16,19 +17,29 @@ export function ChoiceQuestion({
   item,
   options,
   autoSpeak,
+  others = [],
   onDone,
 }: {
   item: Item;
   options: string[];
   autoSpeak: boolean;
+  /** Cards the options were drawn from, to show what a wrong pick means. */
+  others?: readonly Card[];
   onDone: (o: Outcome) => void;
 }) {
-  const answer = item.card[item.dir === "es-pl" ? "pl" : "es"];
+  const lang = answerLang(item.dir);
+  const answer = item.card[lang];
   const [picked, setPicked] = useState<number | null>(null);
   const finished = useRef(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
   const correctIndex = options.indexOf(answer);
   const isRight = picked !== null && picked === correctIndex;
+  // a wrong pick is another word of the set: show what it means
+  const mixUp =
+    picked !== null && picked >= 0 && !isRight
+      ? others.find((c) => c !== item.card && c[lang] === options[picked]) ?? null
+      : null;
+  const mixUpMeaning = mixUp?.[promptLang(item.dir)];
 
   useEffect(() => () => {
     if (timer.current) clearTimeout(timer.current);
@@ -114,7 +125,18 @@ export function ChoiceQuestion({
               >
                 {state === "right" ? <IconCheck size={16} strokeWidth={3} /> : state === "wrong" ? <IconX size={14} strokeWidth={3} /> : i + 1}
               </span>
-              <span className="min-w-0">{o}</span>
+              <span className="min-w-0">
+                {o}
+                {state === "wrong" && mixUpMeaning && (
+                  <motion.span
+                    initial={{ opacity: 0, height: 0 }}
+                    animate={{ opacity: 1, height: "auto" }}
+                    className="block text-[14px] font-normal text-ink-2"
+                  >
+                    = {mixUpMeaning}
+                  </motion.span>
+                )}
+              </span>
             </motion.button>
           );
         })}
@@ -128,7 +150,7 @@ export function ChoiceQuestion({
         ) : (
           <motion.div initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} transition={spring.gentle} className="flex w-full items-center justify-between gap-3">
             <span className={`font-display text-lg font-bold ${isRight ? "text-green" : "text-red"}`}>
-              {isRight ? "¡Correcto!" : "You'll get it next time"}
+              {isRight ? "¡Correcto!" : mixUp ? "That's a different word" : "You'll get it next time"}
             </span>
             {!isRight && (
               <Button variant="primary" size="lg" onClick={finish} className="min-w-36">
@@ -138,6 +160,23 @@ export function ChoiceQuestion({
           </motion.div>
         )}
       </div>
+      {mixUp && mixUpMeaning && (
+        <motion.div
+          initial={{ opacity: 0, y: 6 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={spring.gentle}
+          className="mt-3 rounded-2xl bg-red/10 px-4 py-3"
+        >
+          <div className="text-[13px] font-medium text-ink-3">What you picked means</div>
+          <div className="mt-0.5 text-lg font-semibold tracking-tight">
+            {mixUp[lang]} <span className="font-normal text-ink-3">=</span> {mixUpMeaning}
+          </div>
+          <div className="mt-2 text-[13px] font-medium text-ink-3">The right answer</div>
+          <div className="mt-0.5 text-lg font-semibold tracking-tight">
+            {answer} <span className="font-normal text-ink-3">=</span> {item.card[promptLang(item.dir)]}
+          </div>
+        </motion.div>
+      )}
       {item.card.note && picked !== null && !isRight && (
         <p className="mt-2 text-[14px] text-ink-2">💡 {item.card.note}</p>
       )}

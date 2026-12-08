@@ -352,7 +352,7 @@ function Session({
               />
               <div className="mt-6">
                 {kind === "mc" ? (
-                  <ChoiceQuestion item={current} options={options} autoSpeak={settings.autoSpeak} onDone={onOutcome} />
+                  <ChoiceQuestion item={current} options={options} autoSpeak={settings.autoSpeak} others={allCards} onDone={onOutcome} />
                 ) : kind === "reveal" ? (
                   <RevealQuestion item={current} onDone={onOutcome} />
                 ) : (
