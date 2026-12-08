@@ -148,12 +148,15 @@ function Session({
   // first-attempt bookkeeping: what was asked, what was missed
   const [tally, setTally] = useState<{ asked: string[]; missed: string[] }>({ asked: [], missed: [] });
 
-  const current = queue[0];
+  const head = queue[0];
+  const isChoice = !!head && mode === "learn" && levels[head.key] === 0 && settings.learnWithChoices;
+  // A word only counts as learned once its Spanish has been typed: Learn's typing step always asks for Spanish.
+  const current = head && mode === "learn" && !isChoice ? writeSpanish(head) : head;
 
   // Native-language (Polish) answers are self-graded flashcard style unless the user wants to type them.
   const kind: Kind = !current
     ? "type"
-    : mode === "learn" && levels[current.key] === 0 && settings.learnWithChoices
+    : isChoice
       ? "mc"
       : answerLang(current.dir) === "pl" && !settings.typePolish
         ? "reveal"
@@ -197,12 +200,16 @@ function Session({
 
     let nextLevels = levels;
     let nextQueue = queue.slice(1);
-    if (o.accepted) {
+    if (kind === "reveal" && mode === "write") {
+      // Flipping only checks the meaning; the word comes back to be written in Spanish.
+      const at = Math.min(nextQueue.length, 2 + Math.floor(Math.random() * 2));
+      nextQueue = [...nextQueue.slice(0, at), writeSpanish(item), ...nextQueue.slice(at)];
+    } else if (o.accepted) {
       if (mode === "learn") {
         const lv: Level = kind === "mc" ? 1 : 2;
         nextLevels = { ...levels, [item.key]: lv };
         setLevels(nextLevels);
-        setLearnLevel(item.slug, item.card.id, item.dir, lv);
+        setLearnLevel(item.slug, item.card.id, homeDir(item), lv);
       }
       setLog((l) => [...l.filter((e) => e.item.key !== item.key), { item, firstTry: first, level: nextLevels[item.key] }]);
     } else {
@@ -317,7 +324,14 @@ function Session({
               {mode === "learn" && (
                 <RoundDots size={roundSize} done={roundSize - new Set(queue.map((q) => q.key)).size} />
               )}
-              <Prompt item={current} kind={kind} level={levels[current.key]} mode={mode} autoSpeak={settings.autoSpeak} />
+              <Prompt
+                item={current}
+                kind={kind}
+                level={levels[current.key]}
+                mode={mode}
+                followUp={mode === "write" && current.dir !== homeDir(current)}
+                autoSpeak={settings.autoSpeak}
+              />
               <div className="mt-6">
                 {kind === "mc" ? (
                   <ChoiceQuestion item={current} options={options} autoSpeak={settings.autoSpeak} onDone={onOutcome} />
@@ -382,6 +396,16 @@ function Session({
   );
 }
 
+/** The direction a queue item is stored under (its key), even when it is being asked the other way. */
+function homeDir(item: Item): Direction {
+  return item.key.slice(item.key.lastIndexOf(":") + 1) as Direction;
+}
+
+/** The same word, asked so that the answer is typed in Spanish (progress stays keyed to the original item). */
+function writeSpanish(item: Item): Item {
+  return item.dir === "pl-es" ? item : { ...item, dir: "pl-es" };
+}
+
 function ratingFor(v: Verdict, accepted: boolean) {
   if (!accepted) return "again" as const;
   if (v === "typo") return "hard" as const;
@@ -413,12 +437,14 @@ function Prompt({
   kind,
   level,
   mode,
+  followUp,
   autoSpeak,
 }: {
   item: Item;
   kind: Kind;
   level: Level;
   mode: Mode;
+  followUp?: boolean;
   autoSpeak: boolean;
 }) {
   const { label, flag } = useLangNames();
@@ -453,6 +479,9 @@ function Prompt({
             <span className="rounded-full bg-purple/12 px-2.5 py-1 text-xs font-semibold text-purple">
               {kind === "type" ? "Now type it" : "Now recall it"}
             </span>
+          )}
+          {followUp && (
+            <span className="rounded-full bg-purple/12 px-2.5 py-1 text-xs font-semibold text-purple">Now write it in Spanish</span>
           )}
           {pl === "es" && (
             <IconButton label="Pronounce" onClick={() => speak(text, "es")}>
