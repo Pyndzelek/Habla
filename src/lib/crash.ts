@@ -390,7 +390,7 @@ export const CRASH_PLAN: CrashBlock[] = [
           },
         ],
         links: [
-          { label: "Start mock exam", href: "/exam/play?mode=mock", primary: true },
+          { label: "Start mock exam", href: "/exam/play?mode=mock&from=crash", primary: true },
           { label: "Redo mistakes on the Exam page", href: "/exam" },
         ],
       },
@@ -419,7 +419,7 @@ export const CRASH_PLAN: CrashBlock[] = [
         ],
         links: [
           { label: "Review due core words", href: "/crash/drill?mode=review", primary: true },
-          { label: "Mock exam #2", href: "/exam/play?mode=mock" },
+          { label: "Mock exam #2", href: "/exam/play?mode=mock&from=crash" },
         ],
       },
     ],

@@ -275,7 +275,7 @@ export function SprintGame({ pool, backHref = "/verbs" }: { pool: Verb[]; backHr
                   <>
                     <Link href={backHref}>
                       <Button size="lg" className="w-full">
-                        Back to verbs
+                        {backHref === "/crash" ? "Back to crash course" : "Back to verbs"}
                       </Button>
                     </Link>
                     <Button variant="green" size="lg" onClick={start}>

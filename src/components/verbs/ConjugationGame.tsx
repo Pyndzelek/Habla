@@ -238,7 +238,7 @@ export function ConjugationGame({
                   <>
                     <Link href={backHref}>
                       <Button size="lg" className="w-full">
-                        Back to verbs
+                        {backHref === "/crash" ? "Back to crash course" : "Back to verbs"}
                       </Button>
                     </Link>
                     <Button variant="primary" size="lg" onClick={restart}>
@@ -269,7 +269,7 @@ export function ConjugationGame({
                   <>
                     <Link href={backHref}>
                       <Button size="lg" className="w-full">
-                        Back to verbs
+                        {backHref === "/crash" ? "Back to crash course" : "Back to verbs"}
                       </Button>
                     </Link>
                     <Button variant="primary" size="lg" onClick={restart}>

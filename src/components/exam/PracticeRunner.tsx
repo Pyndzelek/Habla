@@ -12,6 +12,7 @@ import type { ExamItem, ExamSection } from "@/lib/types";
 import { Button } from "../ui/Button";
 import { Kbd } from "../ui/controls";
 import { ResultScreen, StudyStage, StudyTopBar, useKeys } from "../study/StudyChrome";
+import type { ExamBack } from "./ExamPlayEntry";
 import { FamilyTree } from "./figures";
 import { ItemView } from "./ItemView";
 import { AccentBar, Feedback, isPerfect, MistakeList, SectionHeader, TipBox } from "./parts";
@@ -20,7 +21,7 @@ type Phase = "answer" | "mark" | "feedback";
 
 const TYPED = new Set(["gap", "ask", "build", "picture", "clock", "open", "writing"]);
 
-export function PracticeRunner({ section, queue, onRestart }: { section: ExamSection; queue: ExamItem[]; onRestart: (missedOnly: boolean) => void }) {
+export function PracticeRunner({ section, queue, back, onRestart }: { section: ExamSection; queue: ExamItem[]; back: ExamBack; onRestart: (missedOnly: boolean) => void }) {
   const [index, setIndex] = useState(0);
   const [value, setValue] = useState<ItemValue>(() => emptyValue(queue[0]));
   const [marks, setMarks] = useState<boolean[]>([]);
@@ -104,7 +105,7 @@ export function PracticeRunner({ section, queue, onRestart }: { section: ExamSec
     const missed = done.filter((d) => d.result.score < 1).length;
     return (
       <>
-        <StudyTopBar backHref="/exam" title={`Task ${section.number}`} progress={1} />
+        <StudyTopBar backHref={back.href} title={`Task ${section.number}`} progress={1} />
         <StudyStage>
           <ResultScreen
             emoji={pct >= 90 ? "🏆" : pct >= 70 ? "🎉" : pct >= 50 ? "💪" : "📚"}
@@ -126,9 +127,9 @@ export function PracticeRunner({ section, queue, onRestart }: { section: ExamSec
                 <Button variant={missed > 0 ? "secondary" : "primary"} size="lg" onClick={() => onRestart(false)}>
                   New round
                 </Button>
-                <Link href="/exam">
+                <Link href={back.href}>
                   <Button variant="ghost" size="lg" className="w-full">
-                    All tasks
+                    {back.label}
                   </Button>
                 </Link>
               </>
@@ -144,7 +145,7 @@ export function PracticeRunner({ section, queue, onRestart }: { section: ExamSec
   return (
     <>
       <StudyTopBar
-        backHref="/exam"
+        backHref={back.href}
         title={
           <>
             Task {section.number} <span className="text-ink-3">· {index + 1} of {queue.length}</span>

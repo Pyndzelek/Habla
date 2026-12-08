@@ -12,6 +12,7 @@ import { PracticeRunner } from "./PracticeRunner";
 /**
  * /exam/play?mode=mock               — the whole exam, scored /80
  * /exam/play?section=t8[&missed=1]   — practise one task (only last round's mistakes)
+ *   &from=crash                      — opened from /crash: back buttons return there
  */
 export function ExamPlayEntry({ exam }: { exam: Exam }) {
   const params = useSearchParams();
@@ -21,6 +22,10 @@ export function ExamPlayEntry({ exam }: { exam: Exam }) {
     </ClientOnly>
   );
 }
+
+export type ExamBack = { href: string; label: string; from: string };
+const BACK_EXAM: ExamBack = { href: "/exam", label: "All tasks", from: "" };
+const BACK_CRASH: ExamBack = { href: "/crash", label: "Back to crash course", from: "&from=crash" };
 
 /** Mistakes first, then the sheet's own items and extras alternately, so a round mixes both. */
 function buildQueue(section: ExamSection, missedOnly: boolean): ExamItem[] {
@@ -41,15 +46,17 @@ function buildQueue(section: ExamSection, missedOnly: boolean): ExamItem[] {
 
 function Play({ exam, params }: { exam: Exam; params: URLSearchParams }) {
   const section = exam.sections.find((s) => s.id === params.get("section"));
+  const back = params.get("from") === "crash" ? BACK_CRASH : BACK_EXAM;
   const [round, setRound] = useState(0);
   const [roundQueue, setRoundQueue] = useState(() => (section ? buildQueue(section, params.get("missed") === "1") : []));
 
-  if (params.get("mode") === "mock" || !section) return <MockRunner exam={exam} />;
+  if (params.get("mode") === "mock" || !section) return <MockRunner exam={exam} back={back} />;
 
   return (
     <PracticeRunner
       key={round}
       section={section}
+      back={back}
       queue={roundQueue}
       onRestart={(missedOnly) => {
         setRoundQueue(buildQueue(section, missedOnly));

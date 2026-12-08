@@ -13,6 +13,7 @@ import { Button } from "../ui/Button";
 import { ProgressBar } from "../ui/controls";
 import { IconChevronLeft, IconChevronRight } from "../ui/icons";
 import { ResultScreen, StudyStage, StudyTopBar } from "../study/StudyChrome";
+import type { ExamBack } from "./ExamPlayEntry";
 import { FamilyTree } from "./figures";
 import { ItemView } from "./ItemView";
 import { AccentBar, MistakeList, SectionBadge, SectionHeader } from "./parts";
@@ -45,7 +46,7 @@ function Timer({ start }: { start: number }) {
   return <span className="rounded-full bg-surface-2 px-2.5 py-1 font-mono text-[13px] tabular-nums text-ink-2">{fmt(now - start)}</span>;
 }
 
-export function MockRunner({ exam }: { exam: Exam }) {
+export function MockRunner({ exam, back }: { exam: Exam; back: ExamBack }) {
   const pages: Page[] = useMemo(
     () => exam.sections.filter((s) => s.part !== "unidad5").map((s) => ({ section: s, items: mockItems(s) })),
     [exam],
@@ -101,12 +102,12 @@ export function MockRunner({ exam }: { exam: Exam }) {
     scrollTop();
   };
 
-  if (result) return <MockResult {...result} />;
+  if (result) return <MockResult {...result} back={back} />;
 
   return (
     <>
       <StudyTopBar
-        backHref="/exam"
+        backHref={back.href}
         title={
           <>
             Mock exam <span className="text-ink-3">· task {page + 1} of {pages.length}</span>
@@ -174,14 +175,14 @@ export function MockRunner({ exam }: { exam: Exam }) {
   );
 }
 
-function MockResult({ total, scores, best, prevBest, ms }: { total: number; scores: SectionScore[]; best: boolean; prevBest: number; ms: number }) {
+function MockResult({ total, scores, best, prevBest, ms, back }: { total: number; scores: SectionScore[]; best: boolean; prevBest: number; ms: number; back: ExamBack }) {
   const pct = total / 80;
   const [open, setOpen] = useState<string | null>(null);
   const weakest = [...scores].filter((s) => s.section.points > 0).sort((a, b) => a.got / a.section.points - b.got / b.section.points)[0];
 
   return (
     <>
-      <StudyTopBar backHref="/exam" title="Mock exam · results" progress={1} />
+      <StudyTopBar backHref={back.href} title="Mock exam · results" progress={1} />
       <StudyStage>
         <ResultScreen
           emoji={pct >= 0.9 ? "🏆" : pct >= 0.75 ? "🎉" : pct >= 0.5 ? "💪" : "📚"}
@@ -195,15 +196,15 @@ function MockResult({ total, scores, best, prevBest, ms }: { total: number; scor
           actions={
             <>
               {weakest && weakest.got < weakest.section.points && (
-                <Link href={`/exam/play?section=${weakest.section.id}`}>
+                <Link href={`/exam/play?section=${weakest.section.id}${back.from}`}>
                   <Button variant="primary" size="lg" className="w-full">
                     Practise task {weakest.section.number} (weakest)
                   </Button>
                 </Link>
               )}
-              <Link href="/exam">
+              <Link href={back.href}>
                 <Button variant="secondary" size="lg" className="w-full">
-                  All tasks
+                  {back.label}
                 </Button>
               </Link>
             </>

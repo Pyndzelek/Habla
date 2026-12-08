@@ -114,7 +114,7 @@ export function CrashCourse({ plan, sets, exam }: { plan: CrashBlock[]; sets: Se
           highlight={hydrated && stats.due > 0}
         />
         <QuickTile
-          href="/exam/play?mode=mock"
+          href="/exam/play?mode=mock&from=crash"
           emoji="📝"
           title="Mock exam"
           detail={hydrated && p.exam.mockBest ? `best ${p.exam.mockBest}/80` : "scored /80"}
@@ -465,7 +465,7 @@ function StepCard({
                 <div>
                   <Label n={sets.length ? 2 : 1}>Drill the verbs</Label>
                   <Link
-                    href={`/verbs/play?mode=practice&v=${step.verbs.join(",")}`}
+                    href={`/verbs/play?mode=practice&v=${step.verbs.join(",")}&from=crash`}
                     className="mt-2 flex items-center gap-3 rounded-2xl border border-line bg-surface-2/60 p-3 transition-colors hover:border-amber/50"
                   >
                     <span className="text-xl">🔤</span>
@@ -487,7 +487,7 @@ function StepCard({
                       return (
                         <Link
                           key={id}
-                          href={`/exam/play?section=${id}`}
+                          href={`/exam/play?section=${id}&from=crash`}
                           className="flex max-w-full items-center gap-2.5 rounded-2xl border border-line bg-surface-2/60 py-2 pl-2 pr-3.5 transition-colors hover:border-purple/50"
                         >
                           <span className="flex h-8 min-w-8 items-center justify-center rounded-lg bg-purple/12 px-1.5 font-display text-sm font-bold text-purple">

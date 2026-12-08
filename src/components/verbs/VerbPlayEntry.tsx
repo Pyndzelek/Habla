@@ -15,6 +15,7 @@ import { SprintGame } from "./SprintGame";
  *   &v=tener,ser   — specific verbs (practice)
  *   &group=e-ie    — limit to one group
  *   &weak=1        — the verbs that need most work (practice)
+ *   &from=crash    — opened from /crash: back buttons return there
  */
 export function VerbPlayEntry({ verbs: raw }: { verbs: Verb[] }) {
   const params = useSearchParams();
@@ -33,6 +34,7 @@ function Play({ verbs, params }: { verbs: Verb[]; params: URLSearchParams }) {
   const ids = params.get("v")?.split(",").filter(Boolean) ?? [];
   const pool = group ? verbs.filter((v) => v.group === group) : verbs;
   const safePool = pool.length ? pool : verbs;
+  const backHref = params.get("from") === "crash" ? "/crash" : "/verbs";
 
   const [queue] = useState<Verb[]>(() => {
     if (ids.length) {
@@ -46,7 +48,7 @@ function Play({ verbs, params }: { verbs: Verb[]; params: URLSearchParams }) {
     return group ? shuffled(safePool) : shuffled(safePool).slice(0, 5);
   });
 
-  if (mode === "sprint") return <SprintGame pool={safePool} />;
-  if (mode === "marathon") return <ConjugationGame mode="marathon" queue={[]} pool={safePool} />;
-  return <ConjugationGame mode="practice" queue={queue} pool={safePool} />;
+  if (mode === "sprint") return <SprintGame pool={safePool} backHref={backHref} />;
+  if (mode === "marathon") return <ConjugationGame mode="marathon" queue={[]} pool={safePool} backHref={backHref} />;
+  return <ConjugationGame mode="practice" queue={queue} pool={safePool} backHref={backHref} />;
 }
