@@ -4,7 +4,7 @@ import { AnimatePresence, motion } from "motion/react";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { burst, celebrate } from "@/lib/confetti";
-import { emptyValue, isAnswered, isSelfCheck, mockItems, scoreItem, sectionPoints, type ItemResult, type ItemValue } from "@/lib/exam-grade";
+import { emptyValue, isAnswered, isMockPart, isSelfCheck, mockItems, scoreItem, sectionPoints, type ItemResult, type ItemValue } from "@/lib/exam-grade";
 import { fadeUp, spring } from "@/lib/motion";
 import { examKey, getProgress, recordMock } from "@/lib/progress";
 import { sfx } from "@/lib/sounds";
@@ -48,7 +48,7 @@ function Timer({ start }: { start: number }) {
 
 export function MockRunner({ exam, back }: { exam: Exam; back: ExamBack }) {
   const pages: Page[] = useMemo(
-    () => exam.sections.filter((s) => s.part !== "unidad5").map((s) => ({ section: s, items: mockItems(s) })),
+    () => exam.sections.filter((s) => isMockPart(s.part)).map((s) => ({ section: s, items: mockItems(s) })),
     [exam],
   );
   const [start] = useState(() => Date.now());

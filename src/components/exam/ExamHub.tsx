@@ -2,6 +2,7 @@
 
 import { motion } from "motion/react";
 import Link from "next/link";
+import { isMockPart } from "@/lib/exam-grade";
 import { examKey, useHydrated, useProgress, type ExamProgress } from "@/lib/progress";
 import { fadeUp, spring, stagger } from "@/lib/motion";
 import type { Exam, ExamPart, ExamSection } from "@/lib/types";
@@ -15,14 +16,15 @@ const PART_NOTE: Record<ExamPart, string> = {
   uso: "70 points · tasks 1–12",
   escrita: "10 points · a 60–80 word email",
   unidad5: "Exercises from the Unidad 5 sheet — not part of the mock exam",
+  practica: "Extra grammar practice — not part of the mock exam",
 };
 
 export function ExamHub({ exam }: { exam: Exam }) {
   const p = useProgress();
   const hydrated = useHydrated();
   const progress = hydrated ? (p.exam ?? EMPTY) : EMPTY;
-  const parts: ExamPart[] = ["uso", "escrita", "unidad5"];
-  const mockTasks = exam.sections.filter((s) => s.part !== "unidad5").length;
+  const parts: ExamPart[] = ["uso", "escrita", "unidad5", "practica"];
+  const mockTasks = exam.sections.filter((s) => isMockPart(s.part)).length;
   const recent = progress.mocks.slice(-8);
 
   return (

@@ -3276,6 +3276,465 @@
           ]
         }
       ]
+    },
+    {
+      "id": "muy-mucho",
+      "number": "M",
+      "part": "practica",
+      "points": 0,
+      "title": "Completa con muy, mucho, mucha, muchos o muchas.",
+      "en": "Pick the right word: muy, mucho, mucha, muchos or muchas.",
+      "tip": "Look at the word AFTER the gap. Adjective or adverb (alto, cansada, bien, cerca, tarde) → muy, never changes. Noun → mucho / mucha / muchos / muchas, agreeing with it (mucho dinero, mucha hambre, muchos amigos, muchas ganas). After a verb or on its own → mucho, never changes (trabaja mucho, me gustan mucho). Traps: tener / hacer + frío, calor, hambre, sed, sueño are nouns → mucho frío, mucha hambre.",
+      "items": [
+        {
+          "id": "alta",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Mi hermana es ___ alta.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "alta is an adjective → muy. muy never changes."
+        },
+        {
+          "id": "dinero",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Julia tiene ___ dinero.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "dinero is a noun (el dinero) → mucho agrees: masculine singular."
+        },
+        {
+          "id": "hambre",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Luis tiene ___ hambre.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "hambre is a feminine noun (el hambre, but la → mucha) → mucha hambre."
+        },
+        {
+          "id": "amigos",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Yo tengo ___ amigos.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 3,
+          "keepOrder": true,
+          "note": "amigos: masculine plural noun → muchos."
+        },
+        {
+          "id": "playas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En Guatemala hay ___ playas bonitas.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 4,
+          "keepOrder": true,
+          "note": "playas: feminine plural noun → muchas."
+        },
+        {
+          "id": "trabajan",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Los estudiantes trabajan ___.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "After a verb → mucho, always the same form (even with a plural subject)."
+        },
+        {
+          "id": "cerca",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Vivo ___ cerca de la universidad.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "cerca is an adverb → muy. Same with muy lejos, muy bien, muy mal, muy tarde."
+        },
+        {
+          "id": "calor",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En verano hace ___ calor.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "hacer calor: calor is a noun (el calor) → mucho calor. Never «muy calor»."
+        },
+        {
+          "id": "cafe-frio",
+          "source": "extra",
+          "kind": "choice",
+          "text": "El café está ___ frío.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "Here frío is an adjective (the coffee is cold) → muy."
+        },
+        {
+          "id": "tengo-frio",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En enero tengo ___ frío.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "tener frío: frío is a noun (el frío) → mucho. Compare: el café está muy frío."
+        },
+        {
+          "id": "chocolate",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Me gusta ___ el chocolate.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "gustar is a verb → mucho after it."
+        },
+        {
+          "id": "pantalones",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Me gustan ___ tus pantalones.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "Still after the verb (gustan) → mucho, never «muchos». It describes how much you like them, not how many trousers."
+        },
+        {
+          "id": "sed",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Tengo ___ sed, quiero agua.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "la sed is feminine → mucha sed."
+        },
+        {
+          "id": "bien",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Miguel no habla ___ bien inglés.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "bien is an adverb → muy bien. «Mucho bien» is always wrong."
+        },
+        {
+          "id": "gente",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En Alicante hay ___ gente.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "la gente is feminine SINGULAR → mucha gente (not muchos)."
+        },
+        {
+          "id": "tarde",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Es ___ tarde, me voy a casa.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "tarde (late) is an adverb → muy tarde."
+        },
+        {
+          "id": "deberes",
+          "source": "extra",
+          "kind": "choice",
+          "text": "El profesor nos manda ___ deberes.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 3,
+          "keepOrder": true,
+          "note": "los deberes: masculine plural → muchos."
+        },
+        {
+          "id": "ganas",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Tengo ___ ganas de verte.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 4,
+          "keepOrder": true,
+          "note": "las ganas: feminine plural → muchas ganas."
+        },
+        {
+          "id": "duerme",
+          "source": "extra",
+          "kind": "choice",
+          "text": "El bebé duerme ___.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "After the verb dormir → mucho."
+        },
+        {
+          "id": "solo",
+          "source": "extra",
+          "kind": "choice",
+          "text": "¿Te gusta la paella? —Sí, ___.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "muy can never stand alone — it needs an adjective or adverb after it. Alone → mucho."
+        },
+        {
+          "id": "simpaticos",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Mis abuelos son ___ simpáticos.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "simpáticos is a plural adjective, but muy never changes → muy simpáticos."
+        },
+        {
+          "id": "clases",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Hoy tengo ___ clases.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 4,
+          "keepOrder": true,
+          "note": "las clases: feminine plural → muchas."
+        },
+        {
+          "id": "euros",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Juan gana ___ euros.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 3,
+          "keepOrder": true,
+          "note": "Here mucho goes with the noun (los euros) → muchos. Compare: Juan gana mucho (after the verb)."
+        },
+        {
+          "id": "agua",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Bebo ___ agua.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 2,
+          "keepOrder": true,
+          "note": "el agua is feminine (el only because of the stressed a-) → mucha agua."
+        },
+        {
+          "id": "estoy-bien",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Estoy ___ bien, gracias.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "bien is an adverb → muy bien."
+        },
+        {
+          "id": "sueno",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Son las doce y tengo ___ sueño.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 1,
+          "keepOrder": true,
+          "note": "tener sueño: el sueño is a masculine noun → mucho sueño."
+        },
+        {
+          "id": "cansada",
+          "source": "extra",
+          "kind": "choice",
+          "text": "Hoy Marta está ___ cansada.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 0,
+          "keepOrder": true,
+          "note": "cansada is an adjective → muy (it doesn't change to «muya»)."
+        },
+        {
+          "id": "libros",
+          "source": "extra",
+          "kind": "choice",
+          "text": "En mi casa hay ___ libros.",
+          "options": [
+            "muy",
+            "mucho",
+            "mucha",
+            "muchos",
+            "muchas"
+          ],
+          "answer": 3,
+          "keepOrder": true,
+          "note": "los libros: masculine plural → muchos."
+        }
+      ]
     }
   ]
 }

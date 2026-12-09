@@ -1,10 +1,10 @@
 import fs from "node:fs";
 import path from "node:path";
 import { HOUSE_IDS, SVG_ICONS } from "./exam-figures.ts";
-import { blankCount, clockAnswers, parseTime } from "./exam-grade.ts";
+import { blankCount, clockAnswers, isMockPart, parseTime } from "./exam-grade.ts";
 import type { Exam, ExamItem, ExamSection } from "./types";
 
-export { mockItems } from "./exam-grade.ts";
+export { isMockPart, mockItems } from "./exam-grade.ts";
 
 const FILE = path.join(process.cwd(), "content", "exam.json");
 
@@ -12,7 +12,7 @@ function fail(msg: string): never {
   throw new Error(`[content/exam.json] ${msg}`);
 }
 
-const PARTS = ["uso", "escrita", "unidad5"];
+const PARTS = ["uso", "escrita", "unidad5", "practica"];
 const SOURCES = ["exam", "fill", "extra"];
 const ID = /^[a-z0-9-]+$/;
 
@@ -79,7 +79,7 @@ function checkSection(s: ExamSection, i: number) {
     if (!SOURCES.includes(item.source)) fail(`${where}/${item.id}: source must be one of ${SOURCES.join(", ")}`);
     checkItem(item, `${where}/${item.id}`);
   });
-  if (s.part !== "unidad5" && !s.items.some((it) => it.source !== "extra")) fail(`${where} has no exam items for the mock exam`);
+  if (isMockPart(s.part) && !s.items.some((it) => it.source !== "extra")) fail(`${where} has no exam items for the mock exam`);
 }
 
 let cache: Exam | null = null;
@@ -94,7 +94,7 @@ export function getExam(): Exam {
     if (ids.has(s.id)) fail(`duplicate section id "${s.id}"`);
     ids.add(s.id);
   });
-  const total = raw.sections.filter((s) => s.part !== "unidad5").reduce((n, s) => n + s.points, 0);
+  const total = raw.sections.filter((s) => isMockPart(s.part)).reduce((n, s) => n + s.points, 0);
   if (total !== 80) fail(`exam sections must add up to 80 points (got ${total})`);
   cache = raw;
   return raw;

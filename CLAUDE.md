@@ -52,7 +52,8 @@ The `/verbs` page (Practice, Maratón, Contrarreloj) drills full present-tense t
 
 The `/exam` page practises the A1 exam sheet task by task and runs a mock exam scored /80
 (`/exam/play?section=t8`, `/exam/play?mode=mock`). Each section has `id`, `number`, `part`
-(`uso | escrita | unidad5`), `title` (Spanish instruction), `en`, `points` (non-`unidad5` sections must
+(`uso | escrita | unidad5 | practica`; only `uso` + `escrita` are in the mock, `practica` = extra grammar
+drills like muy/mucho), `title` (Spanish instruction), `en`, `points` (`uso` + `escrita` must
 sum to 80), optional `tip`, `bank`, `example`, `figure: "family"`, `round`. Each item has a permanent
 `id`, a `source` (`exam` = on the sheet, `fill` = our stand-in for a missing part, `extra` = practice
 only; the mock uses `exam` + `fill`) and a `kind`:

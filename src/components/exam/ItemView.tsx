@@ -202,7 +202,7 @@ function Choice({ item, value, onChange, result }: P<ChoiceItem>) {
         </span>
         {after}
       </p>
-      <div className={`grid gap-2.5 ${item.options.length === 3 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
+      <div className={`grid gap-2.5 ${item.options.length === 3 || item.options.length >= 5 ? "sm:grid-cols-3" : "sm:grid-cols-2"}`}>
         {order.map((oi, k) => {
           const isPicked = picked === oi;
           const isAnswer = oi === item.answer;

@@ -244,6 +244,11 @@ export function sectionPoints(points: number, scores: number[]): number {
   return Math.round(points * avg * 2) / 2;
 }
 
+/** Sections of these parts are scored in the mock exam (out of 80); the rest are practice only. */
+export function isMockPart(part: ExamSection["part"]): boolean {
+  return part === "uso" || part === "escrita";
+}
+
 /** Items that make up the mock exam: what's on the sheet plus our stand-ins for the missing parts. */
 export function mockItems(s: ExamSection): ExamItem[] {
   return s.items.filter((i) => i.source !== "extra");

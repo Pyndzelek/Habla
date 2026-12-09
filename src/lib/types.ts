@@ -74,7 +74,8 @@ export interface Verb {
 
 // --- exam practice -------------------------------------------------------------
 
-export type ExamPart = "uso" | "escrita" | "unidad5";
+/** uso + escrita make up the mock exam; unidad5 and practica are practice only. */
+export type ExamPart = "uso" | "escrita" | "unidad5" | "practica";
 /** exam = printed on the sheet · fill = our stand-in for a part missing from the photos · extra = practice only */
 export type ExamSource = "exam" | "fill" | "extra";
 

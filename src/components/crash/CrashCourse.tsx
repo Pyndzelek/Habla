@@ -533,7 +533,7 @@ function StepCard({
                           </span>
                           <span className="min-w-0">
                             <span className="block text-sm font-semibold">
-                              {e.part === "escrita" ? "Writing" : e.part === "unidad5" ? "Unidad 5" : `Task ${e.number}`}
+                              {e.part === "escrita" ? "Writing" : e.part === "unidad5" ? "Unidad 5" : e.part === "practica" ? "Drill" : `Task ${e.number}`}
                               {e.points > 0 && <span className="font-normal text-ink-3"> · {e.points} pts</span>}
                               {best !== undefined && (
                                 <span className={`font-semibold ${best >= 0.8 ? "text-green" : "text-amber"}`}> · best {Math.round(best * 100)}%</span>

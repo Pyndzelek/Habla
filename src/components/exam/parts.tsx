@@ -12,10 +12,11 @@ export const PART_LABEL: Record<ExamSection["part"], string> = {
   uso: "III. Uso de la lengua",
   escrita: "IV. Expresión escrita",
   unidad5: "Unidad 5 · gustar & co.",
+  practica: "Grammar drills",
 };
 
 export function SectionBadge({ section, className = "" }: { section: ExamSection; className?: string }) {
-  const color = section.part === "unidad5" ? "bg-green/12 text-green" : section.part === "escrita" ? "bg-blue/12 text-blue" : "bg-purple/12 text-purple";
+  const color = section.part === "unidad5" || section.part === "practica" ? "bg-green/12 text-green" : section.part === "escrita" ? "bg-blue/12 text-blue" : "bg-purple/12 text-purple";
   return (
     <span className={`inline-flex h-9 min-w-9 shrink-0 items-center justify-center rounded-xl px-2 font-display text-[15px] font-bold tabular-nums ${color} ${className}`}>
       {section.number}

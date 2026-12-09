@@ -263,7 +263,7 @@ export const CRASH_PLAN: CrashBlock[] = [
   },
   {
     title: "Bloque 3 · Gramática clave",
-    en: "ser / estar / tener / hay, gustar and the email — tasks 5, 8, 9 and writing (25 points).",
+    en: "ser / estar / tener / hay, muy / mucho, gustar and the email — tasks 5, 8, 9 and writing (25 points).",
     steps: [
       {
         id: "ser-estar",
@@ -292,6 +292,35 @@ export const CRASH_PLAN: CrashBlock[] = [
         sets: ["core-describir", "core-estados", "core-lugares"],
         verbs: ["ser", "estar", "tener"],
         exam: ["t8", "t5"],
+      },
+      {
+        id: "muy-mucho",
+        title: "muy, mucho or mucha?",
+        es: "Muy, mucho, mucha",
+        minutes: 20,
+        why: "Task 5 traps (mucha hambre, mucho frío) + every description in task 1 and the email",
+        cheat: [
+          {
+            title: "Look at the word right after it",
+            table: [
+              ["next word", "use", "example"],
+              ["**adjective / adverb**", "**muy** — never changes", "Es **muy** alta. Son **muy** simpáticos. Estoy **muy** bien."],
+              ["**noun**", "**mucho / mucha / muchos / muchas** — agrees with the noun", "**mucho** dinero · **mucha** gente · **muchos** amigos · **muchas** ganas"],
+              ["**nothing** (after a verb)", "**mucho** — never changes", "Trabaja **mucho**. Me gustan **mucho** tus zapatos."],
+            ],
+          },
+          {
+            lines: [
+              "Quick test: can you put **bardzo** in Polish and the next word is a description? → **muy**. Is it **dużo / wiele** + a thing? → **mucho/a/os/as**. Is it after the verb? → **mucho**.",
+              "Traps — these are **nouns**, so mucho/mucha: tengo **mucha** hambre · **mucha** sed · **mucho** frío · **mucho** calor · **mucho** sueño · hace **mucho** calor.",
+              "But frío as an adjective → muy: el café está **muy** frío.",
+              "Feminine nouns with el: el agua, el hambre → **mucha** agua, **mucha** hambre. La gente is singular → **mucha** gente.",
+              "**muy** can never stand alone: ¿Te gusta? — Sí, **mucho**. (never «sí, muy») · never «mucho bien» → **muy bien**.",
+            ],
+          },
+        ],
+        exam: ["muy-mucho", "t5"],
+        links: [{ label: "Example sentences · flashcards", href: "/sets/muy-mucho-frases?from=crash" }],
       },
       {
         id: "gustar",
@@ -432,6 +461,7 @@ export const SURVIVAL_SHEET: string[] = [
   "Age = **tener**: tengo 20 años · tengo hambre / sed / frío",
   "**hay** + un/una/number · **está(n)** + el/la/mi/name",
   "**ser** = what it is like · **estar** = where / how now",
+  "**muy** + adjective (muy alto) · **mucho/a/os/as** + noun (mucha hambre) · verb + **mucho**",
   "**aquí** este · **ahí** ese · **allí** aquel",
   "**mi/mis tu/tus su/sus** · nuestro/a/os/as · vuestro/a/os/as",
   "**me te le nos os les** + gusta (one / verb) / gustan (plural)",
